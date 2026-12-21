@@ -447,7 +447,9 @@ def wait_for_page_settled(page, timeout_s: float = 15.0) -> None:
     # Deadline reached; proceed with whatever the page shows now.
 
 
-def capture_screenshot(url: str, out_path: Path) -> None:
+def capture_screenshot(
+    url: str, out_path: Path, *, include_html: bool = False
+) -> str | None:
     """Load the URL in headless Chromium and save an encoded WebP screenshot.
 
     Overlay suppression is JS-first (DISMISS_OVERLAYS_JS): wait for the page
@@ -455,8 +457,10 @@ def capture_screenshot(url: str, out_path: Path) -> None:
     Escape and clicking close/accept affordances, before falling back to the
     BANNER_HIDE_CSS style. Navigation is blocked during interaction so a
     misclicked control cannot take the screenshot to a different page.
+
+    If requested, return the rendered HTML after taking the screenshot.
     """
-    from playwright.sync_api import sync_playwright
+    from playwright.sync_api import Error, sync_playwright
 
     def route_guard(route):
         if is_private_browser_host(route.request.url):
@@ -464,6 +468,7 @@ def capture_screenshot(url: str, out_path: Path) -> None:
         else:
             route.continue_()
 
+    rendered_html = None
     with sync_playwright() as p:
         browser = p.chromium.launch()
         context = browser.new_context(
@@ -528,6 +533,12 @@ def capture_screenshot(url: str, out_path: Path) -> None:
                     "window.__mww_install_banner_css && window.__mww_install_banner_css()"
                 )
             png = page.screenshot(type="png", animations="disabled")
+            if include_html:
+                try:
+                    rendered_html = page.content()
+                except Error:
+                    # The page may navigate or close after the screenshot.
+                    print("capture_screenshot: rendered HTML unavailable")
         finally:
             context.close()
             browser.close()
@@ -535,3 +546,4 @@ def capture_screenshot(url: str, out_path: Path) -> None:
     if leftover:
         print(f"capture_screenshot: overlay remained after dismissal ({leftover})")
     out_path.write_bytes(encode_screenshot(png))
+    return rendered_html

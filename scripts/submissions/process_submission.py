@@ -136,17 +136,24 @@ def cmd_render(argv: list[str]) -> int:
                 ),
             )
     # Wappalyzer scan (headless Chromium): technology fingerprints that
-    # complement the Wagtail HTML detection above, which stays authoritative
-    # for Wagtail itself. Best-effort: a failed scan yields no technologies.
+    # complement the Wagtail checks. A failed scan yields no technologies.
     # Incompatible technologies are reported in "technologies" and gated by
     # a dedicated workflow job — never merged into "signals": is_wagtail
     # must stay a pure Wagtail-detection verdict.
     classified = classify_technologies(wappalyzer_technologies(final_url))
+
+    rendered_html = capture_screenshot(
+        final_url, args.out_dir / "screenshot.webp", include_html=True
+    )
+    if rendered_html:
+        signals.extend(
+            signal for signal in detect_wagtail(rendered_html) if signal not in signals
+        )
+
     detection = detection_result(signals, final_url, classified)
     (args.out_dir / "detection.json").write_text(
         json.dumps(detection, indent=2, ensure_ascii=False), encoding="utf-8"
     )
-    capture_screenshot(final_url, args.out_dir / "screenshot.webp")
     if logo_bytes:
         (args.out_dir / "logo.webp").write_bytes(logo_bytes)
     return 0

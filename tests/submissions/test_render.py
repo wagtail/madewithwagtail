@@ -1,4 +1,4 @@
-"""Tests for the render subcommand's fetch/logo logic (browser capture excluded)."""
+"""Tests for the render subcommand, HTTP fetching, and logo discovery."""
 
 import io
 import json
@@ -8,6 +8,7 @@ from PIL import Image
 
 import pytest
 
+import process_submission
 from pipeline.browser import is_private_browser_host
 from pipeline.logos import gather_logo_candidates, select_largest_logo
 from pipeline.net import (
@@ -19,6 +20,34 @@ from pipeline.net import (
 
 FIXTURES = Path(__file__).parent / "fixtures"
 WAGTAIL_HTML = (FIXTURES / "wagtail-home.html").read_text()
+
+
+def test_render_combines_initial_admin_and_rendered_signals(monkeypatch, tmp_path):
+    url = "https://example.com/"
+    initial_html = '<p data-block-key="abc12">Initial content</p>'
+    rendered_html = initial_html + '<div class="w-block-example">Loaded later</div>'
+    admin_signal = "Wagtail admin page at /admin/"
+
+    monkeypatch.setattr(process_submission, "fetch_page", lambda *_: (url, initial_html))
+    monkeypatch.setattr(process_submission, "probe_admin_pages", lambda *_: [admin_signal])
+    monkeypatch.setattr(process_submission, "wappalyzer_technologies", lambda _: {})
+
+    def capture(final_url, out_path, *, include_html):
+        assert final_url == url
+        assert out_path == tmp_path / "screenshot.webp"
+        assert include_html
+        return rendered_html
+
+    monkeypatch.setattr(process_submission, "capture_screenshot", capture)
+    assert process_submission.cmd_render(["--url", url, "--out-dir", str(tmp_path)]) == 0
+
+    detection = json.loads((tmp_path / "detection.json").read_text())
+    assert detection["is_wagtail"] is True
+    assert detection["signals"] == [
+        "Rich text data-block-key attribute",
+        admin_signal,
+        "StreamField block classes (w-block-*)",
+    ]
 
 
 class FakeClient:

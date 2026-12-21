@@ -11,6 +11,7 @@ import subprocess
 import sys
 import types
 
+import pytest
 from PIL import Image
 
 from pipeline.browser import (
@@ -114,12 +115,17 @@ class TestConsentInitJs:
         assert '"__mww_banner_hide"' in CONSENT_INIT_JS
 
 
+class _PlaywrightError(Exception):
+    pass
+
+
 class _FakePlaywright:
     """Records the context/page calls capture_screenshot must make."""
 
     def __init__(self, png: bytes):
         self.png = png
         self.events = []
+        self.elapsed = 0.0
 
     class chromium:
         _instance = None
@@ -154,6 +160,7 @@ class _FakePlaywright:
 
         def wait_for_timeout(self, ms):
             self.pw.events.append(("wait", ms))
+            self.pw.elapsed += ms / 1000
 
         def wait_for_load_state(self, state, **kwargs):
             self.pw.events.append(("load_state", state))
@@ -174,6 +181,12 @@ class _FakePlaywright:
             self.pw.events.append(("screenshot", kwargs))
             return self.pw.png
 
+        def content(self):
+            self.pw.events.append(("content",))
+            if self.pw.html_unavailable:
+                raise _PlaywrightError("Page navigated")
+            return "<html><body>Rendered page</body></html>"
+
     class _Browser:
         def __init__(self, pw):
             self.pw = pw
@@ -187,20 +200,26 @@ class _FakePlaywright:
 
 
 class TestCaptureScreenshotContract:
-    """capture_screenshot must arm the init script and disable animations."""
+    """Check capture setup, screenshot options, and optional DOM capture."""
 
-    def test_arms_init_script_and_disables_animations(self, monkeypatch, tmp_path):
+    @pytest.mark.parametrize("mode", ["screenshot only", "with HTML", "HTML unavailable"])
+    def test_capture(self, monkeypatch, tmp_path, mode):
         png_buf = io.BytesIO()
         Image.new("RGB", (1200, 996), "#123456").save(png_buf, "PNG")
 
         pw = _FakePlaywright(png_buf.getvalue())
+        pw.html_unavailable = mode == "HTML unavailable"
         pw.page = _FakePlaywright._Page(pw)
         _FakePlaywright.chromium._instance = _FakePlaywright._Browser(pw)
+        monkeypatch.setattr(
+            "pipeline.browser.time", types.SimpleNamespace(monotonic=lambda: pw.elapsed)
+        )
 
         # capture_screenshot imports playwright.sync_api inside the
         # function; stub the module so the suite can run without the
         # real (heavy) dependency installed.
         sync_api_stub = types.ModuleType("playwright.sync_api")
+        sync_api_stub.Error = _PlaywrightError
         sync_api_stub.sync_playwright = lambda: _nullcontext(pw)
         playwright_stub = types.ModuleType("playwright")
         playwright_stub.sync_api = sync_api_stub
@@ -208,7 +227,10 @@ class TestCaptureScreenshotContract:
         monkeypatch.setitem(sys.modules, "playwright.sync_api", sync_api_stub)
 
         out = tmp_path / "shot.webp"
-        capture_screenshot("https://example.com/", out)
+        if mode == "screenshot only":
+            html = capture_screenshot("https://example.com/", out)
+        else:
+            html = capture_screenshot("https://example.com/", out, include_html=True)
 
         events = pw.events
         kinds = [e[0] for e in events]
@@ -260,6 +282,17 @@ class TestCaptureScreenshotContract:
         screenshot_event = next(e for e in events if e[0] == "screenshot")
         assert screenshot_event[1].get("type") == "png"
         assert screenshot_event[1].get("animations") == "disabled"
+
+        if mode == "screenshot only":
+            assert "content" not in kinds
+        else:
+            assert kinds.index("screenshot") < kinds.index("content") < kinds.index(
+                "context_close"
+            )
+        if mode == "with HTML":
+            assert html == "<html><body>Rendered page</body></html>"
+        else:
+            assert html is None
 
         assert kinds.index("context_close") < kinds.index("browser_close")
         out_img = Image.open(out)
