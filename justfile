@@ -1,5 +1,5 @@
 # Task runner: https://github.com/casey/just
-# Requires: `node` >= 22.12 (see .node-version), `npm`, and `just`.
+# Requires: `node` >= 22.12 (see .node-version), `pnpm`, and `just`.
 
 # List all the justfile recipes.
 help:
@@ -7,28 +7,28 @@ help:
 
 # Install the dependencies and Git hooks.
 install:
-    npm ci
+    pnpm install --frozen-lockfile
     prek install
 
 # Lint the code with Biome, Stylelint, and prek.
 lint:
-    npm run lint
+    pnpm run lint
 
 # Run all formatters.
 format:
-    npm run format
+    pnpm run format
 
 # Run the Astro type checker.
 check:
-    npm run check
+    pnpm run check
 
 # Build the production site to `dist/`.
 build:
-    npm run build
+    pnpm run build
 
 # Run the development server.
 serve:
-    npm run dev
+    pnpm run dev
 
 # Run the submission pipeline tests.
 test-submissions:

@@ -17,7 +17,7 @@ hooks = [
   { id = "check-shebang-scripts-are-executable" },
   { id = "check-symlinks" },
   { id = "check-toml" },
-  { id = "check-yaml" },
+  { id = "check-yaml", args = ["--allow-multiple-documents"] }, # pnpm lockfile
   { id = "end-of-file-fixer" },
   { id = "trailing-whitespace" },
 ]
@@ -27,8 +27,8 @@ repo = "local"
 
 [[repos.hooks]]
 id = "lint-format"
-name = "npm run lint:format"
-entry = "npm run lint:format"
+name = "pnpm run lint:format"
+entry = "pnpm run lint:format"
 language = "system"
 types_or = [
   "css",
@@ -43,7 +43,7 @@ types_or = [
 
 [[repos.hooks]]
 id = "lint-css"
-name = "npm run lint:css"
-entry = "npm run lint:css"
+name = "pnpm run lint:css"
+entry = "pnpm run lint:css"
 language = "system"
 types_or = ["css", "scss"]

@@ -5,21 +5,16 @@
   "engines": {
     "node": ">=22.12.0"
   },
-  "devEngines": {
-    "packageManager": {
-      "name": "npm"
-    }
-  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "astro": "astro",
     "check": "astro check",
-    "lint": "npm run lint:format && npm run lint:css",
+    "lint": "pnpm run lint:format && pnpm run lint:css",
     "lint:format": "biome check .",
     "lint:css": "stylelint --report-needless-disables --report-unscoped-disables 'src/**/*.{css,scss}'",
-    "format": "npm run format:code && npm run format:css",
+    "format": "pnpm run format:code && pnpm run format:css",
     "format:code": "biome check --write .",
     "format:css": "prettier --write 'src/**/*.{md,css,scss}'"
   },
@@ -42,9 +37,5 @@
     "stylelint": "^17.14.1",
     "typescript": "^6.0.3"
   },
-  "allowScripts": {
-    "esbuild@0.28.2": true,
-    "@parcel/watcher@2.6.0": true,
-    "fsevents@2.3.3": true
-  }
+  "packageManager": "pnpm@12.30.1"
 }

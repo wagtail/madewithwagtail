@@ -229,7 +229,7 @@ jobs:
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:
           node-version-file: .node-version
-          cache: npm
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       # Same cache-dependency-glob rationale as in the validate job.
       - uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4 # v10.1.0
         with:
@@ -241,7 +241,7 @@ jobs:
         with:
           name: rendered
           path: rendered
-      - run: npm ci
+      - run: pnpm install --frozen-lockfile
       - name: Write content files
         run: |
           uv run scripts/submissions/process_submission.py publish prepare \
@@ -251,7 +251,7 @@ jobs:
             --logo rendered/logo.webp \
             --repo-root .
       - name: Check the site still builds
-        run: npm run check
+        run: pnpm run check
       # The commit is made by the script's plain `git commit`; the runner
       # image ships without a git identity, which fails with
       # "empty ident name" otherwise.

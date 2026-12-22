@@ -4,7 +4,7 @@ Thank you for your interest in this project! Made with Wagtail is a showcase of 
 
 ## Quick start
 
-Requirements: Node, `npm`, [`just`](https://github.com/casey/just), and [`prek`](https://prek.j178.dev/).
+Requirements: Node, `pnpm`, [`just`](https://github.com/casey/just), and [`prek`](https://prek.j178.dev/).
 
 ```sh
 git clone git+https://github.com/wagtail/madewithwagtail
@@ -62,8 +62,8 @@ just serve   # Run the development server at localhost:4321.
 
 Tooling used:
 
-- [Biome](https://biomejs.dev) lints and formats the Astro, TypeScript, and JSON code (`npm run lint:format`).
-- [Stylelint](https://stylelint.io) with [@wagtail/stylelint-config-wagtail](https://github.com/wagtail/stylelint-config-wagtail) lints the stylesheets, with [Prettier](https://prettier.io) for their formatting (`npm run lint:css`).
+- [Biome](https://biomejs.dev) lints and formats the Astro, TypeScript, and JSON code (`pnpm run lint:format`).
+- [Stylelint](https://stylelint.io) with [@wagtail/stylelint-config-wagtail](https://github.com/wagtail/stylelint-config-wagtail) lints the stylesheets, with [Prettier](https://prettier.io) for their formatting (`pnpm run lint:css`).
 - [`astro check`](https://docs.astro.build/en/reference/cli-reference/#astro-check) type-checks the project (`just check`).
 - [`prek`](https://prek.j178.dev/) runs all checks as git pre-commit hooks, and in CI.
 
