@@ -35,7 +35,9 @@ const developers = defineCollection({
 });
 
 const sites = defineCollection({
-  // Site entries live inside their developer directory:
+  // Sites without a known creator use unattributed/<site>/index.md.
+  // There is no unattributed/index.md or corresponding developer profile.
+  // Other entries live inside their developer directory:
   // <dev>/<site>/index.md. IDs are '<dev>/<site>', which keeps site slugs
   // unique across developers.
   loader: glob({ base: './src/content/developers', pattern: '*/*/index.md' }),

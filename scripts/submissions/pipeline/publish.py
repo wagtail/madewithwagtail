@@ -67,6 +67,8 @@ def _profile_line(p: Proposal) -> str:
     new and existing profiles; the profile-page link only exists once the
     profile is live.
     """
+    if not p.developer_name:
+        return "Not provided"
     name_text = _table_cell_text(p.developer_name)
     if p.developer_url:
         name = f"[{name_text}]({p.developer_url})"
@@ -174,14 +176,15 @@ def build_pr_body(
         f"| Detection | {_detection_value(detection)} |",
         f"| Screenshot | {screenshot_cell} |",
     ]
-    if not p.developer_exists and logo_expected:
+    if "logo" in paths and logo_expected:
         logo_cell = (
             f'<img src="https://raw.githubusercontent.com/{repo_full_name}/{branch}/{paths["logo"]}"'
             ' width="120" alt="Logo of the developer">'
         )
         lines.append(f"| Logo | {logo_cell} |")
+    preview = f"/developers/{p.developer_slug}" if p.developer_slug else "/sites"
     lines += [
-        f"| Local preview | `/developers/{p.developer_slug}/{p.site_slug}` |",
+        f"| Local preview | `{preview}/{p.site_slug}` |",
         "",
         "### Site page",
         "",
@@ -218,9 +221,12 @@ def build_pr_body(
         "- [ ] Screenshot shows the site (not a cookie banner or login page)",
         "- [ ] Sector, site type, and capabilities are sensible",
         "- [ ] Description reads well",
-        "- [ ] Developer details are correct"
-        + (" (new profile: check the logo)" if not p.developer_exists else ""),
     ]
+    if p.developer_slug:
+        lines.append(
+            "- [ ] Developer details are correct"
+            + (" (new profile: check the logo)" if not p.developer_exists else "")
+        )
     return "\n".join(lines)
 
 

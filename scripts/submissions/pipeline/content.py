@@ -144,14 +144,13 @@ def update_developer_profile(path: Path, p: Proposal) -> bool:
 
 
 def output_paths(p: Proposal) -> dict[str, Path]:
+    directory = Path("src/content/developers") / (p.developer_slug or "unattributed") / p.site_slug
     paths = {
-        "site_md": Path(
-            f"src/content/developers/{p.developer_slug}/{p.site_slug}/index.md"
-        ),
-        "screenshot": Path(
-            f"src/content/developers/{p.developer_slug}/{p.site_slug}/{p.site_slug}.fill-1200x996.webp"
-        ),
+        "site_md": directory / "index.md",
+        "screenshot": directory / f"{p.site_slug}.fill-1200x996.webp",
     }
+    if not p.developer_slug:
+        return paths
     if not p.developer_exists:
         paths["developer_md"] = Path(
             f"src/content/developers/{p.developer_slug}/index.md"
@@ -185,7 +184,7 @@ def write_content_files(
     reencoded_screenshot = encode_screenshot(screenshot)
 
     logo_out: bytes | None = None
-    if not p.developer_exists:
+    if "logo" in paths:
         if logo is None:
             raise ValueError("New developer submission requires a logo (may be empty)")
         if logo:

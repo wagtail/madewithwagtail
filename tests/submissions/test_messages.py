@@ -21,6 +21,18 @@ def make_proposal(**overrides):
 
 
 class TestPrBody:
+    def test_site_without_creator_has_site_only_preview(self):
+        body = build_pr_body(
+            make_proposal(developer_name=None, developer_slug=None),
+            DETECTION,
+            "wagtail/madewithwagtail",
+            "submission/issue-42",
+            "https://run",
+        )
+        assert "/sites/example-site" in body
+        assert "Developer profile" not in body
+        assert "check the logo" not in body
+
     def test_intro_line(self):
         # The body opens with the close-reference + workflow link; no
         # heading duplicating the PR title. The run link lives inline —

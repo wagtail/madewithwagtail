@@ -33,6 +33,13 @@ def make_webp(size: tuple[int, int] = (1200, 996)) -> bytes:
 
 
 class TestWriteContentFiles:
+    def test_site_without_creator_writes_no_profile(self, tmp_path):
+        p = make_proposal(developer_name=None, developer_slug=None)
+        written = write_content_files(p, tmp_path, make_webp(), None)
+        directory = tmp_path / "src/content/developers/unattributed/example-site"
+        assert set(written) == {directory / "index.md", directory / "example-site.fill-1200x996.webp"}
+        assert not (directory.parent / "index.md").exists()
+
     def test_writes_site_and_images(self, tmp_path):
         (tmp_path / "src" / "content" / "developers").mkdir(parents=True)
         p = make_proposal()

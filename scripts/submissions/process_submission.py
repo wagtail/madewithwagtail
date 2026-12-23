@@ -119,7 +119,7 @@ def cmd_render(argv: list[str]) -> int:
         signals += probe_admin_pages(client, origin)
 
         logo_bytes: bytes | None = None
-        if proposal is not None and not proposal.developer_exists:
+        if proposal and proposal.developer_slug and not proposal.developer_exists:
             # Logo candidates come from the developer's own site (Developer
             # URL), never the submitted site. Best-effort: an unreachable
             # developer page simply yields no icon candidates.

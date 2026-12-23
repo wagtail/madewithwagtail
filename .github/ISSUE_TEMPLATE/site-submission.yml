@@ -96,9 +96,9 @@ body:
     id: developer-name
     attributes:
       label: Developer name
-      description: 'The agency or developer that built the site (max 80 characters). If it exactly matches an existing profile, the site is added to that profile, and the other developer fields update the profile when provided — otherwise a new profile is created. To add a site to an existing profile, use the name exactly as it appears on the site.'
+      description: Leave all developer fields blank if the creator is unknown. Otherwise, give the developer or agency name (max 80 characters). An exact name match updates the existing profile with any details provided. Other names create a new profile.
     validations:
-      required: true
+      required: false
   - type: input
     id: developer-url
     attributes:

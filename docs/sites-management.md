@@ -14,6 +14,14 @@ Nothing is published automatically: a maintainer reviews and merges the pull req
 
 The process is automated so we consistently detect technologies the site is built with and take high-quality screenshots. Site submissions are auto-rejected if the site isn’t built with Wagtail, or for other issues with the submissions. Rejected submissions stay open, labelled `needs triage` for a maintainer to follow up on.
 
+## Sites without a creator credit
+
+When the creator is unknown, leave the developer name and all profile fields blank.
+The submission writes only the site entry and screenshot under `src/content/developers/unattributed/<site>/`. Keep the parent directory free of an `index.md` file so that no developer profile is created.
+
+These listings appear at `/sites/<site>/`, as well as in search, filters and the main directory.
+The usual screenshot refresh and CrUX sync commands include them. Run `just sync-crux` to include new listings in the central metrics file.
+
 ## Periodic refresh
 
 Listings go stale: sites move, screenshots age, technology stacks change. The

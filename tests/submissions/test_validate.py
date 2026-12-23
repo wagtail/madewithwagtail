@@ -87,6 +87,21 @@ class FakeResolutionError(Exception):
 
 
 class TestBuildProposal:
+    def test_submission_without_a_creator(self):
+        body = FORM_BODY.split("### Developer name")[0] + (
+            "### Developer name\n\n_No response_\n\n### Confirmations"
+            + FORM_BODY.split("### Confirmations")[1]
+        )
+        proposal = build_proposal(body, 7, CONTENT, resolver=fake_resolver)
+        assert proposal.developer_name is None
+        assert proposal.developer_slug is None
+        assert not proposal.developer_exists
+
+    def test_profile_fields_require_a_name(self):
+        with pytest.raises(Rejection) as error:
+            build_proposal(FORM_BODY.replace("Example Co", "_No response_"), 7, CONTENT, resolver=fake_resolver)
+        assert any("developer name" in reason for reason in error.value.reasons)
+
     def test_happy_path_new_developer(self):
         proposal = build_proposal(
             FORM_BODY, issue_number=7, content_dir=CONTENT, resolver=fake_resolver

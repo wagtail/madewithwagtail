@@ -91,6 +91,7 @@ RESERVED_SLUGS = frozenset(
         "images",
         "page",
         "developers",
+        "unattributed",
         "sites",
         "api",
         "admin",
@@ -113,8 +114,8 @@ class Proposal(BaseModel):
     sector: list[str] = Field(default_factory=list)
     site_type: list[str] = Field(default_factory=list)
     capability: list[str] = Field(default_factory=list)
-    developer_name: str = Field(min_length=1, max_length=80)
-    developer_slug: str = Field(pattern=SLUG_RE)
+    developer_name: str | None = Field(min_length=1, max_length=80)
+    developer_slug: str | None = Field(pattern=SLUG_RE)
     site_slug: str = Field(pattern=SLUG_RE)
     developer_exists: bool
     # Slugs of existing profiles with a similar name, when the submission
@@ -339,8 +340,13 @@ def build_proposal(
     if not site_description:
         reasons.append("Fill in the short description.")
     developer_name = field("Developer name")
-    if not developer_name:
-        reasons.append("Fill in the developer name.")
+    if not developer_name and any(
+        field(label) for label in (
+            "Developer URL", "Developer location", "Latitude", "Longitude",
+            "GitHub username", "Logo URL",
+        )
+    ):
+        reasons.append("Add the developer name or leave all developer fields blank.")
 
     # Facets (already list-valued from the parser), validated against the
     # controlled vocabularies so typos can never reach the content files.
@@ -362,7 +368,7 @@ def build_proposal(
     # and any other name starts a new one. Near-misses surface as a
     # reviewer-facing hint so duplicate profiles are caught at review time.
     developer_exists = False
-    developer_slug = ""
+    developer_slug = None
     similar_developers: list[str] = []
     if developer_name:
         result = match_developer(developer_name, existing_developers(content_dir))
@@ -443,7 +449,7 @@ def build_proposal(
             sector=sector,
             site_type=site_type,
             capability=capability,
-            developer_name=developer_name,
+            developer_name=developer_name or None,
             developer_slug=developer_slug,
             site_slug=site_slug,
             developer_exists=developer_exists,
