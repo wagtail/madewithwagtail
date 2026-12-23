@@ -1316,6 +1316,24 @@ sites:
     lighthouseError:
       checkedAt: 2026-12-23T02:06:50.574Z
       reason: ERRORED_DOCUMENT_REQUEST
+  digital-pulp/colonial-williamsburg:
+    origin: https://www.colonialwilliamsburg.org
+    cruxRank: 500000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 95
+      performance: 33
+      seo: 85
+      bestPractices: 54
+      lcp: 8285
+      cls: 0
+      tbt: 2173
+      transferSize: 11014482
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:42:48.577Z
+      url: https://www.colonialwilliamsburg.org/
   dilan-m-rostam/the-university-of-duhok:
     origin: https://uod.ac
     cruxRank: 5000000
@@ -1716,6 +1734,24 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T01:15:30.626Z
       url: https://bfz.hu/en/
+  esolution/hungarian-state-opera:
+    origin: https://www.opera.hu
+    cruxRank: 500000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 100
+      performance: 54
+      seo: 90
+      bestPractices: 92
+      lcp: 16424
+      cls: 0.018
+      tbt: 627
+      transferSize: 14144207
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:43:20.687Z
+      url: https://www.opera.hu/
   evonove/asilo-danzetta:
     origin: https://asilodanzetta.it
     cruxRank: null
@@ -2597,6 +2633,24 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T02:15:26.865Z
       url: https://pygab.dev/
+  gandi/gandi-net:
+    origin: https://www.gandi.net
+    cruxRank: 1000000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 94
+      performance: 100
+      seo: 92
+      bestPractices: 100
+      lcp: 1518
+      cls: 0
+      tbt: 2
+      transferSize: 341795
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:48:12.485Z
+      url: https://www.gandi.net/
   garrettc/cinema-under-the-stairs:
     origin: https://cinemaunderthestairs.com
     cruxRank: null
@@ -3376,6 +3430,24 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T01:24:15.199Z
       url: https://utswmed.org
+  instituto-federal-do-ceara/instituto-federal-do-ceara:
+    origin: https://portal.ifce.edu.br
+    cruxRank: 100000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 92
+      performance: 59
+      seo: 100
+      bestPractices: 96
+      lcp: 56629
+      cls: 0.01
+      tbt: 79
+      transferSize: 15633326
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:43:40.217Z
+      url: https://portal.ifce.edu.br/
   instrument/index-ventures:
     origin: https://www.indexventures.com
     cruxRank: 5000000
@@ -6130,6 +6202,24 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T01:41:26.779Z
       url: https://merivalewindows.com/
+  openstax/openstax:
+    origin: https://openstax.org
+    cruxRank: 50000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 98
+      performance: 58
+      seo: 92
+      bestPractices: 100
+      lcp: 13107
+      cls: 0.01
+      tbt: 564
+      transferSize: 4078100
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:43:52.397Z
+      url: https://openstax.org/
   openworld/nachhaltiges-oberkrich:
     origin: https://naob.ch
     cruxRank: null
@@ -8445,6 +8535,24 @@ sites:
     lighthouseError:
       checkedAt: 2026-12-23T02:08:12.331Z
       reason: ERRORED_DOCUMENT_REQUEST
+  springload/massey-university:
+    origin: https://www.massey.ac.nz
+    cruxRank: 500000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 100
+      performance: 58
+      seo: 92
+      bestPractices: 73
+      lcp: 7289
+      cls: 0.072
+      tbt: 261
+      transferSize: 1622937
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:44:02.725Z
+      url: https://www.massey.ac.nz/
   springload/realme:
     origin: https://www.realme.govt.nz
     cruxRank: null
@@ -8567,6 +8675,42 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T01:54:36.437Z
       url: https://sufio.com/blog
+  syracuse-university/syracuse-university:
+    origin: https://www.syracuse.edu
+    cruxRank: 500000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 100
+      performance: 56
+      seo: 92
+      bestPractices: 73
+      lcp: 5315
+      cls: 0
+      tbt: 765
+      transferSize: 8007422
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:44:15.310Z
+      url: https://www.syracuse.edu/
+  tate-digital/tate:
+    origin: https://www.tate.org.uk
+    cruxRank: 100000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 100
+      performance: 61
+      seo: 100
+      bestPractices: 77
+      lcp: 13409
+      cls: 0.007
+      tbt: 444
+      transferSize: 4757864
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:44:26.566Z
+      url: https://www.tate.org.uk/
   taywa/buchbasel:
     origin: https://www.buchbasel.ch
     cruxRank: 50000000
@@ -9069,6 +9213,24 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T01:57:22.943Z
       url: https://www.buckinghamshire.gov.uk
+  torchbox/cambridge-university-hospitals:
+    origin: https://www.cuh.nhs.uk
+    cruxRank: 500000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 100
+      performance: 73
+      seo: 100
+      bestPractices: 96
+      lcp: 6377
+      cls: 0.087
+      tbt: 137
+      transferSize: 3200336
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:44:35.738Z
+      url: https://www.cuh.nhs.uk/
   torchbox/council-europe-development-bank:
     origin: https://www.coebank.org
     cruxRank: null
@@ -9120,6 +9282,24 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T01:57:48.824Z
       url: https://www.globalwitness.org/
+  torchbox/great-ormond-street-hospital:
+    origin: https://www.gosh.nhs.uk
+    cruxRank: 1000000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 96
+      performance: 72
+      seo: 92
+      bestPractices: 96
+      lcp: 4846
+      cls: 0.191
+      tbt: 27
+      transferSize: 4163157
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:44:43.728Z
+      url: https://www.gosh.nhs.uk/
   torchbox/health-research-authority:
     origin: https://www.hra.nhs.uk
     cruxRank: 1000000
@@ -9490,6 +9670,96 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T01:59:17.556Z
       url: https://patientenvertretung.g-ba.de
+  unattributed/bigdug:
+    origin: https://www.bigdug.co.uk
+    cruxRank: 500000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 85
+      performance: 85
+      seo: 92
+      bestPractices: 96
+      lcp: 3097
+      cls: 0
+      tbt: 181
+      transferSize: 2264075
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:44:51.569Z
+      url: https://www.bigdug.co.uk/
+  unattributed/corsair-explorer:
+    origin: https://www.corsair.com
+    cruxRank: 50000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 99
+      performance: 60
+      seo: 100
+      bestPractices: 54
+      lcp: 9680
+      cls: 0
+      tbt: 467
+      transferSize: 1245914
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:45:01.060Z
+      url: https://www.corsair.com/us/en/explorer/
+  unattributed/google-ai:
+    origin: https://ai.google
+    cruxRank: 100000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 96
+      performance: 70
+      seo: 92
+      bestPractices: 96
+      lcp: 10709
+      cls: 0.001
+      tbt: 171
+      transferSize: 22690887
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:45:10.732Z
+      url: https://ai.google/
+  unattributed/google-deepmind:
+    origin: https://deepmind.google
+    cruxRank: 50000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 100
+      performance: 43
+      seo: 92
+      bestPractices: 96
+      lcp: 6400
+      cls: 0
+      tbt: 1705
+      transferSize: 5947215
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:45:28.061Z
+      url: https://deepmind.google/
+  unattributed/google-research:
+    origin: https://research.google
+    cruxRank: 500000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 99
+      performance: 67
+      seo: 92
+      bestPractices: 73
+      lcp: 11643
+      cls: 0.001
+      tbt: 133
+      transferSize: 63127991
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:45:44.848Z
+      url: https://research.google/
   unattributed/gov-ie:
     origin: https://www.gov.ie
     cruxRank: 100000
@@ -9508,6 +9778,150 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T02:09:33.509Z
       url: https://www.gov.ie/en/
+  unattributed/grow-with-google:
+    origin: https://grow.google
+    cruxRank: 100000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 100
+      performance: 73
+      seo: 85
+      bestPractices: 96
+      lcp: 4271
+      cls: 0
+      tbt: 194
+      transferSize: 3451354
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:46:00.179Z
+      url: https://grow.google/
+  unattributed/hhs-office-of-inspector-general:
+    origin: https://oig.hhs.gov
+    cruxRank: 1000000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 100
+      performance: 83
+      seo: 83
+      bestPractices: 96
+      lcp: 4307
+      cls: 0
+      tbt: 110
+      transferSize: 1079438
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:46:13.958Z
+      url: https://oig.hhs.gov/
+  unattributed/ireland-ie:
+    origin: https://www.ireland.ie
+    cruxRank: 100000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 97
+      performance: 64
+      seo: 92
+      bestPractices: 88
+      lcp: 7213
+      cls: 0.01
+      tbt: 25
+      transferSize: 4550102
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:46:22.706Z
+      url: https://www.ireland.ie/
+  unattributed/istituto-superiore-enrico-fermi:
+    origin: https://www.fermimn.edu.it
+    cruxRank: 500000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 82
+      performance: 96
+      seo: 82
+      bestPractices: 100
+      lcp: 2655
+      cls: 0
+      tbt: 19
+      transferSize: 5157645
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:46:31.948Z
+      url: https://www.fermimn.edu.it/
+  unattributed/news-from-google:
+    origin: https://blog.google
+    cruxRank: 50000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 96
+      performance: 65
+      seo: 92
+      bestPractices: 100
+      lcp: 9595
+      cls: 0
+      tbt: 321
+      transferSize: 140616605
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:46:42.664Z
+      url: https://blog.google/
+  unattributed/peace-corps:
+    origin: https://www.peacecorps.gov
+    cruxRank: 500000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 95
+      performance: 56
+      seo: 75
+      bestPractices: 54
+      lcp: 6443
+      cls: 0
+      tbt: 516
+      transferSize: 4712538
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:47:14.169Z
+      url: https://www.peacecorps.gov/
+  unattributed/world-of-tanks-modern-armor:
+    origin: https://modernarmor.worldoftanks.com
+    cruxRank: 500000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 81
+      performance: 65
+      seo: 73
+      bestPractices: 88
+      lcp: 6420
+      cls: 0.018
+      tbt: 71
+      transferSize: 5942117
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:47:25.568Z
+      url: https://modernarmor.worldoftanks.com/
+  unattributed/youtube-insider:
+    origin: https://blog.youtube
+    cruxRank: 100000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 90
+      performance: 87
+      seo: 85
+      bestPractices: 96
+      lcp: 4024
+      cls: 0
+      tbt: 41
+      transferSize: 2679491
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:47:38.911Z
+      url: https://blog.youtube/
   uni-code/berliner-register:
     origin: https://berliner-register.de
     cruxRank: 10000000
@@ -10707,6 +11121,24 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T02:05:02.262Z
       url: https://www.wunderweiss.com/en/
+  yougov/yougov:
+    origin: https://yougov.com
+    cruxRank: 500000
+    cruxRankSource: current
+    lighthouse:
+      accessibility: 94
+      performance: 63
+      seo: 92
+      bestPractices: 96
+      lcp: 2432
+      cls: 0
+      tbt: 2882
+      transferSize: 1561787
+      strategy: mobile
+      version: 13.9.1
+      chrome: "159"
+      checkedAt: 2026-12-23T21:47:49.037Z
+      url: https://yougov.com/
   zebra/zebra-insurance-guide:
     origin: https://www.thezebra.com
     cruxRank: 500000
