@@ -83,9 +83,10 @@ function scanLastmod() {
     if (!dev.isDirectory()) {
       continue;
     }
+    const devId = dev.name.normalize('NFC');
     const devPath = join(base, dev.name);
     if (existsSync(join(devPath, 'index.md'))) {
-      devDates.set(dev.name, []);
+      devDates.set(devId, []);
     }
     for (const site of readdirSync(devPath, { withFileTypes: true })) {
       if (!site.isDirectory()) {
@@ -100,11 +101,11 @@ function scanLastmod() {
       if (!date) {
         continue;
       }
-      const siteId = `${dev.name}/${site.name}`;
+      const siteId = `${devId}/${site.name.normalize('NFC')}`;
       sites.set(siteId, date);
-      devDates.get(dev.name)?.push(date);
+      devDates.get(devId)?.push(date);
       const cooperator = parseField(frontmatter, 'in_cooperation_with_slug');
-      devDates.get(cooperator ?? '')?.push(date);
+      devDates.get(cooperator?.normalize('NFC') ?? '')?.push(date);
     }
   }
 
@@ -123,7 +124,13 @@ function scanLastmod() {
 // https://madewithwagtail.org/developers/<company>/<site>/ -> site page
 export function getLastmodForUrl(url) {
   const lastmod = scanLastmodOnce();
-  const segments = new URL(url).pathname.split('/').filter(Boolean);
+  const segments = new URL(url).pathname
+    .split('/')
+    .filter(Boolean)
+    .map((s) => decodeURIComponent(s).normalize('NFC'));
+  if (segments[0] === 'sites' && segments.length === 2) {
+    return lastmod.sites.get(`unattributed/${segments[1]}`) ?? null;
+  }
   if (segments[0] !== 'developers') {
     return null;
   }

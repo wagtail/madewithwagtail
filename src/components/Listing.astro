@@ -1,0 +1,72 @@
+---
+import { facetValues } from '../facets';
+import { absoluteUrl } from '../helpers';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { breadcrumbListNode, collectionPageNode } from '../schema';
+import { type Filters, filterPath, keys, PAGE_SIZE, type Site, sitePath } from '../showcase';
+import Pagination from './Pagination.astro';
+import SiteCard from './SiteCard.astro';
+import Toolbar from './Toolbar.astro';
+
+interface Props {
+  filters?: Filters;
+  sites: Site[];
+  current: number;
+  total: number;
+}
+const { filters = {}, sites, current, total } = Astro.props;
+const path = filterPath(filters);
+const url = (n: number) => (path ? `/sites/${path}/${n === 1 ? '' : `page/${n}/`}` : `/page/${n}/`);
+const last = Math.ceil(total / PAGE_SIZE);
+const labelFor = (key: keyof Filters) =>
+  facetValues(key, sites).find((value) => value.slug === filters[key])?.display;
+const labels = keys.filter((key) => key !== 'tech' && filters[key]).map(labelFor);
+let name = 'All sites';
+if (filters.tech) {
+  name = [...labels, `Wagtail sites using ${labelFor('tech')}`].join(' · ');
+} else if (labels.length) name = `${labels.join(' · ')} sites`;
+const description = filters.tech ? name : `${name} built with Wagtail`;
+const start = (current - 1) * PAGE_SIZE;
+const summary =
+  total === 1 ? '1 site' : `${start + 1}–${start + sites.length} of ${total} sites · Newest first`;
+const jsonLd: Record<string, unknown>[] = [
+  collectionPageNode({
+    path: url(current),
+    name,
+    positionOffset: start,
+    items: sites.map((site) => ({
+      name: site.data.title,
+      url: absoluteUrl(sitePath(site)),
+    })),
+  }),
+];
+if (path)
+  jsonLd.push(
+    breadcrumbListNode([
+      { name: 'Sites', url: absoluteUrl('/sites/') },
+      { name, url: absoluteUrl(url(current)) },
+    ]),
+  );
+---
+
+<BaseLayout
+  title={name+(current>1?` – Page ${current}`:'')}
+  description={`${description}, newest first. Showing ${start+1}–${start+sites.length} of ${total}.`}
+  jsonLd={jsonLd}
+>
+  <div class="content-width">
+    <div class="banner">
+      <h1>{name}</h1>
+      <slot />
+    </div>
+    <Toolbar filters={filters} />
+    <p class="count">
+      {summary}{' '}
+      {path && <a href="/page/1/">Clear filters</a>}
+    </p>
+    <div class="site-listing">{sites.map((site,i)=><SiteCard site={site} eager={i<3}/>)}</div>
+    <Pagination
+      page={{currentPage:current,lastPage:last,total,url:{current:url(current),first:url(1),last:url(last),prev:current>1?url(current-1):undefined,next:current<last?url(current+1):undefined}}}
+    />
+  </div>
+</BaseLayout>

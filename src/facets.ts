@@ -4,6 +4,7 @@ import { facetSlug } from './helpers.ts';
 export const FACETS = {
   sector: 'sector',
   type: 'site_type',
+  tech: 'technologies',
   capability: 'capability',
 } as const;
 
@@ -17,6 +18,7 @@ export interface FacetValue {
 
 // Label shown on facet pages, e.g. 'Sector', 'Site type', 'Capability'.
 export function facetLabel(facet: FacetKey): string {
+  if (facet === 'tech') return 'Technology';
   return facet === 'type' ? 'Site type' : facet === 'capability' ? 'Capability' : 'Sector';
 }
 
@@ -38,7 +40,11 @@ export function facetValues(
       if (existing) {
         existing.count += 1;
       } else {
-        values.set(slug, { slug, display: value, count: 1 });
+        values.set(slug, {
+          slug,
+          display: value.charAt(0).toUpperCase() + value.slice(1),
+          count: 1,
+        });
       }
     }
   }

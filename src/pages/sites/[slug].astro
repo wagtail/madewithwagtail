@@ -1,0 +1,15 @@
+---
+import { getCollection } from 'astro:content';
+import SiteDetail from '../../components/SiteDetail.astro';
+import { isUnattributed } from '../../showcase';
+
+export async function getStaticPaths() {
+  const sites = await getCollection('sites');
+  return sites.filter(isUnattributed).map((siteEntry) => ({
+    params: { slug: siteEntry.id.split('/')[1] },
+    props: { siteEntry },
+  }));
+}
+---
+
+<SiteDetail siteEntry={Astro.props.siteEntry} />

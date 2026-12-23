@@ -22,7 +22,7 @@ const showPagination = page.lastPage > 1;
 const numberedPageUrl = (n: number) => {
   if (n === 1) return page.url.first ?? page.url.current;
   // Numbered pages live at /page/N; derive the pattern from the last page's URL.
-  return (page.url.last ?? page.url.current).replace(/\/\d+$/, `/${n}`);
+  return (page.url.last ?? page.url.current).replace(/\/\d+\/?$/, `/${n}/`);
 };
 
 const paginationWindow = Array.from({ length: page.lastPage }, (_, i) => i + 1).filter((n) => {
@@ -36,7 +36,7 @@ const paginationWindow = Array.from({ length: page.lastPage }, (_, i) => i + 1).
   <ul class="pagination">
     <li class="pagination__item">
       {page.url.prev ? (
-        <a href={page.url.prev} class="pagination__link">
+        <a aria-label="Previous page" href={page.url.prev} class="pagination__link">
           <Icon name="arrow-left" class="pagination__arrow" />
         </a>
       ) : (
@@ -49,7 +49,7 @@ const paginationWindow = Array.from({ length: page.lastPage }, (_, i) => i + 1).
     {paginationWindow.map((n) => (
       <li class="pagination__item">
         {n === page.currentPage ? (
-          <span class="pagination__current">{n}</span>
+          <span aria-current="page" class="pagination__current">{n}</span>
         ) : (
           <a
             href={numberedPageUrl(n)}
@@ -63,7 +63,7 @@ const paginationWindow = Array.from({ length: page.lastPage }, (_, i) => i + 1).
 
   <li class="pagination__item">
     {page.url.next ? (
-      <a href={page.url.next} class="pagination__link">
+      <a aria-label="Next page" href={page.url.next} class="pagination__link">
         <Icon name="arrow-right" class="pagination__arrow" />
       </a>
     ) : (

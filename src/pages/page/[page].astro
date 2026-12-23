@@ -1,106 +1,16 @@
 ---
 import { getCollection } from 'astro:content';
-import type { GetStaticPaths } from 'astro';
-import Pagination from '../../components/Pagination.astro';
-import SiteCard from '../../components/SiteCard.astro';
-import { absoluteUrl, withBase } from '../../helpers.ts';
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import { collectionPageNode } from '../../schema.ts';
-
-export const getStaticPaths = (async ({ paginate }) => {
-  const allSites = await getCollection('sites');
-  const allDevelopers = await getCollection('developers');
-
-  const developerMap = new Map(allDevelopers.map((d) => [d.id, d]));
-
-  const sortedSites = allSites.sort(
-    (a, b) =>
-      new Date(b.data.latest_revision_created_at).getTime() -
-      new Date(a.data.latest_revision_created_at).getTime(),
-  );
-
-  return paginate(sortedSites, {
-    pageSize: 12,
-    props: { developers: Object.fromEntries(developerMap) },
-  });
-}) satisfies GetStaticPaths;
-
+import type { GetStaticPaths, Page } from 'astro';
+import Listing from '../../components/Listing.astro';
+import { latestFirst, PAGE_SIZE, type Site } from '../../showcase';
+export const getStaticPaths = (async ({ paginate }) =>
+  paginate((await getCollection('sites')).sort(latestFirst), {
+    pageSize: PAGE_SIZE,
+  })) satisfies GetStaticPaths;
+interface Props {
+  page: Page<Site>;
+}
 const { page } = Astro.props;
-
-interface DeveloperEntry {
-  id: string;
-  data: {
-    title: string;
-  };
-}
-
-interface PaginatedSite {
-  id: string;
-  data: {
-    title: string;
-    site_url: string | null;
-  };
-}
-
-const developerMap = new Map(
-  Object.entries(
-    (page.data.length > 0 ? Astro.props.developers : {}) as Record<string, DeveloperEntry>,
-  ),
-);
-
-// Page 1 duplicates the homepage: same cards, self-canonical to '/'.
-const isFirstPage = page.currentPage === 1;
-const firstSite = page.start + 1;
-const lastSite = page.end + 1;
-
-// Listing schema; positions continue across the paginated series.
-const jsonLd = [
-  collectionPageNode({
-    path: isFirstPage ? '/' : `/page/${page.currentPage}/`,
-    name: isFirstPage ? 'Made with Wagtail' : `Made with Wagtail - Page ${page.currentPage}`,
-    items: page.data.map((site: PaginatedSite) => ({
-      name: site.data.title,
-      url: absoluteUrl(`/developers/${site.id}/`),
-    })),
-    positionOffset: page.start,
-  }),
-];
 ---
 
-<BaseLayout
-  title={isFirstPage ? undefined : `Page ${page.currentPage}`}
-  description={`A showcase of sites and applications made with Wagtail CMS — sites ${firstSite}–${lastSite} of ${page.total}.`}
-  canonical={isFirstPage ? '/' : undefined}
-  jsonLd={jsonLd}
->
-  <div class="content-width">
-    <div class="banner">
-      <h1>Made with Wagtail</h1>
-      <div class="intro">
-        <p>
-          A showcase of sites and applications made with{' '}
-          <a href="https://wagtail.org">Wagtail CMS</a>.
-        </p>
-      </div>
-    </div>
-
-    <div class="grid grid-stack site-listing">
-      {page.data.map((site: PaginatedSite, index: number) => {
-        const dev = developerMap.get(site.id.split('/')[0]);
-        return (
-          <SiteCard
-            title={site.data.title}
-            url={withBase(`/developers/${site.id}/`)}
-            developerName={dev?.data.title ?? 'A Wagtail developer'}
-            developerUrl={withBase(dev ? `/developers/${dev.id}/` : '/developers/')}
-            id={site.id}
-            siteUrl={site.data.site_url}
-            eager={index < 3}
-          />
-        );
-      })}
-    </div>
-
-    <Pagination page={page} />
-  </div>
-</BaseLayout>
+<Listing sites={page.data} total={page.total} current={page.currentPage} />

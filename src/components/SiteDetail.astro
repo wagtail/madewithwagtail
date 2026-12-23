@@ -1,0 +1,116 @@
+---
+import { getCollection, render } from 'astro:content';
+import { accent } from '../accent';
+import { FACETS, type FacetKey, facetLabel } from '../facets';
+import { absoluteUrl, facetSlug, markdownExcerpt, withBase } from '../helpers.ts';
+import { lookupImage } from '../images.ts';
+import { formatLastUpdated } from '../lastmod.mjs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { breadcrumbListNode, creativeWorkNode } from '../schema.ts';
+import { type Site, sitePath } from '../showcase';
+
+interface Props {
+  siteEntry: Site;
+}
+const { siteEntry } = Astro.props;
+const { Content } = await render(siteEntry);
+// The screenshot is colocated at
+// src/content/developers/<company>/<site>/<site>.fill-1200x996.webp
+// when the site has one.
+const screenshot = lookupImage(siteEntry.id, '.fill-1200x996.webp');
+
+const developers = await getCollection('developers');
+const devMap = new Map(developers.map((d) => [d.id, d]));
+
+const parentDev = devMap.get(siteEntry.id.split('/')[0]);
+const coopDev = siteEntry.data.in_cooperation_with_slug
+  ? devMap.get(siteEntry.data.in_cooperation_with_slug)
+  : null;
+
+const lastUpdated = formatLastUpdated(siteEntry.data.latest_revision_created_at);
+
+const pageAuthor = parentDev?.data.title ?? coopDev?.data.title;
+const pageTags = [
+  ...siteEntry.data.sector,
+  ...siteEntry.data.site_type,
+  ...siteEntry.data.capability,
+  ...siteEntry.data.technologies,
+];
+
+// Social preview uses the site's screenshot, when there is one.
+const ogImage = screenshot
+  ? {
+      src: screenshot.src,
+      width: screenshot.width,
+      height: screenshot.height,
+      type: `image/${screenshot.format}`,
+      alt: `Screenshot of the ${siteEntry.data.title} website`,
+    }
+  : undefined;
+
+// Structured data: the showcased site as a CreativeWork, plus the
+// breadcrumb trail (Home > All sites > <Site>).
+const sitePageUrl = absoluteUrl(sitePath(siteEntry));
+const parentDevUrl = parentDev ? absoluteUrl(`/developers/${parentDev.id}/`) : null;
+const pageDescription = markdownExcerpt(siteEntry.body);
+const jsonLd = [
+  creativeWorkNode({
+    path: sitePath(siteEntry),
+    name: siteEntry.data.title,
+    siteUrl: siteEntry.data.site_url,
+    description: pageDescription,
+    image: screenshot?.src ?? null,
+    datePublished: siteEntry.data.first_published_at,
+    dateModified: siteEntry.data.latest_revision_created_at,
+    keywords: pageTags,
+    creatorId: parentDevUrl ? `${parentDevUrl}#organization` : null,
+  }),
+  breadcrumbListNode([
+    { name: 'All sites', url: absoluteUrl('/page/1/') },
+    { name: siteEntry.data.title, url: sitePageUrl },
+  ]),
+];
+const color = screenshot ? await accent(siteEntry.id) : '#678398';
+const facets = Object.keys(FACETS) as FacetKey[];
+---
+
+<BaseLayout
+  title={siteEntry.data.title}
+  description={pageDescription}
+  ogImage={ogImage}
+  jsonLd={jsonLd}
+>
+  <article class="content-width detail" style={{'--accent':color}}>
+    <a class="back" href="/page/1/">← All sites</a>
+    <div class="project">
+      <div class="frame">
+        {screenshot && <img src={screenshot.src} width={screenshot.width} height={screenshot.height} alt={ogImage?.alt} fetchpriority="high"/>}
+      </div>
+      <div class="facts">
+        <h1 data-pagefind-meta="title,image:" data-pagefind-body data-pagefind-filter="kind:Site">
+          {siteEntry.data.title}
+        </h1>
+        {siteEntry.data.site_url && <a class="btn" href={siteEntry.data.site_url}>Visit site ↗</a>}
+        <dl data-pagefind-body data-pagefind-meta={`tags:${pageTags.join(', ')}`}>
+          {facets.map(key=>{
+            const values=siteEntry.data[FACETS[key]];
+            return values.length>0 && <div><dt>{facetLabel(key)}</dt><dd>
+              {values.map((value:string)=><a href={`/sites/${key}/${facetSlug(value)}/`}>{value.charAt(0).toUpperCase()+value.slice(1)}</a>)}
+            </dd></div>
+          })}
+          {pageAuthor && <div data-pagefind-meta={`author:${pageAuthor}`}>
+            <dt>Creator</dt>
+            <dd>
+              {parentDev && <a href={withBase(`/developers/${parentDev.id}/`)}>{parentDev.data.title}</a>}
+              {coopDev && <a href={withBase(`/developers/${coopDev.id}/`)}>{coopDev.data.title}</a>}
+            </dd>
+          </div>}
+          {lastUpdated && <div><dt>Updated</dt><dd>{lastUpdated}</dd></div>}
+        </dl>
+      </div>
+    </div>
+    <div class="story" data-pagefind-body data-pagefind-meta={`description:${pageDescription??''}`}>
+      <Content />
+    </div>
+  </article>
+</BaseLayout>

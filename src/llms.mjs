@@ -81,17 +81,19 @@ export function buildLlmsTxt() {
 
     `> A community showcase of production websites and apps built with [Wagtail](https://wagtail.org), the open source Django content management system. Maintained under the official \`wagtail\` GitHub organisation; started at a Springload hackathon in Wellington, NZ in 2015.`,
 
-    `Made with Wagtail currently lists ${counts.sites} sites from ${counts.developers} developers and agencies, tagged across ${facetCount} sector, site type, and capability collections. Sites are submitted by their developers via a GitHub issue form; an automated pipeline validates the URL, captures a screenshot, and opens a pull request for maintainer review before publication.`,
+    `Made with Wagtail currently lists ${counts.sites} sites and ${counts.developers} developers and agencies, tagged across ${facetCount} sector, site type, technology, and capability collections. Sites can be submitted via a GitHub issue form; an automated pipeline validates the URL, captures a screenshot, and opens a pull request for maintainer review before publication.`,
 
     `## Browse
 
-- [All sites](${SITE_URL}/): every showcased site, most recently updated first.
-- [Sites by sector, type, and capability](${SITE_URL}/sites/): hub for all ${facetCount} facet collections.
+- [Featured sites](${SITE_URL}/)
+- [All sites](${SITE_URL}/page/1/): every showcased site, most recently published first.
+- [Sites by sector, type, technology, and capability](${SITE_URL}/sites/): hub for all ${facetCount} facet collections.
 - [Developers](${SITE_URL}/developers/): ${counts.developers} agencies and individual developers who build with Wagtail, each with a profile and site portfolio.
 - [Search](${SITE_URL}/search/): full-text search across the showcase.`,
 
     facetSection('sector', counts.facets.sector),
     facetSection('type', counts.facets.type),
+    facetSection('tech', counts.facets.tech),
     facetSection('capability', counts.facets.capability),
 
     `## Submit a site

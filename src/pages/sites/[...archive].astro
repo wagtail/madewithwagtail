@@ -1,0 +1,38 @@
+---
+import { getCollection, render } from 'astro:content';
+import Listing from '../../components/Listing.astro';
+import {
+  archives,
+  type Filters,
+  latestFirst,
+  matching,
+  PAGE_SIZE,
+  type Site,
+} from '../../showcase';
+
+export async function getStaticPaths() {
+  const all = (await getCollection('sites')).sort(latestFirst);
+  return [...archives(all)].flatMap(([path, filters]) => {
+    const sites = matching(all, filters);
+    return Array.from({ length: Math.ceil(sites.length / PAGE_SIZE) }, (_, i) => ({
+      params: { archive: path + (i ? `/page/${i + 1}` : '') },
+      props: {
+        filters,
+        sites: sites.slice(i * PAGE_SIZE, (i + 1) * PAGE_SIZE),
+        current: i + 1,
+        total: sites.length,
+      },
+    }));
+  });
+}
+interface Props {
+  filters: Filters;
+  sites: Site[];
+  current: number;
+  total: number;
+}
+const intro = (await getCollection('facets')).find((entry) => entry.id === Astro.params.archive);
+const Intro = intro && (await render(intro)).Content;
+---
+
+<Listing {...Astro.props}>{Intro && <div class="intro"><Intro/></div>}</Listing>

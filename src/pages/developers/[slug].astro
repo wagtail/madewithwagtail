@@ -3,7 +3,7 @@ import { getCollection, render } from 'astro:content';
 import type { GetStaticPaths } from 'astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/Icon.astro';
-import SiteCard from '../../components/SiteCard.astro';
+import Portfolio from '../../components/Portfolio.astro';
 import { absoluteUrl, markdownExcerpt, withBase } from '../../helpers.ts';
 import { lookupImage } from '../../images.ts';
 import { formatLastUpdated, formatListedSince, latestDate } from '../../lastmod.mjs';
@@ -40,9 +40,6 @@ const devSites = (await getCollection('sites')).filter((site) => {
   return isOwner || isCooperator;
 });
 
-const allDevelopers = await getCollection('developers');
-const devMap = new Map(allDevelopers.map((d) => [d.id, d]));
-
 const { Content } = await render(developer);
 
 // The profile's "Last updated" date is the most recent site on it.
@@ -59,10 +56,6 @@ const fallbackBio = !developer.body
 
 // The profile's "Listed since" date is when it was first published.
 const listedSince = formatListedSince(developer.data.first_published_at);
-
-function getCooperator(cooperatorSlug: string) {
-  return devMap.get(cooperatorSlug);
-}
 
 // Structured data: the developer as an Organization, plus the breadcrumb
 // trail (Home > Developers > <Developer>).
@@ -107,7 +100,12 @@ const jsonLd = [
         </div>
       )}
       <div class="company__details">
-        <h1 class="company__title" data-pagefind-meta="title,author">
+        <h1
+          class="company__title"
+          data-pagefind-meta="title,author,image:"
+          data-pagefind-body
+          data-pagefind-filter="kind:Developer"
+        >
           {developer.data.title}
         </h1>
         <ul class="company__info">
@@ -160,38 +158,7 @@ const jsonLd = [
       </div>
     )}
 
-    <div class="company__sites">
-      <div class="grid grid-stack site-listing">
-        {devSites.map((site) => {
-          const isOwn = site.id.split('/')[0] === developer.id;
-          const coopSlug = isOwn
-            ? site.data.in_cooperation_with_slug
-            : site.id.split('/')[0];
-          const coop = coopSlug ? getCooperator(coopSlug) : null;
-          return (
-            <SiteCard
-              title={site.data.title}
-              url={withBase(`/developers/${site.id}/`)}
-              developerName={isOwn ? developer.data.title : (coop?.data.title ?? 'A Wagtail developer')}
-              developerUrl={withBase(
-                isOwn ? `/developers/${developer.id}/` : (coop ? `/developers/${coop.id}/` : '/developers/'),
-              )}
-              id={site.id}
-              siteUrl={site.data.site_url}
-              inCooperationWith={isOwn
-                ? (coop?.data.title ?? null)
-                : (developer.data.title)
-              }
-              inCooperationWithUrl={isOwn
-                ? (coop ? withBase(`/developers/${coop.id}/`) : null)
-                : withBase(`/developers/${developer.id}/`)
-              }
-            />
-          );
-        })}
-      </div>
-    </div>
-
+    <Portfolio sites={devSites} />
     {listedSince && <p class="last-updated">Listed since: {listedSince}</p>}
     {lastUpdated && <p class="last-updated">Last updated: {lastUpdated}</p>}
   </div>

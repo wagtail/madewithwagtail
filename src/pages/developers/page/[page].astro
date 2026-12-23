@@ -1,39 +1,14 @@
 ---
-import { getCollection } from 'astro:content';
 import type { GetStaticPaths } from 'astro';
 import DeveloperCard from '../../../components/DeveloperCard.astro';
 import Pagination from '../../../components/Pagination.astro';
+import { DEVELOPERS_PER_PAGE, developersBySiteCount } from '../../../developers';
 import { absoluteUrl, withBase } from '../../../helpers.ts';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { collectionPageNode } from '../../../schema.ts';
 
 export const getStaticPaths = (async ({ paginate }) => {
-  const allDevelopers = await getCollection('developers');
-  const allSites = await getCollection('sites');
-
-  // Count owned sites plus collaborations (in_cooperation_with_slug).
-  const siteCounts = new Map<string, number>();
-  const bump = (slug: string) => siteCounts.set(slug, (siteCounts.get(slug) ?? 0) + 1);
-  for (const site of allSites) {
-    bump(site.id.split('/')[0]);
-    if (site.data.in_cooperation_with_slug) bump(site.data.in_cooperation_with_slug);
-  }
-
-  const developersWithCounts = allDevelopers.map((dev) => ({
-    ...dev,
-    sitesCount: siteCounts.get(dev.id) ?? 0,
-  }));
-
-  const sortedDevelopers = developersWithCounts.sort((a, b) => {
-    const countDiff = b.sitesCount - a.sitesCount;
-    if (countDiff !== 0) return countDiff;
-    return (
-      new Date(b.data.latest_revision_created_at).getTime() -
-      new Date(a.data.latest_revision_created_at).getTime()
-    );
-  });
-
-  return paginate(sortedDevelopers, { pageSize: 12 });
+  return paginate(await developersBySiteCount(), { pageSize: DEVELOPERS_PER_PAGE });
 }) satisfies GetStaticPaths;
 
 const { page } = Astro.props;

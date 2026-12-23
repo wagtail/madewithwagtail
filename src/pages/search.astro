@@ -1,18 +1,32 @@
 ---
+import { getCollection } from 'astro:content';
 import Icon from '../components/Icon.astro';
 import { withBase } from '../helpers.ts';
+import { lookupImage } from '../images';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { PAGE_SIZE, sitePath } from '../showcase';
+
+// Pagefind indexes metadata values as text. Keep asset filenames out of results.
+const images: Record<string, string> = {};
+for (const site of await getCollection('sites')) {
+  const image = lookupImage(site.id, '.fill-1200x996.webp');
+  if (image) images[sitePath(site).normalize('NFC')] = image.src;
+}
+for (const developer of await getCollection('developers')) {
+  const logo = lookupImage(developer.id, '.max-120x120.webp');
+  if (logo) images[`/developers/${developer.id}/`.normalize('NFC')] = logo.src;
+}
 ---
 
 <BaseLayout
   title="Search"
   description="Search the Wagtail sites, developers, and facets in the Made with Wagtail showcase."
 >
-  <div class="site-content content-width">
+  <div class="finder content-width">
     <div class="banner">
       <h1>Search</h1>
       <div class="intro">
-        <p>Search the sites, developers, and collections in the showcase.</p>
+        <p>Find a website or developer in the Wagtail showcase.</p>
       </div>
     </div>
 
@@ -33,8 +47,19 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </form>
     </search>
 
-    <p class="search-status" data-search-status hidden></p>
-    <div class="search-results" data-search-results aria-live="polite"></div>
+    <fieldset class="kinds" aria-label="Result type">
+      <button type="button" data-kind="" aria-pressed="true">All results</button>
+      <button type="button" data-kind="Site" aria-pressed="false">Sites</button>
+      <button type="button" data-kind="Developer" aria-pressed="false">Developers</button>
+    </fieldset>
+    <p class="search-status" role="status" data-search-status hidden></p>
+    <div
+      class="search-results"
+      data-images={JSON.stringify(images)}
+      data-page-size={PAGE_SIZE}
+      data-search-results
+    ></div>
+    <button type="button" class="btn" hidden data-more>Show more results</button>
 
     <noscript>
       <p>
@@ -47,130 +72,149 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 </BaseLayout>
 
 <script>
-// Pagefind indexes the built site at build time and is served from
-// /pagefind/ — available in production builds only.
 const form = document.querySelector('[data-search-form]') as HTMLFormElement;
 const input = document.querySelector('[data-search-input]') as HTMLInputElement;
 const status = document.querySelector('[data-search-status]') as HTMLElement;
 const results = document.querySelector('[data-search-results]') as HTMLElement;
 
-type PagefindResult = {
-  data: () => Promise<{
-    url: string;
-    excerpt: string;
-    meta: {
-      title?: string;
-      author?: string;
-      description?: string;
-      tags?: string;
-    };
-  }>;
+const images: Record<string, string> = JSON.parse(results.dataset.images ?? '{}');
+const buttons = document.querySelectorAll<HTMLButtonElement>('[data-kind]');
+const more = document.querySelector('[data-more]') as HTMLButtonElement;
+type Result = {
+  url: string;
+  meta: { title: string; description?: string };
+  filters: { kind: string[] };
 };
-type Pagefind = { search: (query: string) => Promise<{ results: PagefindResult[] }> };
+type Pagefind = {
+  options: (options: { baseUrl: string }) => Promise<void>;
+  search: (
+    query: string,
+    options: { filters: Record<string, string> },
+  ) => Promise<{ results: Array<{ data: () => Promise<Result> }> }>;
+};
+const params = new URLSearchParams(location.search);
+input.value = params.get('q') ?? '';
+let kind = params.get('kind') ?? '';
+if (![...buttons].some((button) => button.dataset.kind === kind)) kind = '';
+let pagefind: Pagefind;
+let request = 0;
+const pageSize = Number(results.dataset.pageSize);
+let limit = pageSize;
 
-let pagefind: Pagefind | null = null;
-
-async function loadPagefind(): Promise<Pagefind | null> {
-  try {
-    // Astro 7 inlines this <script> before Vite replaces `__VITE_PRELOAD__`.
-    // A real `import()` is rewritten to use that marker and then throws
-    // `ReferenceError` on the live site (https://github.com/withastro/astro/issues/17265).
-    // Building the importer at runtime keeps Vite from rewriting it.
-    const url = '/pagefind/pagefind.js';
-    const load = new Function('url', 'return import(url)') as (url: string) => Promise<Pagefind>;
-    return await load(url);
-  } catch (error) {
-    console.error('Failed to load search', error);
-    return null;
+function render(item: Result) {
+  const link = document.createElement('a');
+  link.href = item.url;
+  const badge = document.createElement('span');
+  const type = item.filters.kind[0];
+  badge.className = 'badge';
+  if (type === 'Developer') badge.classList.add('developer-badge');
+  badge.textContent = type === 'Developer' ? 'Developer profile' : 'Site';
+  const title = document.createElement('h2');
+  title.textContent = item.meta.title;
+  const preview = document.createElement('span');
+  preview.className = type === 'Developer' ? 'profile-preview' : 'site-preview';
+  preview.setAttribute('aria-hidden', 'true');
+  preview.textContent = item.meta.title.charAt(0).toUpperCase();
+  const path = decodeURIComponent(new URL(item.url, location.origin).pathname).normalize('NFC');
+  if (images[path]) {
+    const image = new Image();
+    image.alt = '';
+    image.loading = 'lazy';
+    image.onerror = () => image.remove();
+    image.src = images[path];
+    preview.append(image);
   }
-}
-
-function renderMessage(message: string) {
-  status.textContent = message;
-  status.hidden = false;
-}
-
-// Results are rendered from Pagefind's allowlisted metadata
-// (title, author, description, tags) — see the data-pagefind-* attributes
-// on the site and developer pages.
-function renderResults(
-  items: {
-    url: string;
-    excerpt: string;
-    meta: { title?: string; author?: string; description?: string; tags?: string };
-  }[],
-) {
-  results.innerHTML = '';
-  for (const item of items) {
-    const element = document.createElement('div');
-    element.className = 'search-results__item';
-    const title = document.createElement('h3');
-    title.className = 'search-results__title';
-    const link = document.createElement('a');
-    link.href = item.url;
-    link.textContent = item.meta.title ?? item.url;
-    title.append(link);
-    element.append(title);
-    if (item.meta.author && item.meta.author !== item.meta.title) {
-      const author = document.createElement('p');
-      author.className = 'search-results__author';
-      author.textContent = `Made by ${item.meta.author}`;
-      element.append(author);
-    }
-    const excerpt = document.createElement('p');
-    excerpt.className = 'search-results__description';
-    excerpt.innerHTML = item.excerpt;
-    element.append(excerpt);
-    if (item.meta.tags) {
-      const tags = document.createElement('p');
-      tags.className = 'search-results__tags';
-      tags.textContent = item.meta.tags;
-      element.append(tags);
-    }
-    results.append(element);
+  const text = document.createElement('div');
+  text.append(badge, title);
+  link.append(preview, text);
+  if (item.meta.description) {
+    const description = document.createElement('p');
+    description.textContent = item.meta.description;
+    text.append(description);
   }
+  return link;
 }
 
-let debounce: ReturnType<typeof setTimeout> | undefined;
-const search = async () => {
+async function search() {
+  const id = ++request;
   const query = input.value.trim();
+  const url = new URL(location.href);
+  for (const [key, value] of Object.entries({ q: query, kind })) {
+    if (value) url.searchParams.set(key, value);
+    else url.searchParams.delete(key);
+  }
+  history.replaceState(null, '', url);
+  for (const button of buttons)
+    button.setAttribute('aria-pressed', String(button.dataset.kind === kind));
+  more.hidden = true;
+  status.hidden = false;
   if (query.length < 2) {
-    status.hidden = true;
-    results.innerHTML = '';
+    status.textContent = query ? 'Enter at least two characters.' : '';
+    results.replaceChildren();
     return;
   }
-  if (!pagefind) return;
-  const response = await pagefind.search(query);
-  const items = await Promise.all(response.results.slice(0, 20).map((result) => result.data()));
-  renderMessage(
-    items.length === 0
-      ? `No results for “${query}”.`
-      : `${response.results.length} result${response.results.length === 1 ? '' : 's'} for “${query}”.`,
-  );
-  renderResults(items);
-};
+  status.textContent = 'Searching…';
+  try {
+    const response = await pagefind.search(query, { filters: kind ? { kind } : {} });
+    const items = await Promise.all(
+      response.results.slice(0, limit).map((result) => result.data()),
+    );
+    if (id !== request) return;
+    const count = response.results.length;
+    status.textContent = count
+      ? `${count} result${count === 1 ? '' : 's'} for “${query}”`
+      : `No results for “${query}”. Try another search or result type.`;
+    results.replaceChildren(...items.map(render));
+    more.hidden = count <= limit;
+    if (limit > pageSize) results.querySelectorAll('a')[limit - pageSize]?.focus();
+  } catch {
+    if (id !== request) return;
+    results.replaceChildren();
+    status.textContent = 'Search is unavailable. Please try again later.';
+  }
+}
 
 async function init() {
-  pagefind = await loadPagefind();
-  if (!pagefind) {
-    renderMessage('Search is available on the production site only.');
+  try {
+    // In development, reuse the index from the most recent production build.
+    const url = import.meta.env.DEV ? '/dist/pagefind/pagefind.js' : '/pagefind/pagefind.js';
+    const moduleUrl = new URL(url, location.origin).href;
+    pagefind = await import(/* @vite-ignore */ moduleUrl);
+    await pagefind.options({ baseUrl: '/' });
+  } catch {
+    status.hidden = false;
+    status.textContent = import.meta.env.DEV
+      ? 'Run pnpm build to create the local search index.'
+      : 'Search is unavailable. Please try again later.';
     return;
+  }
+  let debounce: ReturnType<typeof setTimeout>;
+  function reset() {
+    clearTimeout(debounce);
+    limit = pageSize;
+    search();
   }
   form.addEventListener('submit', (event) => {
     event.preventDefault();
-    search();
+    reset();
   });
   input.addEventListener('input', () => {
+    request++;
+    more.hidden = true;
     clearTimeout(debounce);
-    debounce = setTimeout(search, 200);
+    debounce = setTimeout(reset, 180);
   });
-  // Prefill from ?q= for search links from other pages.
-  const query = new URLSearchParams(window.location.search).get('q');
-  if (query) {
-    input.value = query;
-    search();
+  for (const button of buttons) {
+    button.onclick = () => {
+      kind = button.dataset.kind ?? '';
+      reset();
+    };
   }
+  more.onclick = () => {
+    limit += pageSize;
+    search();
+  };
+  reset();
 }
-
 init();
 </script>

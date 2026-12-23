@@ -1,0 +1,967 @@
+$spotlight-lift: -0.75rem;
+$compact: 0.625rem;
+$tight: 0.35rem;
+$tiny: 0.1rem;
+$lead: 1.125rem;
+$tablet: 62rem;
+$narrow: 48rem;
+$phone: 38rem;
+$mini: 24rem;
+$ink: #12161a;
+$muted: #535d65;
+$line: #d7dce0;
+$sky: #c9e9ff;
+$white: #fff;
+$blue: #135591;
+$font: 'DM Sans Variable', sans-serif;
+$normal: 500;
+$medium: 620;
+$bold: 720;
+$small: 0.875rem;
+$body: 1rem;
+$large: 1.25rem;
+$title: clamp(2.5rem, 5vw, 4rem);
+$xs: 0.5rem;
+$s: 1rem;
+$m: 1.5rem;
+$l: 2rem;
+$xl: 3rem;
+$xxl: 5rem;
+$zero: 0;
+$layer: 2;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: $zero;
+  color: $ink;
+  font: 1rem/1.55 $font;
+  overflow-wrap: anywhere;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+main {
+  min-height: 70vh;
+}
+
+.content-width {
+  width: min(89%, 84rem);
+  margin-inline: auto;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: $blue;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+summary {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd {
+  margin: $zero;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: $bold;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+h1 {
+  font-size: $title;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+}
+
+p + p {
+  margin-top: $s;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.i {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+
+.u-sr-only,
+.skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+:focus-visible {
+  outline: 3px solid $blue;
+  outline-offset: 4px;
+}
+
+.masthead .content-width,
+nav,
+.brand,
+.search-link,
+.btn,
+footer .content-width,
+.toolbar,
+.filters,
+summary,
+.options a,
+.pager,
+.breadcrumb,
+.breadcrumb li,
+.pagination,
+.company-listing,
+.company,
+.icon-text,
+.btn-group {
+  display: flex;
+  align-items: center;
+  gap: $xs;
+}
+
+.masthead .content-width {
+  min-height: 5.25rem;
+  justify-content: space-between;
+}
+
+.masthead a,
+footer a,
+.toolbar a,
+.btn,
+.site-card,
+.pagination a,
+.company-listing {
+  text-decoration: none;
+}
+
+.brand {
+  font-size: $large;
+  font-weight: $bold;
+  letter-spacing: -0.05em;
+  gap: $zero;
+  white-space: nowrap;
+}
+
+.brand img {
+  margin-inline-start: $tight;
+  // Align the wordmark with the prefix, allowing for the bird’s tail.
+  transform: translateY(-7%);
+}
+
+.masthead nav {
+  gap: $l;
+  font-weight: $medium;
+}
+
+.btn {
+  display: inline-flex;
+  border: 0;
+  justify-content: center;
+  background: $ink;
+  color: $white;
+  font-weight: $medium;
+  border-radius: 2rem;
+  padding: $compact $m;
+}
+
+.btn:hover {
+  background: $blue;
+  color: $white;
+}
+
+footer {
+  background: $ink;
+  color: $white;
+  margin-top: $xxl;
+  padding-block: $xl;
+}
+
+footer .content-width {
+  gap: $m;
+  flex-wrap: wrap;
+}
+
+footer strong {
+  margin-inline-end: auto;
+}
+
+footer a:hover {
+  color: $sky;
+}
+
+.sky {
+  overflow: clip;
+  background: $sky;
+}
+
+.hero {
+  position: relative;
+  padding-block: clamp(3rem, 4.8vw, 5rem);
+}
+
+.hero > div {
+  width: 57%;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5.45vw, 5.1rem);
+  line-height: 1;
+  letter-spacing: -0.065em;
+}
+
+.hero p {
+  font-size: clamp(1rem, 1.45vw, 1.375rem);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  margin-top: $s;
+}
+
+.spotlight {
+  display: inline-flex;
+  align-items: center;
+  gap: $s;
+  text-decoration: none;
+  margin-top: $l;
+}
+
+.spotlight span {
+  background: $ink;
+  color: $white;
+  border-radius: 2rem;
+  padding: $tight $compact;
+  font-size: $small;
+  white-space: nowrap;
+}
+
+.spotlight strong {
+  text-decoration: underline;
+  font-weight: $medium;
+}
+
+.spotlight img {
+  position: absolute;
+  width: 41%;
+  inset-inline-end: 0;
+  top: 15%;
+  border: 0.375rem solid $ink;
+  border-radius: 1.15rem 1.15rem 0 0;
+  box-shadow: 0 12px 32px #052e4552;
+}
+
+.toolbar {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-block: $l;
+  position: relative;
+}
+
+.toolbar nav {
+  gap: $m;
+}
+
+.toolbar nav a {
+  display: flex;
+  align-items: center;
+  gap: $xs;
+  font-size: $lead;
+  font-weight: $medium;
+  color: $muted;
+  padding-block: $xs;
+  border-bottom: 3px solid transparent;
+}
+
+.toolbar nav a[aria-current],
+.toolbar nav a:hover {
+  color: $ink;
+  border-color: $ink;
+}
+
+small {
+  font-size: $small;
+  font-weight: $normal;
+}
+
+.toolbar nav small {
+  background: #edf0f3;
+  padding: $tiny $xs;
+  border-radius: 1rem;
+}
+
+.filters {
+  flex-wrap: wrap;
+}
+
+.filters details {
+  position: relative;
+}
+
+summary {
+  list-style: none;
+  border: 1px solid #bcc3ca;
+  padding: $compact $s;
+  border-radius: 2rem;
+  font-weight: $normal;
+  gap: $s;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary:hover,
+details[open] summary,
+.selected {
+  background: $sky;
+  border-color: $ink;
+}
+
+.options {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + 0.5rem);
+  z-index: $layer;
+  background: $white;
+  border: 1px solid $line;
+  border-radius: 1rem;
+  padding: $xs;
+  max-height: min(23rem, 55vh);
+  overflow: auto;
+  width: 17rem;
+  box-shadow: 0 12px 40px #15191e1a;
+}
+
+.options a {
+  padding: $xs $s;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+}
+
+.options a:hover,
+.options [aria-current] {
+  background: $sky;
+}
+
+.collection + .collection {
+  margin-top: $xl;
+  border-top: 1px solid $line;
+  padding-top: $xl;
+}
+
+.collection h2:not(.u-sr-only) {
+  margin-bottom: $m;
+}
+
+.count {
+  color: $muted;
+  margin-block: $xs $m;
+}
+
+.count a {
+  margin-inline-start: $s;
+}
+
+.site-listing,
+.grid-float:not(.company) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: $l $m;
+}
+
+.site-card {
+  display: block;
+}
+
+.frame {
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--accent) 31%, $white);
+  padding: 8%;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.frame img {
+  width: 100%;
+  border-radius: 0.35rem;
+  box-shadow:
+    0 5px 15px #10182d24,
+    0 1px 3px #10182d15;
+}
+
+.site-card .frame {
+  aspect-ratio: 1.35;
+  padding: 5%;
+}
+
+.site-card img {
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  object-position: top;
+}
+
+.caption {
+  display: block;
+  margin-top: $s;
+  font-size: $large;
+  letter-spacing: -0.035em;
+  font-weight: $bold;
+}
+
+.site-card:is(:hover, :focus-visible) .frame {
+  background-color: color-mix(in srgb, var(--accent) 48%, $white);
+}
+
+.site-card:is(:hover, :focus-visible) .caption {
+  text-decoration: underline;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .spotlight img {
+    transition: transform 0.25s;
+  }
+
+  .spotlight:is(:hover, :focus-visible) img {
+    transform: translateY($spotlight-lift);
+  }
+
+  .site-card .frame {
+    transition: background-color 0.2s;
+  }
+}
+
+.center {
+  text-align: center;
+  margin-top: $xl;
+}
+
+.banner {
+  padding-block: $xl $m;
+}
+
+.intro,
+.story,
+.company__description {
+  max-width: 68ch;
+  font-size: $lead;
+  margin-block: $s $l;
+}
+
+.banner + .toolbar {
+  margin-top: $zero;
+}
+
+.back,
+.breadcrumb {
+  margin-block: $l;
+}
+
+.back {
+  display: inline-block;
+}
+
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  gap: $xl;
+  align-items: start;
+}
+
+.project .frame {
+  background: color-mix(in srgb, var(--accent) 48%, $white);
+}
+
+.facts h1 {
+  font-size: clamp(2.25rem, 4vw, 4rem);
+}
+
+.facts .btn {
+  margin-block: $m;
+  background: color-mix(in srgb, var(--accent) 48%, $ink);
+}
+
+.facts .btn:hover {
+  background: $ink;
+}
+
+dl div {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  border-top: 1px solid $line;
+  padding-block: $s;
+  gap: $xs;
+}
+
+dt {
+  color: $muted;
+}
+
+dd {
+  font-weight: $medium;
+  display: flex;
+  flex-wrap: wrap;
+  gap: $xs $s;
+}
+
+.story {
+  margin-top: $l;
+}
+
+.portfolio {
+  margin-block: $l;
+}
+
+.btn-group,
+.company {
+  flex-wrap: wrap;
+  gap: $s;
+  margin-block: $s;
+}
+
+.browse-section {
+  margin-top: $l;
+}
+
+.browse-section ul {
+  columns: 3 17rem;
+  column-gap: $xl;
+  padding: $zero;
+  margin-top: $s;
+  list-style: none;
+}
+
+.browse-section li {
+  break-inside: avoid;
+  border-bottom: 1px solid $line;
+}
+
+.browse-section a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: $compact $xs;
+  gap: $xs;
+  font-size: $lead;
+  font-weight: $medium;
+  text-decoration: none;
+}
+
+.browse-section a:hover,
+.browse-section a:focus-visible {
+  background: $sky;
+  text-decoration: underline;
+}
+
+.browse-section a > span {
+  font-size: $body;
+  color: $muted;
+  font-variant-numeric: tabular-nums;
+}
+
+.pagination,
+.pager {
+  justify-content: center;
+  margin-block: $xl;
+}
+
+.pagination,
+.breadcrumb,
+.company__info {
+  list-style: none;
+  padding: $zero;
+}
+
+.pagination li > * {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+}
+
+.pagination__link:hover {
+  background: $sky;
+}
+
+.pagination__current {
+  background: $ink;
+  color: $white;
+}
+
+.pagination__inactive {
+  opacity: 0.35;
+}
+
+.company-listing {
+  height: 100%;
+  border: 1px solid $line;
+  border-radius: 1rem;
+  padding: $s;
+  gap: $s;
+}
+
+.company-listing:hover {
+  border-color: $ink;
+}
+
+.media__image {
+  flex: 0 0 23%;
+}
+
+.company-listing h4 {
+  font-size: $large;
+}
+
+.company-listing p,
+.last-updated {
+  color: $muted;
+  font-size: $small;
+  margin-top: $xs;
+}
+
+.company__info {
+  margin-top: $s;
+}
+
+.breadcrumb svg {
+  margin-inline-start: $xs;
+}
+@media (max-width: $tablet) {
+  .site-listing,
+  .grid-float:not(.company) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .toolbar,
+  .masthead nav {
+    gap: $s;
+  }
+
+  .filters details {
+    position: static;
+  }
+
+  .options {
+    width: 100%;
+  }
+
+  .project {
+    grid-template-columns: 1fr 1fr;
+    gap: $m;
+  }
+}
+@media (max-width: $narrow) {
+  .brand {
+    font-size: $body;
+  }
+
+  .brand img {
+    width: 6rem;
+    transform: translateY(-5%);
+  }
+
+  .masthead .content-width {
+    min-height: 4.4rem;
+  }
+
+  .search-link span {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    overflow: hidden;
+  }
+
+  .directory {
+    display: none;
+  }
+
+  .masthead .btn {
+    white-space: nowrap;
+    font-size: $small;
+    padding: $xs $s;
+  }
+
+  .toolbar {
+    margin-block: $m;
+  }
+
+  .project {
+    grid-template-columns: 1fr;
+  }
+
+  footer strong {
+    width: 100%;
+  }
+
+  .hero {
+    padding-block: $l $zero;
+  }
+
+  .hero > div {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 9vw, 3.75rem);
+  }
+
+  .spotlight {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: $xs;
+    margin-top: $m;
+    font-size: $small;
+  }
+
+  .spotlight img {
+    grid-column: 1 / -1;
+    position: static;
+    margin-top: $s;
+    width: 100%;
+    aspect-ratio: 1.95;
+    margin-bottom: $spotlight-lift;
+    border-width: 0.25rem;
+    border-bottom: 0;
+    object-fit: cover;
+    object-position: top;
+  }
+}
+@media (max-width: $phone) {
+  .site-listing,
+  .grid-float:not(.company) {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    gap: $tight;
+  }
+
+  summary {
+    font-size: $small;
+    padding: $xs $compact;
+    gap: $tight;
+  }
+
+  .masthead nav {
+    gap: $xs;
+  }
+
+  .masthead .btn svg {
+    display: none;
+  }
+
+  .pagination {
+    gap: $zero;
+  }
+
+  .pagination li > * {
+    width: 2.2rem;
+  }
+}
+@media (max-width: $mini) {
+  .brand {
+    font-size: $small;
+  }
+
+  .brand img {
+    width: clamp(4rem, 20vw, 4.8rem);
+  }
+
+  .masthead .btn {
+    padding: $xs;
+  }
+
+  summary {
+    padding: $xs $tight;
+  }
+}
+
+.finder {
+  max-width: 54rem;
+}
+
+.search-form,
+.kinds {
+  display: flex;
+  gap: $xs;
+  align-items: center;
+}
+
+.search-form {
+  border: 1px solid $ink;
+  padding: $xs;
+  border-radius: 3rem;
+}
+
+.search-form input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  padding-inline: $s;
+  background: transparent;
+  font-size: $lead;
+}
+
+.search-form .btn {
+  width: 3rem;
+  height: 3rem;
+  padding: $zero;
+}
+
+.kinds {
+  padding: $zero;
+  border: 0;
+  margin-inline: $zero;
+  margin-block: $m;
+  flex-wrap: wrap;
+}
+
+.kinds button,
+.badge {
+  background: #edf0f3;
+  border: 0;
+  border-radius: 2rem;
+  font-weight: $medium;
+  font-size: $small;
+  padding: $xs $s;
+}
+
+.kinds button[aria-pressed='true'] {
+  background: $ink;
+  color: $white;
+}
+
+.kinds button:hover {
+  box-shadow: 0 0 0 1px $ink;
+}
+
+.search-results {
+  margin-block: $s;
+}
+
+.site-preview,
+.profile-preview {
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  font-size: $large;
+  font-weight: $bold;
+  background: $sky;
+  border: 1px solid $line;
+  width: 100%;
+  aspect-ratio: 1200/996;
+  border-radius: 0.5rem;
+}
+
+.profile-preview {
+  aspect-ratio: 1;
+  max-width: 6rem;
+  justify-self: center;
+  border-radius: 50%;
+  background: #ffe6ab;
+}
+
+.search-results img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: $white;
+}
+
+.profile-preview img {
+  object-fit: contain;
+  padding: 10%;
+}
+
+.search-results a {
+  display: grid;
+  grid-template-columns: 21% 1fr;
+  align-items: center;
+  gap: $m;
+  border-top: 1px solid $line;
+  padding-block: $m;
+  text-decoration: none;
+}
+
+.search-results h2 {
+  font-size: $large;
+  margin-block: $xs;
+}
+
+.search-results a:hover h2 {
+  text-decoration: underline;
+}
+
+.badge {
+  display: inline-block;
+  background: $sky;
+  padding: $tight $s;
+}
+
+.developer-badge {
+  background: #ffe6ab;
+}
+@media (max-width: $phone) {
+  .search-results a {
+    align-items: start;
+    gap: $s;
+    grid-template-columns: 25% 1fr;
+  }
+
+  .search-results p {
+    font-size: $small;
+  }
+
+  .kinds button {
+    padding: $xs;
+  }
+
+  .search-form input {
+    font-size: $body;
+    padding-inline: $xs;
+  }
+}

@@ -1,49 +1,49 @@
 ---
 import { getCollection } from 'astro:content';
-import TagPills from '../../components/TagPills.astro';
-import { FACETS, type FacetKey, facetLabel, facetValues } from '../../facets.ts';
-import { withBase } from '../../helpers.ts';
+import { type FacetKey, facetValues } from '../../facets';
+import { withBase } from '../../helpers';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const allSites = await getCollection('sites');
-
-const facetSections = (Object.keys(FACETS) as FacetKey[]).map((facet) => ({
-  facet,
-  label: facetLabel(facet),
-  values: facetValues(facet, allSites),
-}));
-const totalFacets = facetSections.reduce((sum, section) => sum + section.values.length, 0);
+const headings: Record<FacetKey, string> = {
+  sector: 'Sectors',
+  type: 'Site types',
+  tech: 'Technologies',
+  capability: 'Capabilities',
+};
+const sections = (Object.keys(headings) as FacetKey[])
+  .map((facet) => ({
+    facet,
+    values: facetValues(facet, allSites)
+      .filter(({ count }) => count >= 3)
+      .sort((a, b) => a.display.localeCompare(b.display, 'en')),
+  }))
+  .filter(({ values }) => values.length);
 ---
 
 <BaseLayout
   title="Browse sites"
-  description={`Browse ${allSites.length} Wagtail sites by sector, site type, or capability across ${totalFacets} collections.`}
+  description={`Browse ${allSites.length} Wagtail sites by sector, site type, technology or capability.`}
 >
-  <div class="site-content content-width">
+  <div class="content-width">
     <div class="banner">
       <h1>Browse sites</h1>
-      <div class="intro">
-        <p>
-          Browse the {allSites.length} sites in the showcase by sector, site type, or capability —
-          {' '}{totalFacets}{' '}
-          collections in total.
-        </p>
-        <a href={withBase('/')}>Show all sites</a>
-      </div>
+      <a href={withBase('/page/1/')}>View all {allSites.length} sites</a>
     </div>
-
-    {facetSections.map((section) => (
-      <div class="vertical-top">
-        <h2>{section.label}</h2>
-        <TagPills
-          facet={section.facet}
-          values={section.values.map((value) => ({
-            name: value.display,
-            slug: value.slug,
-            count: value.count,
-          }))}
-        />
-      </div>
+    {sections.map(({ facet, values }) => (
+      <section class="browse-section">
+        <h2>{headings[facet]}</h2>
+        <ul>
+          {values.map(({ slug, display, count }) => (
+            <li>
+              <a href={withBase(`/sites/${facet}/${slug}/`)}>
+                {display}
+                <span>{count}<span class="u-sr-only"> sites</span></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
     ))}
   </div>
 </BaseLayout>
