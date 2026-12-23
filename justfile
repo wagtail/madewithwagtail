@@ -41,3 +41,11 @@ refresh-sites *args:
 # Refresh developer profiles (logos, online profile links).
 refresh-profiles *args:
     ./scripts/submissions/refresh_sites.py profiles {{args}}
+
+# Update all site metrics from the global CrUX list or a local CSV / CSV.gz.
+sync-crux *args:
+    pnpm run sync:crux {{args}}
+
+# Collect mobile Lighthouse reports, updating the central metrics file.
+refresh-lighthouse *args:
+    pnpm run refresh:lighthouse {{args}}
