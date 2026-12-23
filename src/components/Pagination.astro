@@ -19,8 +19,14 @@ const { page } = Astro.props;
 
 const showPagination = page.lastPage > 1;
 
+// Pages are served from directories, so link to the trailing-slash URL
+// directly rather than via a redirect. Astro's paginate() omits it.
+const slashed = (url: string | undefined) => (url && !url.endsWith('/') ? `${url}/` : url);
+const prevUrl = slashed(page.url.prev);
+const nextUrl = slashed(page.url.next);
+
 const numberedPageUrl = (n: number) => {
-  if (n === 1) return page.url.first ?? page.url.current;
+  if (n === 1) return slashed(page.url.first ?? page.url.current);
   // Numbered pages live at /page/N; derive the pattern from the last page's URL.
   return (page.url.last ?? page.url.current).replace(/\/\d+\/?$/, `/${n}/`);
 };
@@ -35,8 +41,8 @@ const paginationWindow = Array.from({ length: page.lastPage }, (_, i) => i + 1).
 {showPagination && (
   <ul class="pagination">
     <li class="pagination__item">
-      {page.url.prev ? (
-        <a aria-label="Previous page" href={page.url.prev} class="pagination__link">
+      {prevUrl ? (
+        <a aria-label="Previous page" href={prevUrl} class="pagination__link">
           <Icon name="arrow-left" class="pagination__arrow" />
         </a>
       ) : (
@@ -62,8 +68,8 @@ const paginationWindow = Array.from({ length: page.lastPage }, (_, i) => i + 1).
     ))}
 
   <li class="pagination__item">
-    {page.url.next ? (
-      <a aria-label="Next page" href={page.url.next} class="pagination__link">
+    {nextUrl ? (
+      <a aria-label="Next page" href={nextUrl} class="pagination__link">
         <Icon name="arrow-right" class="pagination__arrow" />
       </a>
     ) : (

@@ -52,7 +52,11 @@ const ogImage = screenshot
 // breadcrumb trail (Home > All sites > <Site>).
 const sitePageUrl = absoluteUrl(sitePath(siteEntry));
 const parentDevUrl = parentDev ? absoluteUrl(`/developers/${parentDev.id}/`) : null;
-const pageDescription = markdownExcerpt(siteEntry.body);
+// Sites without a write-up get a generated description, rather than the
+// site-wide default shared with every other page.
+const pageDescription =
+  markdownExcerpt(siteEntry.body) ??
+  `${siteEntry.data.title} is a website built with Wagtail, the Django CMS${pageAuthor ? `, by ${pageAuthor}` : ''}.`;
 const jsonLd = [
   creativeWorkNode({
     path: sitePath(siteEntry),

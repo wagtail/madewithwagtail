@@ -81,7 +81,11 @@ const jsonLd = [
 ];
 ---
 
-<BaseLayout title={developer.data.title} description={pageDescription} jsonLd={jsonLd}>
+<BaseLayout
+  title={`${developer.data.title} – Wagtail developer`}
+  description={pageDescription}
+  jsonLd={jsonLd}
+>
   <div class="site-content content-width">
     <Breadcrumbs ancestors={[{ title: 'Developers', url: withBase('/developers/') }]} />
 

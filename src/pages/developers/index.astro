@@ -9,6 +9,7 @@ import { collectionPageNode } from '../../schema.ts';
 const sortedDevelopers = await developersBySiteCount();
 const pageDevelopers = sortedDevelopers.slice(0, DEVELOPERS_PER_PAGE);
 const totalPages = Math.ceil(sortedDevelopers.length / DEVELOPERS_PER_PAGE);
+const description = `${sortedDevelopers.length} agencies and developers building sites with Wagtail, the Django CMS, ranked by the number of sites they have on Made with Wagtail.`;
 
 // Listing schema for the 12 developer cards on this page.
 const jsonLd = [
@@ -23,7 +24,7 @@ const jsonLd = [
 ];
 ---
 
-<BaseLayout title="Developers" jsonLd={jsonLd}>
+<BaseLayout title="Developers" description={description} jsonLd={jsonLd}>
   <div class="content-width">
     <div class="banner">
       <h1>Developers</h1>
@@ -53,9 +54,9 @@ const jsonLd = [
           url: {
             current: withBase('/developers/'),
             prev: undefined,
-            next: withBase('/developers/page/2'),
+            next: withBase('/developers/page/2/'),
             first: undefined,
-            last: withBase(`/developers/page/${totalPages}`),
+            last: withBase(`/developers/page/${totalPages}/`),
           },
         }}
       />

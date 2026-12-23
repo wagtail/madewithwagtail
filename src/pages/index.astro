@@ -29,7 +29,10 @@ const jsonLd = [
 ];
 ---
 
-<BaseLayout jsonLd={jsonLd}>
+<BaseLayout
+  description={`A showcase of ${sites.length} websites built with Wagtail, the open source Django CMS, and the agencies and developers behind them.`}
+  jsonLd={jsonLd}
+>
   <div class="sky">
     <div class="content-width hero">
       <div>
