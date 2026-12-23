@@ -409,6 +409,12 @@ details[open] summary,
   gap: $l $m;
 }
 
+.site-listing,
+ul.grid-float {
+  list-style: none;
+  padding: $zero;
+}
+
 .site-card {
   display: block;
 }

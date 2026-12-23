@@ -64,7 +64,9 @@ if (path)
       {summary}{' '}
       {path && <a href="/page/1/">Clear filters</a>}
     </p>
-    <div class="site-listing">{sites.map((site,i)=><SiteCard site={site} eager={i<3}/>)}</div>
+    <ul class="site-listing">
+      {sites.map((site,i)=><li><SiteCard site={site} eager={i<3}/></li>)}
+    </ul>
     <Pagination
       page={{currentPage:current,lastPage:last,total,url:{current:url(current),first:url(1),last:url(last),prev:current>1?url(current-1):undefined,next:current<last?url(current+1):undefined}}}
     />

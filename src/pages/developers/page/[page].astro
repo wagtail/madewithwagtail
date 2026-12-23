@@ -49,7 +49,7 @@ interface PaginatedDeveloper {
     <div class="banner">
       <h1>Developers</h1>
     </div>
-    <div class="grid-float">
+    <ul class="grid-float">
       {page.data.map((dev: PaginatedDeveloper) => (
         <DeveloperCard
           title={dev.data.title}
@@ -59,7 +59,7 @@ interface PaginatedDeveloper {
           sitesCount={dev.sitesCount ?? 0}
         />
       ))}
-    </div>
+    </ul>
 
     <Pagination page={page} />
   </div>
