@@ -32,7 +32,7 @@ serve:
 
 # Run the submission pipeline tests.
 test-submissions:
-    uv run --with 'pytest, pydantic, pyyaml, python-slugify, httpx, pillow' pytest tests/submissions
+    uv run --with-requirements tests/submissions/requirements.txt pytest tests/submissions
 
 # Refresh site listings (screenshots, technologies, canonical URLs).
 refresh-sites *args:

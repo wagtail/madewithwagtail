@@ -26,9 +26,14 @@ just build            # Build the production site to `dist/`.
 just check            # Run the Astro type checker.
 just lint             # Run all linters (Biome, Stylelint, prek).
 just format           # Run all formatters.
-just test-submissions # Run the submission pipeline tests.
+pnpm test             # Run the TypeScript facet tests.
+just test-submissions # Run the Python submission tests with uv.
 just help             # List all the justfile recipes.
 ```
+
+Both suites use [Hegel](https://github.com/hegeldev/hegel) to generate test cases.
+When a property fails, Hegel prints a reduced example and instructions for replaying it.
+The local example cache in `.hegel/` is ignored by Git.
 
 ## How the site works
 

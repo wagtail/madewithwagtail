@@ -16,7 +16,8 @@
     "lint:css": "stylelint --report-needless-disables --report-unscoped-disables 'src/**/*.{css,scss}'",
     "format": "pnpm run format:code && pnpm run format:css",
     "format:code": "biome check --write .",
-    "format:css": "prettier --write 'src/**/*.{md,css,scss}'"
+    "format:css": "prettier --write 'src/**/*.{md,css,scss}'",
+    "test": "node --experimental-strip-types --test tests/facets.test.ts"
   },
   "dependencies": {
     "@astrojs/react": "^6.0.0",
@@ -30,6 +31,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
     "@biomejs/biome": "^2.5.12",
+    "@hegeldev/hegel": "0.6.8",
     "@wagtail/stylelint-config-wagtail": "^2.0.0",
     "pagefind": "^1.5.2",
     "prettier": "^3.9.6",

@@ -8,6 +8,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import TYPE_CHECKING
 
+import yaml
 from PIL import Image
 
 from .images import assert_webp, encode_logo, encode_screenshot
@@ -16,21 +17,28 @@ if TYPE_CHECKING:
     from .proposal import Proposal
 
 
-def read_frontmatter(path: Path) -> dict:
-    """Minimal frontmatter reader: YAML between the first two --- lines."""
-    text = path.read_text(encoding="utf-8")
-    if not text.startswith("---"):
-        return {}
-    _, fm, _ = text.split("---", 2)
-    import yaml
+# Only a line of its own closes the block. Inline dashes belong to the YAML.
+FRONTMATTER_SPLIT_RE = re.compile(
+    r"\A---\n(.*?)^---(?:\n|\Z)", re.DOTALL | re.MULTILINE
+)
 
-    data = yaml.safe_load(fm)
-    return data if isinstance(data, dict) else {}
+
+def _read_markdown(path: Path) -> tuple[dict | None, str]:
+    """Return the frontmatter mapping and the untrimmed Markdown body."""
+    text = path.read_text(encoding="utf-8")
+    match = FRONTMATTER_SPLIT_RE.match(text)
+    if not match:
+        return None, text
+    data = yaml.safe_load(match.group(1))
+    return (data if isinstance(data, dict) else None), text[match.end() :]
+
+
+def read_frontmatter(path: Path) -> dict:
+    data, _ = _read_markdown(path)
+    return data or {}
 
 
 def frontmatter_block(data: dict) -> str:
-    import yaml
-
     # Optional fields left unset are omitted rather than written as null:
     # the Astro schemas default them, and `key: null` in committed content
     # is noise reviewers shouldn't see.
@@ -104,20 +112,12 @@ def profile_updates(p: Proposal) -> dict[str, str]:
     }
 
 
-# Frontmatter occupies the file's first "---\n...\n---\n" block; the profile
-# text follows it. Values containing '---' cannot mis-split the extraction.
-FRONTMATTER_SPLIT_RE = re.compile(r"\A---\n(.*?)\n---\n", re.DOTALL)
-
-
 def write_frontmatter_file(path: Path, data: dict) -> None:
-    """Rewrite only the frontmatter block of a content file, preserving the
-    body. A missing file is created with no body."""
-    text = path.read_text(encoding="utf-8") if path.exists() else ""
-    match = FRONTMATTER_SPLIT_RE.match(text)
-    body = text[match.end() :].strip() if match else text.strip()
-    path.write_text(
-        frontmatter_block(data) + (f"\n{body}\n" if body else ""), encoding="utf-8"
-    )
+    """Replace the frontmatter without trimming significant Markdown whitespace."""
+    body = ""
+    if path.exists():
+        _, body = _read_markdown(path)
+    path.write_text(frontmatter_block(data) + body, encoding="utf-8")
 
 
 def update_developer_profile(path: Path, p: Proposal) -> bool:
@@ -131,21 +131,15 @@ def update_developer_profile(path: Path, p: Proposal) -> bool:
     updates = profile_updates(p)
     if not updates or not path.exists():
         return False
-    text = path.read_text(encoding="utf-8")
-    match = FRONTMATTER_SPLIT_RE.match(text)
-    if not match:
-        return False
-    import yaml
-
-    data = yaml.safe_load(match.group(1))
-    if not isinstance(data, dict):
+    data, body = _read_markdown(path)
+    if data is None:
         return False
     changed = {key: value for key, value in updates.items() if data.get(key) != value}
     if not changed:
         return False
     data.update(changed)
     data["latest_revision_created_at"] = iso(p.submitted_at)
-    write_frontmatter_file(path, data)
+    path.write_text(frontmatter_block(data) + body, encoding="utf-8")
     return True
 
 

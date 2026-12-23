@@ -29,8 +29,11 @@ export function facetValues(
   const field = FACETS[facet];
   const values = new Map<string, FacetValue>();
   for (const site of sites) {
+    const seen = new Set<string>();
     for (const value of site.data[field] ?? []) {
       const slug = facetSlug(value);
+      if (seen.has(slug)) continue;
+      seen.add(slug);
       const existing = values.get(slug);
       if (existing) {
         existing.count += 1;

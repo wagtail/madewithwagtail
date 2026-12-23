@@ -13,7 +13,7 @@
       "!**/.astro",
       "!**/src/assets",
       "!local",
-      "!tests",
+      "!tests/submissions",
       "!legacy"
     ]
   },

@@ -30,3 +30,6 @@ local/
 
 # SDD worktrees
 .worktrees/
+
+# Local Hegel examples for replay
+.hegel/

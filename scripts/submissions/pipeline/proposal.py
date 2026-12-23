@@ -184,6 +184,7 @@ def parse_issue_form_body(
     Blank optional fields arrive as the `_No response_` placeholder and
     are reported as unset (empty list).
     """
+    body = body.replace("\r\n", "\n")
     matches = list(SECTION_RE.finditer(body))
     if not any(match.group("heading") == "Site URL" for match in matches):
         raise FormParseError("Issue body does not look like a site submission form.")

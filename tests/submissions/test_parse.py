@@ -65,8 +65,9 @@ https://example.co/icon.png
 
 
 class TestParseIssueFormBody:
-    def test_parses_all_sections(self):
-        result = parse_issue_form_body(FORM_BODY)
+    @pytest.mark.parametrize("newline", ["\n", "\r\n"])
+    def test_parses_all_sections(self, newline):
+        result = parse_issue_form_body(FORM_BODY.replace("\n", newline))
         assert result["Site URL"] == "https://example.com"
         assert result["Sector"] == ["technology", "education"]
         assert result["Site type"] == ["blog", "portfolio"]

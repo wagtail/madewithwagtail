@@ -28,6 +28,12 @@ jobs:
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       - run: pnpm install --frozen-lockfile
       - run: pnpm run lint
+      - run: pnpm test
+      - name: Run submission tests
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -r tests/submissions/requirements.txt
+          .venv/bin/python -m pytest tests/submissions
       - run: pnpm run check
       # Build for GitHub Pages on main, normal build otherwise.
       - uses: withastro/action@e84f40bd8d2caa9e768ec82ad30dd81f0b280853 # v6.1.2

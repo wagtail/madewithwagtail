@@ -3,7 +3,13 @@ from pathlib import Path
 
 import yaml
 
-from pipeline.content import developer_markdown, output_paths, site_markdown
+from pipeline.content import (
+    developer_markdown,
+    output_paths,
+    read_frontmatter,
+    site_markdown,
+    write_frontmatter_file,
+)
 from pipeline.proposal import Proposal
 from test_proposal import make_proposal_kwargs
 
@@ -26,6 +32,13 @@ def frontmatter_of(text: str) -> dict:
 
 
 class TestSiteMarkdown:
+    def test_read_frontmatter_with_inline_dashes(self, tmp_path):
+        path = tmp_path / "index.md"
+        path.write_text(site_markdown(make_proposal(site_title="A---B")), encoding="utf-8")
+        data = read_frontmatter(path)
+        assert data["title"] == "A---B"
+        assert data["site_url"] == "https://example.com"
+
     def test_frontmatter_parses_and_matches(self):
         p = make_proposal(site_description="A wonderful site about things.")
         text = site_markdown(p)
@@ -109,8 +122,6 @@ class TestOutputPaths:
 
 class TestWriteFrontmatterFile:
     def test_rewrites_frontmatter_and_preserves_body(self, tmp_path):
-        from pipeline.content import read_frontmatter, write_frontmatter_file
-
         index = tmp_path / "index.md"
         index.write_text(
             "---\ntitle: Old\nsite_url: https://old.example/\n---\n\nBody text here.\n",
@@ -126,8 +137,6 @@ class TestWriteFrontmatterFile:
         }
 
     def test_writes_bodyless_file(self, tmp_path):
-        from pipeline.content import write_frontmatter_file
-
         index = tmp_path / "index.md"
         write_frontmatter_file(index, {"title": "Only frontmatter"})
         assert index.read_text(encoding="utf-8") == "---\ntitle: Only frontmatter\n---\n"

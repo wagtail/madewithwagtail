@@ -164,6 +164,7 @@ def extract_site_name(html: str) -> str | None:
     parser = _MetaTitleParser()
     try:
         parser.feed(html)
+        parser.close()  # Flush buffered text from an unclosed title.
     except Exception:  # malformed markup mid-feed still leaves partial data
         pass
     return parser.og_site_name or (parser.title.strip() if parser.title else None)

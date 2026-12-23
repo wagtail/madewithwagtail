@@ -1,0 +1,7 @@
+pytest
+hegeltest==0.6.1
+pydantic
+pyyaml
+python-slugify
+httpx
+pillow
