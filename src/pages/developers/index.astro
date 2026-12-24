@@ -1,22 +1,33 @@
 ---
+import { logoAccent } from '../../accent';
 import DeveloperCard from '../../components/DeveloperCard.astro';
-import Pagination from '../../components/Pagination.astro';
-import { DEVELOPERS_PER_PAGE, developersBySiteCount } from '../../developers';
+import { developersBySiteCount } from '../../developers';
 import { absoluteUrl, withBase } from '../../helpers.ts';
+import { lookupImage } from '../../images.ts';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { collectionPageNode } from '../../schema.ts';
 
-const sortedDevelopers = await developersBySiteCount();
-const pageDevelopers = sortedDevelopers.slice(0, DEVELOPERS_PER_PAGE);
-const totalPages = Math.ceil(sortedDevelopers.length / DEVELOPERS_PER_PAGE);
-const description = `${sortedDevelopers.length} agencies and developers building sites with Wagtail, the Django CMS, ranked by the number of sites they have on Made with Wagtail.`;
+const developers = await developersBySiteCount();
+const topLimit = 30;
+const cardLimit = 100;
+const topDevelopers = developers
+  .flatMap((dev) => {
+    const logo = lookupImage(dev.id, '.max-120x120.webp');
+    return logo ? [{ ...dev, logo }] : [];
+  })
+  .slice(0, topLimit);
+const topIds = new Set(topDevelopers.map((dev) => dev.id));
+const otherDevelopers = developers.filter((dev) => !topIds.has(dev.id));
+const compactCardLimit = cardLimit - topDevelopers.length;
+const moreDevelopers = otherDevelopers.slice(0, compactCardLimit);
+const remainingDevelopers = otherDevelopers.slice(compactCardLimit);
+const description = 'Browse profiles of agencies and developers listed on Made with Wagtail.';
 
-// Listing schema for the 12 developer cards on this page.
 const jsonLd = [
   collectionPageNode({
     path: '/developers/',
     name: 'Developers',
-    items: pageDevelopers.map((dev) => ({
+    items: [...topDevelopers, ...otherDevelopers].map((dev) => ({
       name: dev.data.title,
       url: absoluteUrl(`/developers/${dev.id}/`),
     })),
@@ -25,41 +36,54 @@ const jsonLd = [
 ---
 
 <BaseLayout title="Developers" description={description} jsonLd={jsonLd}>
-  <div class="content-width">
-    <div class="banner">
+  <div class="content-width developers">
+    <header class="banner">
       <h1>Developers</h1>
-      <div class="intro">
-        <p>Companies and developers building sites with Wagtail.</p>
-      </div>
-    </div>
+      <p class="intro">{description}</p>
+    </header>
 
-    <ul class="grid-float">
-      {pageDevelopers.map((dev) => (
-        <DeveloperCard
-          title={dev.data.title}
-          url={withBase(`/developers/${dev.id}/`)}
-          id={dev.id}
-          location={dev.data.location}
-          sitesCount={dev.sitesCount}
-        />
-      ))}
-    </ul>
+    {topDevelopers.length > 0 && (
+      <section class="developers__section" aria-label="Top developers">
+        <!-- biome-ignore lint/a11y/noRedundantRoles: Safari needs the role when list markers are removed. -->
+        <ul class="developers__grid developers__grid--top" role="list">
+          {topDevelopers.map(async (dev) => (
+            <DeveloperCard
+              title={dev.data.title}
+              url={withBase(`/developers/${dev.id}/`)}
+              logo={dev.logo}
+              logoColor={await logoAccent(dev.id)}
+              location={dev.data.location}
+            />
+          ))}
+        </ul>
+      </section>
+    )}
 
-    {totalPages > 1 && (
-      <Pagination
-        page={{
-          currentPage: 1,
-          lastPage: totalPages,
-          total: sortedDevelopers.length,
-          url: {
-            current: withBase('/developers/'),
-            prev: undefined,
-            next: withBase('/developers/page/2/'),
-            first: undefined,
-            last: withBase(`/developers/page/${totalPages}/`),
-          },
-        }}
-      />
+    {moreDevelopers.length > 0 && (
+      <section class="developers__section" id="more-developers" aria-label="More developers">
+        <!-- biome-ignore lint/a11y/noRedundantRoles: Safari needs the role when list markers are removed. -->
+        <ul class="developers__grid" role="list">
+          {moreDevelopers.map(async (dev) => (
+            <DeveloperCard
+              title={dev.data.title}
+              url={withBase(`/developers/${dev.id}/`)}
+              logoColor={await logoAccent(dev.id)}
+              location={dev.data.location}
+            />
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {remainingDevelopers.length > 0 && (
+      <section class="developers__section" id="developer-index" aria-label="Developer index">
+        <!-- biome-ignore lint/a11y/noRedundantRoles: Safari needs the role when list markers are removed. -->
+        <ul class="developers__grid developers__grid--links" role="list">
+          {remainingDevelopers.map((dev) => (
+            <li><a href={withBase(`/developers/${dev.id}/`)}>{dev.data.title}</a></li>
+          ))}
+        </ul>
+      </section>
     )}
   </div>
 </BaseLayout>

@@ -11,6 +11,10 @@ import { llmsTxt } from './src/llms.mjs';
 // Whether the built page for a URL has a robots noindex meta tag. The
 // sitemap is generated once the pages are written to dist/.
 const outDir = fileURLToPath(new URL('./dist/', import.meta.url));
+// The old directory published 24 pages of 12 developers each.
+const legacyDeveloperPages = Object.fromEntries(
+  Array.from({ length: 24 }, (_, index) => [`/developers/page/${index + 1}`, '/developers/']),
+);
 /** @param {string} url */
 function isNoindex(url) {
   const file = `${outDir}${decodeURIComponent(new URL(url).pathname)}index.html`;
@@ -31,9 +35,7 @@ export default defineConfig({
       // <lastmod> for site and developer profile pages, from the
       // latest_revision_created_at dates shown on those pages.
       serialize(item) {
-        // /developers/page/1/ duplicates the developer directory,
-        // so keep it out of the sitemap.
-        if (/\/developers\/page\/1\/$/.test(new URL(item.url).pathname)) {
+        if (Object.hasOwn(legacyDeveloperPages, new URL(item.url).pathname.replace(/\/$/, ''))) {
           return undefined;
         }
         // Pages marked noindex (e.g. thin facet combinations) don't belong
@@ -59,6 +61,7 @@ export default defineConfig({
     llmsTxt(),
   ],
   redirects: {
+    ...legacyDeveloperPages,
     // Neat URL to share for new site submissions.
     '/new': 'https://github.com/wagtail/madewithwagtail/issues/new?template=site-submission.yml',
     // Meta-refresh pages for the legacy tag URLs worth preserving; all other

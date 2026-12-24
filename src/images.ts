@@ -9,19 +9,27 @@ const images = import.meta.glob<{ default: ImageMetadata }>('/src/content/develo
 // Indexed by lowercased path: image file names can differ from the entry IDs
 // they belong to in case (e.g. the curo logo file is Curo.max-120x120.webp).
 const imageIndex = new Map(
-  Object.entries(images).map(([path, mod]) => [path.normalize('NFC').toLowerCase(), mod.default]),
+  Object.entries(images).map(([path, mod]) => [
+    path.normalize('NFC').toLowerCase(),
+    { path: path.slice(1), image: mod.default },
+  ]),
 );
+
+function imageEntry(id: string, suffix: string) {
+  const fileName = `${id.split('/').at(-1)}${suffix}`;
+  return imageIndex.get(`/src/content/developers/${id}/${fileName}`.normalize('NFC').toLowerCase());
+}
 
 // Resolves the image colocated with a developer or site entry, or null when
 // the entry has none:
 // - developer ID '<dev>' -> /src/content/developers/<dev>/<dev><suffix>
 // - site ID '<dev>/<site>' -> /src/content/developers/<dev>/<site>/<site><suffix>
 export function lookupImage(id: string, suffix: string): ImageMetadata | null {
-  const fileName = `${id.split('/').at(-1)}${suffix}`;
-  return (
-    imageIndex.get(`/src/content/developers/${id}/${fileName}`.normalize('NFC').toLowerCase()) ??
-    null
-  );
+  return imageEntry(id, suffix)?.image ?? null;
+}
+
+export function lookupImagePath(id: string, suffix: string): string | undefined {
+  return imageEntry(id, suffix)?.path;
 }
 
 // Accent extraction needs the original file path, including its casing.

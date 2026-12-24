@@ -1,7 +1,5 @@
 import { getCollection } from 'astro:content';
 
-export const DEVELOPERS_PER_PAGE = 12;
-
 export async function developersBySiteCount() {
   const allDevelopers = await getCollection('developers');
   const allSites = await getCollection('sites');

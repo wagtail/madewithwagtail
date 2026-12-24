@@ -152,7 +152,6 @@ summary,
 .breadcrumb,
 .breadcrumb li,
 .pagination,
-.company-listing,
 .company,
 .icon-text,
 .btn-group {
@@ -171,8 +170,7 @@ footer a,
 .toolbar a,
 .btn,
 .site-card,
-.pagination a,
-.company-listing {
+.pagination a {
   text-decoration: none;
 }
 
@@ -402,15 +400,13 @@ details[open] summary,
   margin-inline-start: $s;
 }
 
-.site-listing,
-.grid-float:not(.company) {
+.site-listing {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: $l $m;
 }
 
-.site-listing,
-ul.grid-float {
+.site-listing {
   list-style: none;
   padding: $zero;
 }
@@ -639,27 +635,103 @@ dd {
   opacity: 0.35;
 }
 
-.company-listing {
+.developers .intro {
+  margin-bottom: $s;
+}
+
+.developers__section {
+  scroll-margin-top: $s;
+}
+
+.developers__section + .developers__section {
+  margin-top: $l;
+  padding-top: $m;
+  border-top: 1px solid $line;
+}
+
+.developers__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 8rem), 1fr));
+  gap: $xs;
+  list-style: none;
+  padding: $zero;
+}
+
+.developers__grid--top {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+  gap: $compact;
+}
+
+.developers__grid--links {
+  gap: $zero $xs;
+}
+
+.developers__grid--links a {
+  display: block;
+  padding: $tight $xs;
+  border-radius: $tight;
+  font-size: $small;
+}
+
+.developer-card {
+  display: flex;
+  align-items: center;
   height: 100%;
   border: 1px solid $line;
-  border-radius: 1rem;
-  padding: $s;
-  gap: $s;
+  border-radius: $xs;
+  padding: $compact;
+  gap: $compact;
+  background: color-mix(in srgb, var(--logo-accent, #b8aa80) 7%, $white);
+  text-decoration: none;
 }
 
-.company-listing:hover {
-  border-color: $ink;
+.developer-card--top {
+  min-height: 5.5rem;
 }
 
-.media__image {
-  flex: 0 0 23%;
+.developer-card:is(:hover, :focus-visible) {
+  border-color: $blue;
 }
 
-.company-listing h4 {
-  font-size: $large;
+.developer-card:is(:hover, :focus-visible) .developer-card__title {
+  text-decoration: underline;
 }
 
-.company-listing p,
+.developer-card__logo {
+  display: grid;
+  flex: 0 0 4.25rem;
+  place-items: center;
+  height: 4.25rem;
+  padding: $tight;
+  border-radius: $tight;
+  background: $white;
+}
+
+.developer-card__logo img {
+  max-height: 3.55rem;
+  width: auto;
+  object-fit: contain;
+}
+
+.developer-card__title {
+  display: block;
+  font-weight: $bold;
+  font-size: $small;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.developer-card--top .developer-card__title {
+  font-size: $body;
+}
+
+.developer-card p {
+  margin-top: $tiny;
+  color: $muted;
+  font-size: $small;
+  line-height: 1.35;
+}
+
 .last-updated {
   color: $muted;
   font-size: $small;
@@ -674,8 +746,7 @@ dd {
   margin-inline-start: $xs;
 }
 @media (max-width: $tablet) {
-  .site-listing,
-  .grid-float:not(.company) {
+  .site-listing {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -774,8 +845,7 @@ dd {
   }
 }
 @media (max-width: $phone) {
-  .site-listing,
-  .grid-float:not(.company) {
+  .site-listing {
     grid-template-columns: 1fr;
   }
 

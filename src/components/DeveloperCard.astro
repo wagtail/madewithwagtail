@@ -1,45 +1,31 @@
 ---
-import { lookupImage } from '../images.ts';
+import type { ImageMetadata } from 'astro';
 
 interface Props {
   title: string;
   url: string;
-  // Developer entry ID: the logo is colocated at
-  // src/content/developers/<id>/<id>.max-120x120.webp when the developer has one.
-  id: string;
+  logo?: ImageMetadata;
+  logoColor?: string | null;
   location: string | null;
-  sitesCount: number;
 }
 
-const { title, url, id, location, sitesCount } = Astro.props;
-const logo = lookupImage(id, '.max-120x120.webp');
+const { title, url, logo, logoColor, location } = Astro.props;
 ---
 
-<li class="one-half--medium one-third--large company-listing__column">
-  <a class="company-listing link-ghost" href={url}>
-    <div class="media__image">
-      {logo ? (
-        <img
-          src={logo.src}
-          alt={title}
-          loading="lazy"
-          width={logo.width}
-          height={logo.height}
-        />
-      ) : (
-        <div class="company__placeholder"></div>
-      )}
-    </div>
-    <div class="media__body">
-      <h4 class="company-listing__title">{title}</h4>
-      {location && (
-        <p class="company-listing__location truncate">{location}</p>
-      )}
-      {sitesCount > 0 && (
-        <p class="company-listing__site-count">
-          {sitesCount} site{sitesCount !== 1 ? 's' : ''}
-        </p>
-      )}
+<li>
+  <a
+    class:list={['developer-card', { 'developer-card--top': logo }]}
+    href={url}
+    style={logoColor ? { '--logo-accent': logoColor } : undefined}
+  >
+    {logo && (
+      <span class="developer-card__logo">
+        <img src={logo.src} alt="" loading="lazy" width={logo.width} height={logo.height} />
+      </span>
+    )}
+    <div>
+      <span class="developer-card__title">{title}</span>
+      {location && <p>{location}</p>}
     </div>
   </a>
 </li>
