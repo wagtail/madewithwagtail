@@ -10,9 +10,9 @@ const sites = Astro.props.sites.toSorted(latestFirst);
 
 <div class="portfolio">
   {Array.from({length:Math.ceil(sites.length/PAGE_SIZE)},(_,i)=>
-    <div class="site-listing">
-      {sites.slice(i*PAGE_SIZE,(i+1)*PAGE_SIZE).map(site=><SiteCard site={site}/>)}
-    </div>)}
+    <ul class="site-listing">
+      {sites.slice(i*PAGE_SIZE,(i+1)*PAGE_SIZE).map(site=><li><SiteCard site={site}/></li>)}
+    </ul>)}
   {sites.length>PAGE_SIZE && <div class="pager" hidden><button type="button" class="btn">Previous</button><span aria-live="polite"></span><button type="button" class="btn">Next</button></div>}
 </div>
 <script>

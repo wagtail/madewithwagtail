@@ -32,7 +32,7 @@ const jsonLd = [
       </div>
     </div>
 
-    <div class="grid-float">
+    <ul class="grid-float">
       {pageDevelopers.map((dev) => (
         <DeveloperCard
           title={dev.data.title}
@@ -42,7 +42,7 @@ const jsonLd = [
           sitesCount={dev.sitesCount}
         />
       ))}
-    </div>
+    </ul>
 
     {totalPages > 1 && (
       <Pagination

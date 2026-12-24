@@ -15,7 +15,7 @@ const { title, url, id, location, sitesCount } = Astro.props;
 const logo = lookupImage(id, '.max-120x120.webp');
 ---
 
-<div class="one-half--medium one-third--large company-listing__column">
+<li class="one-half--medium one-third--large company-listing__column">
   <a class="company-listing link-ghost" href={url}>
     <div class="media__image">
       {logo ? (
@@ -42,4 +42,4 @@ const logo = lookupImage(id, '.max-120x120.webp');
       )}
     </div>
   </a>
-</div>
+</li>

@@ -23,6 +23,7 @@ export function siteEntityNodes() {
       name: 'Made with Wagtail',
       description:
         'A community-maintained showcase of production websites and apps built with Wagtail CMS.',
+      logo: absoluteUrl('/apple-touch-icon.png'),
     },
   ];
 }

@@ -34,7 +34,10 @@ const jsonLd = [
     <div class="content-width hero">
       <div>
         <h1>Wagtail in the wild</h1>
-        <p>{sites.length} sites built with Wagtail, Python and Django.</p>
+        <p>
+          Welcome to Made with Wagtail, a community showcase of {sites.length} sites built with
+          Wagtail, Python and Django.
+        </p>
         {spotlight && <a class="spotlight" href={sitePath(spotlight)}>
           <span>In focus</span>
           <strong>{spotlight.data.title}</strong>
@@ -47,7 +50,7 @@ const jsonLd = [
     <Toolbar featured />
     {groups.map((group,i)=><section class="collection">
       <h2 class:list={{'u-sr-only':i===0}}>{group.title}</h2>
-      <div class="site-listing">{group.sites.map((site,j)=><SiteCard site={site} eager={i===0 && j<3}/>)}</div>
+      <ul class="site-listing">{group.sites.map((site,j)=><li><SiteCard site={site} eager={i===0 && j<3}/></li>)}</ul>
     </section>)}
     <p class="center"><a class="btn" href="/page/1/">View all sites →</a></p>
   </div>
