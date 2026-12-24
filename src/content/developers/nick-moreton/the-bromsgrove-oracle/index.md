@@ -4,8 +4,7 @@ first_published_at: '2026-10-21T20:52:33.194884+00:00'
 latest_revision_created_at: '2026-10-21T20:52:33.194884+00:00'
 site_url: https://www.thebromsgroveoracle.co.uk/
 sector:
-- travel
-- consumer
+- retail
 site_type:
 - events
 - news

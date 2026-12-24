@@ -4,12 +4,11 @@ first_published_at: '2026-11-10T19:36:23.403159+00:00'
 latest_revision_created_at: '2026-11-10T19:36:23.403159+00:00'
 site_url: https://www.literaturhaus-basel.ch/de/
 sector:
-- arts
-- culture
+- arts and culture
 site_type:
 - events
 technologies:
-- Htmx
+- htmx
 ---
 
 Literaturhaus Basel is a cultural meeting place for literature, hosting readings, conversations, and encounters with writers from around the world.

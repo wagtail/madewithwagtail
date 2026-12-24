@@ -23,8 +23,6 @@ function parseFrontmatterList(frontmatter, field) {
   );
 }
 
-const titleCase = (value) => value.charAt(0).toUpperCase() + value.slice(1);
-
 function scanContent() {
   const base = fileURLToPath(new URL('./content/developers', import.meta.url));
   const counts = { developers: 0, sites: 0, facets: {} };
@@ -67,7 +65,7 @@ function facetSection(name, values) {
   const label = name === 'type' ? 'site type' : name;
   const lines = values.map(
     (value) =>
-      `- [${titleCase(value.display)}](${SITE_URL}/sites/${name}/${value.slug}/): ${value.count} ${value.count === 1 ? 'site' : 'sites'}.`,
+      `- [${value.display}](${SITE_URL}/sites/${name}/${value.slug}/): ${value.count} ${value.count === 1 ? 'site' : 'sites'}.`,
   );
   return `## Sites by ${label}\n\n${lines.join('\n')}`;
 }

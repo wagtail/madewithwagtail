@@ -4,7 +4,7 @@ first_published_at: '2026-11-11T20:57:48.160171+00:00'
 latest_revision_created_at: '2026-11-11T20:57:48.160171+00:00'
 site_url: https://byersorganicfarm.com/
 sector:
-- agriculture
+- food and agriculture
 site_type:
 - product
 technologies:

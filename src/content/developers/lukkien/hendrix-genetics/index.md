@@ -4,8 +4,8 @@ first_published_at: '2019-02-15T15:40:02.884991+00:00'
 latest_revision_created_at: '2019-02-15T15:40:02.884991+00:00'
 site_url: https://www.hendrix-genetics.com/
 sector:
-- agriculture
-- science
+- food and agriculture
+- science and research
 capability:
 - multisite
 - multilingual

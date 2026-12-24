@@ -4,7 +4,7 @@ first_published_at: '2026-09-16T09:12:11.242935+00:00'
 latest_revision_created_at: '2026-09-16T09:12:11.242935+00:00'
 site_url: https://guide.wagtail.org/
 sector:
-  - engineering
+  - technology
 site_type:
   - documentation
 capability:

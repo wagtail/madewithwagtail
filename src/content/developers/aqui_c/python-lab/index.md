@@ -5,7 +5,7 @@ latest_revision_created_at: '2021-10-13T16:46:37.382820+13:00'
 site_url: https://www.pythonforthelab.com
 sector:
   - education
-  - science
+  - science and research
 ---
 
 Learn how to use python to control instruments in your laboratory.

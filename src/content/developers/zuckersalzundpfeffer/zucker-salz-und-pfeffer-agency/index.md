@@ -7,4 +7,4 @@ capability:
   - headless
 ---
 
-This is our website. We use wagtail as our main content management system and our plugin wagtail-tenants to archive a multi-tenancy. We use gridsome, a vue framework for creating static sites, for our frontend. The site is blazing fast and will show you some of our projects. At this time the content is only aviable in german, but the international and the "simple speech" version are on the go. One big aspect of this site was, to show that a wcag conform site does not need to look bad
+This is our website. We use wagtail as our main content management system and our plugin wagtail-tenants to archive a multi-tenancy. We use gridsome, a Vue framework for creating static sites, for our frontend. The site is blazing fast and will show you some of our projects. At this time the content is only aviable in german, but the international and the "simple speech" version are on the go. One big aspect of this site was, to show that a wcag conform site does not need to look bad

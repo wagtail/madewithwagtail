@@ -4,7 +4,7 @@ first_published_at: '2024-08-07T01:54:09.228506+12:00'
 latest_revision_created_at: '2024-08-07T01:54:09.074695+12:00'
 site_url: https://www.sorpa.is/
 sector:
-  - environment
+  - energy and environment
 ---
 
 Sorpa is a waste management company in the Capital Region of Iceland. Sorpa's role is to manage waste, which includes operating a reception and sorting station, landfills, gas and composting stations, six recycling stations, as well as second-hand markets.

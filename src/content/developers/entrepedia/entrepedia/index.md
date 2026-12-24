@@ -7,7 +7,6 @@ sector:
   - education
   - non-profit
 technologies:
-  - Elasticsearch
   - Bootstrap
 ---
 

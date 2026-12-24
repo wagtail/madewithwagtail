@@ -5,7 +5,7 @@ latest_revision_created_at: '2018-01-16T10:45:13.630200+13:00'
 site_url: https://agriconnect.vn
 sector:
   - technology
-  - agriculture
+  - food and agriculture
 ---
 
 AgriConnect is a Vietnamese startup who provides solution and transfers process based on automation (IoT - Internet of Things) technology for agricultural manufacturing (mushroom, vegetable etc).

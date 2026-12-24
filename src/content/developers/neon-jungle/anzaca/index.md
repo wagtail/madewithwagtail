@@ -9,7 +9,7 @@ sector:
   - finance
   - healthcare
   - technology
-  - science
+  - science and research
 site_type:
   - events
   - news

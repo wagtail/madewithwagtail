@@ -4,7 +4,7 @@ first_published_at: '2026-12-15T20:36:05.087721+00:00'
 latest_revision_created_at: '2026-12-15T20:36:05.087721+00:00'
 site_url: https://velocityvolleyballclub.org
 sector:
-- sport
+- sport and leisure
 site_type:
 - events
 technologies:

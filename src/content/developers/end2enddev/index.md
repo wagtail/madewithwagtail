@@ -9,4 +9,4 @@ company_url: https://end2end.dev
 github_user: ptrck
 ---
 
-I'm Patrick and I'm a full stack developer from Berlin and I specialize in web apps and highly customized CMS. I mainly work with Django, Wagtail, VueJS and Tailwind.
+I'm Patrick and I'm a full stack developer from Berlin and I specialize in web apps and highly customized CMS. I mainly work with Django, Wagtail, Vue.js and Tailwind.

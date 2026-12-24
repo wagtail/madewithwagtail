@@ -4,7 +4,7 @@ first_published_at: '2024-09-09T13:48:12.568448+00:00'
 latest_revision_created_at: '2024-09-09T13:48:12.568448+00:00'
 site_url: https://www.counting-beans.de/
 sector:
-- food
+- food and agriculture
 site_type:
 - blog
 technologies:

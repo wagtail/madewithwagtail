@@ -61,7 +61,7 @@ class TestPrBody:
                 developer_slug="torchbox",
                 developer_name="Torchbox",
                 developer_url="https://torchbox.com/",
-                sector=["travel"],
+                sector=["travel and hospitality"],
                 site_type=["e-commerce"],
                 capability=["multilingual"],
             ),
@@ -79,7 +79,8 @@ class TestPrBody:
             in body
         )
         assert (
-            "| Sector | [travel](https://madewithwagtail.org/sites/sector/travel/) |"
+            "| Sector | [travel and hospitality]"
+            "(https://madewithwagtail.org/sites/sector/travel-and-hospitality/) |"
             in body
         )
         assert (

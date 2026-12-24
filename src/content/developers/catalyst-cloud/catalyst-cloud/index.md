@@ -6,10 +6,6 @@ site_url: https://catalystcloud.nz
 sector:
   - professional services
   - technology
-technologies:
-  - OpenStack
-  - IaaS
-  - Cloud
 ---
 
 We're a New Zealand based cloud infrastructure provider. With our cloud built on OpenStack we were already a very python focused company, so when it came time to build a proper company website we needed a CMS we felt comfortable doing development for.

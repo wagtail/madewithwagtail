@@ -4,7 +4,7 @@ first_published_at: '2026-10-21T20:56:16.740835+00:00'
 latest_revision_created_at: '2026-10-21T20:56:16.740835+00:00'
 site_url: https://www.thistledomelodge.co.uk/
 sector:
-- travel
+- travel and hospitality
 site_type:
 - portfolio
 - product

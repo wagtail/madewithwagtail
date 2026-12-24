@@ -4,7 +4,7 @@ first_published_at: '2024-03-27T16:14:26.927287+00:00'
 latest_revision_created_at: '2024-03-27T16:14:26.927287+00:00'
 site_url: https://charter-and-sail.de/de/
 sector:
-  - travel
+  - travel and hospitality
 capability:
   - booking
 ---

@@ -4,11 +4,11 @@ first_published_at: '2025-07-21T22:31:55.567468+00:00'
 latest_revision_created_at: '2025-07-21T22:31:55.567468+00:00'
 site_url: https://anitajoysandershair.co.uk/
 sector:
-- consumer
+- professional services
 capability:
 - booking
 technologies:
-- Htmx
+- htmx
 - Tailwind CSS
 ---
 

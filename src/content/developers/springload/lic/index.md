@@ -4,10 +4,9 @@ first_published_at: '2018-02-27T09:45:29.745703+13:00'
 latest_revision_created_at: '2018-02-27T09:45:29.672997+13:00'
 site_url: https://www.lic.co.nz/
 sector:
-  - research
-  - agriculture
+  - science and research
+  - food and agriculture
   - technology
-  - science
 ---
 
 LIC is a herd-improvement and agri-technology co-operative that has been improving the lives of New Zealand farmers for more than 100 years.

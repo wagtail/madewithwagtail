@@ -95,20 +95,47 @@ COMPLEMENTARY_TECHNOLOGIES = frozenset(
         "React",
         "Vue.js",
         "Next.js",
-        "Nuxt.js",
+        "Nuxt",
         "Astro",
         "Svelte",
         "Alpine.js",
-        "Htmx",
+        "htmx",
         "Bootstrap",
         "Tailwind CSS",
     }
 )
 
-# Technologies never reported in the "Detected technologies" section:
-# Wagtail detection stays with our own HTML heuristics above, and
-# Django/Python are implied for every Wagtail site.
-UNREPORTED_TECHNOLOGIES = frozenset({"wagtail", "django", "python"})
+# Use project spellings for both Wappalyzer fingerprints and legacy tags.
+TECHNOLOGY_NAMES = {
+    **{name.casefold(): name for name in COMPLEMENTARY_TECHNOLOGIES},
+    "aws": "AWS",
+    "graphql": "GraphQL",
+    "nuxt.js": "Nuxt",
+    "vue": "Vue.js",
+}
+
+# Exclude these from both submission and refresh reports. Wagtail has its
+# own HTML checks above, and Django and Python are implied.
+UNREPORTED_TECHNOLOGIES = frozenset(
+    {
+        "cloud",
+        "devops",
+        "django",
+        "elasticsearch",
+        "heroku",
+        "iaas",
+        "lottie",
+        "openstack",
+        "python",
+        "serverless",
+        "snipcart",
+        "three.js",
+        "vercel",
+        "wagtail",
+        "web services",
+        "windows",
+    }
+)
 
 # Wappalyzer categories whose detections are relevant at all; anything else
 # (analytics, CDNs, widgets, ...) is noise for a technology report. The
@@ -153,26 +180,18 @@ def wappalyzer_technologies(url: str) -> dict[str, dict]:
 
 
 def classify_technologies(technologies: dict[str, dict]) -> dict[str, list[str]]:
-    """Split detected technologies into incompatible / complementary / other.
-
-    Only technologies in a reportable Wappalyzer category are considered;
-    classification is by exact fingerprint name (Wappalyzer DB names, e.g.
-    "Vue.js" not "Vue").
-    """
+    """Split detected technologies into incompatible / complementary / other."""
     reportable = {
-        name: data
+        TECHNOLOGY_NAMES.get(name.casefold(), name)
         for name, data in technologies.items()
-        if any(cat in WAPPALYZER_CATEGORIES for cat in data.get("categories", []))
+        if name.casefold() not in UNREPORTED_TECHNOLOGIES
+        and any(cat in WAPPALYZER_CATEGORIES for cat in data.get("categories", []))
     }
     return {
-        "incompatible": sorted(INCOMPATIBLE_TECHNOLOGIES & reportable.keys()),
-        "complementary": sorted(COMPLEMENTARY_TECHNOLOGIES & reportable.keys()),
+        "incompatible": sorted(INCOMPATIBLE_TECHNOLOGIES & reportable),
+        "complementary": sorted(COMPLEMENTARY_TECHNOLOGIES & reportable, key=str.casefold),
         "other": sorted(
-            name
-            for name in reportable
-            if name not in INCOMPATIBLE_TECHNOLOGIES
-            and name not in COMPLEMENTARY_TECHNOLOGIES
-            and name.casefold() not in UNREPORTED_TECHNOLOGIES
+            reportable - INCOMPATIBLE_TECHNOLOGIES - COMPLEMENTARY_TECHNOLOGIES
         ),
     }
 

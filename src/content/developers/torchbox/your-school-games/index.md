@@ -4,7 +4,7 @@ first_published_at: '2018-01-16T11:08:02.041188+13:00'
 latest_revision_created_at: '2018-01-16T11:08:01.989848+13:00'
 site_url: https://www.yourschoolgames.com/
 sector:
-  - sport
+  - sport and leisure
   - non-profit
 site_type:
   - events

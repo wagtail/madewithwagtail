@@ -4,7 +4,7 @@ first_published_at: '2018-01-16T11:03:08.661588+13:00'
 latest_revision_created_at: '2018-01-16T11:03:08.613948+13:00'
 site_url: https://www.britishswimming.org/
 sector:
-  - sport
+  - sport and leisure
 site_type:
   - news
   - events

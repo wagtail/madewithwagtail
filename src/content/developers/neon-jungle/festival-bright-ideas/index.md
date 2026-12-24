@@ -7,11 +7,8 @@ sector:
   - education
   - non-profit
   - government
-  - arts
-  - research
-  - culture
-  - science
-  - entertainment
+  - arts and culture
+  - science and research
   - technology
 site_type:
   - events

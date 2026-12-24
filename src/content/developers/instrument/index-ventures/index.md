@@ -5,7 +5,6 @@ latest_revision_created_at: '2025-05-16T08:56:43.062874+12:00'
 site_url: https://www.indexventures.com/
 sector:
   - finance
-  - games
 site_type:
   - e-commerce
 ---

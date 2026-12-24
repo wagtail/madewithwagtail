@@ -4,9 +4,8 @@ first_published_at: '2023-07-05T21:41:38.819373+12:00'
 latest_revision_created_at: '2023-07-05T21:41:38.697514+12:00'
 site_url: https://www.jamtkraft.se/
 sector:
-  - energy
+  - energy and environment
   - industry
-  - sustainability
 capability:
   - multilingual
 ---

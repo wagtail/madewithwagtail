@@ -4,10 +4,9 @@ first_published_at: '2026-11-10T11:51:59.800678+00:00'
 latest_revision_created_at: '2026-11-10T11:51:59.800678+00:00'
 site_url: https://www.buchbasel.ch/de/
 sector:
-- culture
-- arts
+- arts and culture
 technologies:
-- Htmx
+- htmx
 ---
 
 BuchBasel is Switzerland’s largest curated international literature festival, bringing together authors, thinkers, and literature enthusiasts.

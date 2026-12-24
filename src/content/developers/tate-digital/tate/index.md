@@ -5,8 +5,7 @@ latest_revision_created_at: '2026-12-23T21:42:03+00:00'
 site_url: https://www.tate.org.uk/
 in_cooperation_with_slug: torchbox
 sector:
-  - arts
-  - culture
+  - arts and culture
 site_type:
   - events
 capability:

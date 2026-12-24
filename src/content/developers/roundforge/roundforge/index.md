@@ -4,7 +4,7 @@ first_published_at: '2019-04-01T17:00:16.984481+00:00'
 latest_revision_created_at: '2019-04-01T17:00:16.984481+00:00'
 site_url: https://www.roundforge.com/
 sector:
-- entertainment
+- sport and leisure
 site_type:
 - blog
 capability:

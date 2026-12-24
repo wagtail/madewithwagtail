@@ -4,9 +4,9 @@ first_published_at: '2021-10-05T17:51:10.198772+13:00'
 latest_revision_created_at: '2023-09-19T17:32:47.571264+12:00'
 site_url: https://tasmanian.com.au/
 sector:
-  - arts
+  - arts and culture
   - government
-  - travel
+  - travel and hospitality
 ---
 
 The Brand Tasmania showcase website was designed by The20 and built in partnership by Neon Jungle. This beautiful website features an array of rich video content that takes audiences on a journey through the stories of real Tasmanians doing great things.

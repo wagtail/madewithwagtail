@@ -6,7 +6,7 @@ site_url: https://tict.com.au/
 sector:
   - government
   - non-profit
-  - travel
+  - travel and hospitality
 site_type:
   - events
   - news

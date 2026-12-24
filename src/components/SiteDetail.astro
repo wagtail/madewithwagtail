@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import { accent } from '../accent';
-import { FACETS, type FacetKey, facetLabel } from '../facets';
+import { FACETS, type FacetKey, facetDisplay, facetLabel } from '../facets';
 import { absoluteUrl, facetSlug, markdownExcerpt, withBase } from '../helpers.ts';
 import { lookupImage } from '../images.ts';
 import { formatLastUpdated } from '../lastmod.mjs';
@@ -99,7 +99,7 @@ const facets = Object.keys(FACETS) as FacetKey[];
           {facets.map(key=>{
             const values=siteEntry.data[FACETS[key]];
             return values.length>0 && <div><dt>{facetLabel(key)}</dt><dd>
-              {values.map((value:string)=><a href={`/sites/${key}/${facetSlug(value)}/`}>{value.charAt(0).toUpperCase()+value.slice(1)}</a>)}
+              {values.map((value:string)=><a href={`/sites/${key}/${facetSlug(value)}/`}>{facetDisplay(key, value)}</a>)}
             </dd></div>
           })}
           {pageAuthor && <div data-pagefind-meta={`author:${pageAuthor}`}>

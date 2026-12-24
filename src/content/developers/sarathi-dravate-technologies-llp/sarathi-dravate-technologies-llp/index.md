@@ -6,7 +6,7 @@ site_url: https://dravate.com
 sector:
 - technology
 technologies:
-- Nuxt.js
+- Nuxt
 - Tailwind CSS
 - Vue.js
 ---

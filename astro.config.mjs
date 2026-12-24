@@ -64,6 +64,28 @@ export default defineConfig({
     ...legacyDeveloperPages,
     // Neat URL to share for new site submissions.
     '/new': 'https://github.com/wagtail/madewithwagtail/issues/new?template=site-submission.yml',
+    // Keep links to the former standalone facet pages working.
+    '/sites/tech/nuxt-js': '/sites/tech/nuxt/',
+    '/sites/tech/vue': '/sites/tech/vue-js/',
+    '/sites/sector/agriculture': '/sites/sector/food-and-agriculture/',
+    '/sites/sector/arts': '/sites/sector/arts-and-culture/',
+    '/sites/sector/climate': '/sites/sector/energy-and-environment/',
+    '/sites/sector/consumer': '/sites/sector/retail/',
+    '/sites/sector/culture': '/sites/sector/arts-and-culture/',
+    '/sites/sector/energy': '/sites/sector/energy-and-environment/',
+    '/sites/sector/engineering': '/sites/sector/industry/',
+    '/sites/sector/entertainment': '/sites/sector/arts-and-culture/',
+    '/sites/sector/environment': '/sites/sector/energy-and-environment/',
+    '/sites/sector/food': '/sites/sector/food-and-agriculture/',
+    '/sites/sector/forestry': '/sites/sector/food-and-agriculture/',
+    '/sites/sector/games': '/sites/sector/sport-and-leisure/',
+    '/sites/sector/hospitality': '/sites/sector/travel-and-hospitality/',
+    '/sites/sector/research': '/sites/sector/science-and-research/',
+    '/sites/sector/science': '/sites/sector/science-and-research/',
+    '/sites/sector/sport': '/sites/sector/sport-and-leisure/',
+    '/sites/sector/sustainability': '/sites/sector/energy-and-environment/',
+    '/sites/sector/telecom': '/sites/sector/technology/',
+    '/sites/sector/travel': '/sites/sector/travel-and-hospitality/',
     // Meta-refresh pages for the legacy tag URLs worth preserving; all other
     // legacy /sites/tag/ URLs are left to 404.
     '/sites/tag/education': '/sites/sector/education/',

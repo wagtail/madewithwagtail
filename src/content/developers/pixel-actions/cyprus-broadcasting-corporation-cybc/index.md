@@ -4,7 +4,7 @@ first_published_at: '2024-06-21T08:42:30.426181+00:00'
 latest_revision_created_at: '2024-06-21T08:42:30.426181+00:00'
 site_url: https://rik.cy
 sector:
-- entertainment
+- arts and culture
 - government
 site_type:
 - news

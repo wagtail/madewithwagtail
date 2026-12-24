@@ -22,6 +22,11 @@ export function facetLabel(facet: FacetKey): string {
   return facet === 'type' ? 'Site type' : facet === 'capability' ? 'Capability' : 'Sector';
 }
 
+export function facetDisplay(facet: FacetKey, value: string): string {
+  // Technology names have their own casing, including lowercase htmx.
+  return facet === 'tech' ? value : value.charAt(0).toUpperCase() + value.slice(1);
+}
+
 // All values of a facet with their site counts, sorted most-used first.
 // Display spelling is the first variant seen in the content.
 export function facetValues(
@@ -42,7 +47,7 @@ export function facetValues(
       } else {
         values.set(slug, {
           slug,
-          display: value.charAt(0).toUpperCase() + value.slice(1),
+          display: facetDisplay(facet, value),
           count: 1,
         });
       }

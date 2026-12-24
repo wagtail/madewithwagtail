@@ -6,7 +6,7 @@ site_url: https://enterprize.space/
 sector:
   - education
   - non-profit
-  - culture
+  - arts and culture
   - technology
   - government
   - professional services

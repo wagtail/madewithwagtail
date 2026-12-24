@@ -4,8 +4,7 @@ first_published_at: '2024-10-16T02:20:11.591011+00:00'
 latest_revision_created_at: '2024-10-16T02:20:11.591011+00:00'
 site_url: https://russtyart.au/
 sector:
-  - arts
-  - culture
+  - arts and culture
 site_type:
   - portfolio
 ---

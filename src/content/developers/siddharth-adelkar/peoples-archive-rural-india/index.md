@@ -6,7 +6,7 @@ site_url: https://ruralindiaonline.org/
 sector:
   - education
   - non-profit
-  - agriculture
+  - food and agriculture
 ---
 
 People's Archive of Rural India is a journalism platform, a digital textbook and living journal of the Indian countryside. At PARI you will find the stories of the everyday lives of everyday people of India.

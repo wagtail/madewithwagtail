@@ -29,34 +29,21 @@ body:
       description: What the site's organisation does — choose all that apply (optional)
       multiple: true
       options:
-        - agriculture
-        - arts
-        - climate
-        - consumer
-        - culture
+        - arts and culture
         - education
-        - energy
-        - engineering
-        - entertainment
-        - environment
+        - energy and environment
         - finance
-        - food
-        - forestry
-        - games
+        - food and agriculture
         - government
         - healthcare
-        - hospitality
         - industry
         - non-profit
         - professional services
-        - research
         - retail
-        - science
-        - sport
-        - sustainability
+        - science and research
+        - sport and leisure
         - technology
-        - telecom
-        - travel
+        - travel and hospitality
     validations:
       required: false
   - type: dropdown

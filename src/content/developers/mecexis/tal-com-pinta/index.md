@@ -5,7 +5,7 @@ latest_revision_created_at: '2026-09-24T11:40:06.794575+00:00'
 site_url: https://www.talcompinta.com
 sector:
 - retail
-- food
+- food and agriculture
 site_type:
 - e-commerce
 technologies:

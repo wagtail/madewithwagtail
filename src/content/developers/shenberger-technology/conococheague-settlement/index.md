@@ -5,7 +5,7 @@ latest_revision_created_at: '2022-01-11T04:45:52.681678+13:00'
 site_url: https://cimlg.org/
 sector:
   - education
-  - culture
+  - arts and culture
 ---
 
 The Conococheague Settlement is a hands-on regional learning center birthed by The Conococheague Institute. We are located in southern Franklin County, Pennsylvania, near the village of Welsh Run. Our 30-acre site is listed on the National Register of Historic Places and includes two historic house museums with outbuildings, a research library, two relocated historic log structures, a replica Eastern Woodland Indian village, walking trails with access to a pioneer cemetery, and several historic gardens.

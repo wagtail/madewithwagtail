@@ -5,7 +5,6 @@ latest_revision_created_at: '2026-12-23T20:33:12+00:00'
 site_url: https://www.corsair.com/us/en/explorer/
 sector:
   - technology
-  - games
 site_type:
   - documentation
   - blog

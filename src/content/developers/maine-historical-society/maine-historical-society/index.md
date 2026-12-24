@@ -4,7 +4,7 @@ first_published_at: '2025-02-17T00:51:00.454189+00:00'
 latest_revision_created_at: '2025-02-17T00:51:00.454189+00:00'
 site_url: https://www.mainehistory.org
 sector:
-  - culture
+  - arts and culture
   - non-profit
 ---
 

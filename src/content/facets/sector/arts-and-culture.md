@@ -1,0 +1,1 @@
+Museums, galleries, theatres, libraries, and archives use Wagtail to share their collections and promote exhibitions and events. Editors can combine text, images, and video to tell the stories behind individual works and publish them in multiple languages.

@@ -5,8 +5,8 @@ latest_revision_created_at: '2018-02-27T09:45:40.124345+13:00'
 site_url: https://www.engineeringnz.org/
 sector:
   - non-profit
-  - engineering
-  - science
+  - professional services
+  - science and research
 ---
 
 Engineering New Zealand is a non-profit membership organisation dedicated to promoting the interests of engineers by having a voice on topical issues.

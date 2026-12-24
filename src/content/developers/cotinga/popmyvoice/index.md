@@ -5,13 +5,12 @@ latest_revision_created_at: '2020-05-29T17:19:54.860433+00:00'
 site_url: https://popmyvoice.fr
 sector:
 - education
-- consumer
 site_type:
 - e-commerce
 capability:
 - multilingual
 technologies:
-- Nuxt.js
+- Nuxt
 - Vue.js
 ---
 

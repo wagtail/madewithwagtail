@@ -6,7 +6,7 @@ site_url: https://acumennz.com/
 sector:
 - professional services
 technologies:
-- Htmx
+- htmx
 ---
 
 Our purpose is to evolve, promote and protect brands and reputations with conversations that matter.

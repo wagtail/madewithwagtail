@@ -5,7 +5,7 @@ latest_revision_created_at: '2024-08-07T02:47:25.165628+12:00'
 site_url: https://godihirdirinn.is/
 sector:
   - retail
-  - environment
+  - energy and environment
 site_type:
   - e-commerce
 ---

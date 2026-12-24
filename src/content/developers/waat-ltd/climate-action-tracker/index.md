@@ -4,7 +4,8 @@ first_published_at: '2018-05-28T16:10:53.308942+12:00'
 latest_revision_created_at: '2018-05-28T16:10:53.271832+12:00'
 site_url: https://climateactiontracker.org
 sector:
-  - climate
+  - energy and environment
+  - science and research
 ---
 
 The Climate Action Tracker (CAT) is an independent scientific analysis produced by three research organisations tracking climate action since 2009. We track progress towards the globally agreed aim of holding warming well below 2°C, and pursuing efforts to limit warming to 1.5°C.

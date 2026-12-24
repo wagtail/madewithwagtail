@@ -4,7 +4,7 @@ first_published_at: '2025-08-27T12:10:44.492123+00:00'
 latest_revision_created_at: '2025-08-27T12:10:44.492123+00:00'
 site_url: https://agrinfo.eu
 sector:
-  - agriculture
+  - food and agriculture
 ---
 
 AGRINFO is a programme funded by the European Union and implemented by COLEAD (Committee Linking Entrepreneurship-Agriculture-Development).

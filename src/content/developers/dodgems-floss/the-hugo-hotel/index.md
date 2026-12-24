@@ -5,7 +5,7 @@ latest_revision_created_at: '2025-05-19T22:50:41.074876+12:00'
 site_url: https://thehugo.co.uk/
 sector:
   - technology
-  - hospitality
+  - travel and hospitality
 capability:
   - headless
 ---

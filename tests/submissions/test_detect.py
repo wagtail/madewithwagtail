@@ -75,6 +75,37 @@ class TestDetectionResult:
 
 
 class TestClassifyTechnologies:
+    def test_project_spelling_and_aliases(self):
+        names = ["Nuxt.js", "HTMX", "Htmx", "htmx", "TAILWIND CSS", "next.js"]
+        technologies = dict.fromkeys(names, {"categories": ["JavaScript frameworks"]})
+        assert classify_technologies(technologies) == {
+            "incompatible": [],
+            "complementary": ["htmx", "Next.js", "Nuxt", "Tailwind CSS"],
+            "other": [],
+        }
+
+    def test_vue_uses_one_name(self):
+        fingerprint = {"categories": ["JavaScript frameworks"]}
+        for names in (["Vue"], ["Vue.js"], ["Vue", "Vue.js"]):
+            assert classify_technologies(dict.fromkeys(names, fingerprint)) == {
+                "incompatible": [],
+                "complementary": ["Vue.js"],
+                "other": [],
+            }
+
+    def test_excluded_technologies_ignored_even_in_reportable_categories(self):
+        names = [
+            "Cloud", "DevOps", "Elasticsearch", "Heroku", "IaaS", "Lottie",
+            "OpenStack", "Serverless", "Snipcart", "Three.js", "Vercel",
+            "Web services", "Windows", "React",
+        ]
+        technologies = dict.fromkeys(names, {"categories": ["JavaScript libraries"]})
+        assert classify_technologies(technologies) == {
+            "incompatible": [],
+            "complementary": ["React"],
+            "other": [],
+        }
+
     def test_splits_incompatible_complementary_other(self):
         technologies = {
             "PHP": {"version": "8.2", "categories": ["Programming languages"]},
@@ -84,7 +115,7 @@ class TestClassifyTechnologies:
         }
         classified = classify_technologies(technologies)
         assert classified["incompatible"] == ["PHP"]
-        assert classified["complementary"] == ["Htmx", "React"]
+        assert classified["complementary"] == ["htmx", "React"]
         assert classified["other"] == ["jQuery"]
 
     def test_non_reportable_categories_dropped(self):

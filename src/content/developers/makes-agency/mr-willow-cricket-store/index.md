@@ -4,10 +4,8 @@ first_published_at: '2026-12-20T14:02:46.531351+00:00'
 latest_revision_created_at: '2026-12-20T14:02:46.531351+00:00'
 site_url: https://mrwillowcricket.com/
 sector:
-- games
 - retail
-- sport
-- professional services
+- sport and leisure
 site_type:
 - e-commerce
 - product

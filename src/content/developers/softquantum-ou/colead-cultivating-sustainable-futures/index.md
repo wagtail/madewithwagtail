@@ -4,11 +4,9 @@ first_published_at: '2026-09-30T20:37:37.057856+00:00'
 latest_revision_created_at: '2026-09-30T20:37:37.057856+00:00'
 site_url: https://colead.link
 sector:
-- environment
-- agriculture
-- food
+- energy and environment
+- food and agriculture
 - non-profit
-- sustainability
 - education
 site_type:
 - news

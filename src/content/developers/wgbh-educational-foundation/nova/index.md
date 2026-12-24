@@ -4,7 +4,7 @@ first_published_at: '2021-10-13T16:17:51.257666+13:00'
 latest_revision_created_at: '2021-10-13T16:17:51.183164+13:00'
 site_url: https://www.pbs.org/wgbh/nova/
 sector:
-  - science
+  - science and research
   - education
   - non-profit
 site_type:

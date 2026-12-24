@@ -7,7 +7,7 @@ sector:
   - healthcare
   - professional services
 technologies:
-  - Htmx
+  - htmx
 ---
 
 Core Creative's Healthcare Focused website exists to aid in a focus around Healthcare Marketing. Core Health, Core Creative's specialized healthcare marketing practice, helps its clients identify their purpose by leading them through a scalable brand process. Core's unique say it. live it.™ philosophy helps drive internal and external brand alignment to solve the biggest challenges healthcare marketers face, helping them shine in the process.

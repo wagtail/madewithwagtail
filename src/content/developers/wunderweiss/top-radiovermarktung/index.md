@@ -7,8 +7,6 @@ sector:
   - professional services
 capability:
   - multisite
-technologies:
-  - Serverless
 ---
 
 TOP Radiovermarktung is one of the leading radio marketing companies in the Berlin-Brandenburg region.

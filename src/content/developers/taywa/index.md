@@ -18,4 +18,4 @@ We develop django projects since 2008. Our django expertise is very diverse, as 
 
 We often implement custom business logic for our customers. For example shop systems with interfaces to custom accounting software or course booking with automated billing.
 
-On the frontend we have build interfaces with vuejs, angular or jQuery for simpler cases.
+On the frontend we have build interfaces with Vue.js, angular or jQuery for simpler cases.

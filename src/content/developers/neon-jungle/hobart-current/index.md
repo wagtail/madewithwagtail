@@ -4,7 +4,7 @@ first_published_at: '2020-06-24T18:26:49.514738+12:00'
 latest_revision_created_at: '2020-06-25T12:26:30.152326+12:00'
 site_url: https://hobartcurrent.com/
 sector:
-  - arts
+  - arts and culture
 ---
 
 Hobart Current is an innovative long-term partnership between the City of Hobart and the Tasmanian Museum and Art Gallery, which replaces the 27-year-old City of Hobart Art Prize. It is a major biennial program that will nurture and showcase contemporary artists working across different media, which may include visual art, performance, music, film, design, and literature.

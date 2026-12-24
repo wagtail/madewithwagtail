@@ -4,7 +4,7 @@ first_published_at: '2026-10-21T20:59:46.642845+00:00'
 latest_revision_created_at: '2026-10-21T20:59:46.642845+00:00'
 site_url: https://www.alcottweddings.co.uk/
 sector:
-- entertainment
+- travel and hospitality
 site_type:
 - portfolio
 - product

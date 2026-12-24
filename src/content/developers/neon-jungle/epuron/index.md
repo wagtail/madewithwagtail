@@ -5,10 +5,7 @@ latest_revision_created_at: '2024-06-12T17:33:14.779234+12:00'
 site_url: https://arkenergy.com.au/
 sector:
   - technology
-  - energy
-  - travel
-  - sustainability
-  - science
+  - energy and environment
 site_type:
   - portfolio
   - blog

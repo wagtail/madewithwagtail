@@ -1,1 +1,0 @@
-Museums, galleries, theatres, and arts organisations use Wagtail to tell stories through collections, exhibitions, and events. Editors build rich pages without touching code, while designers keep precise control over how everything looks.

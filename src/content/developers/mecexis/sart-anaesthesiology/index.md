@@ -7,7 +7,7 @@ sector:
 - healthcare
 technologies:
 - Alpine.js
-- Htmx
+- htmx
 - Tailwind CSS
 ---
 

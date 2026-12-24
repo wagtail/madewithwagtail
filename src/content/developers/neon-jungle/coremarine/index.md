@@ -6,8 +6,6 @@ site_url: https://core-marine.com/
 sector:
   - industry
 technologies:
-  - Vercel
-  - Lottie
   - GraphQL
 ---
 

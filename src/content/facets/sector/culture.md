@@ -1,1 +1,0 @@
-Galleries, libraries, archives, museums, and heritage organisations run on Wagtail. Storytelling is what these sites do best: editors combine text, images, and media freely, and multilingual support helps collections reach international audiences.

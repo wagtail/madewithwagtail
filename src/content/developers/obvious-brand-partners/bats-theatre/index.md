@@ -4,7 +4,7 @@ first_published_at: '2022-06-28T02:18:58.668537+00:00'
 latest_revision_created_at: '2022-06-28T02:18:58.668537+00:00'
 site_url: https://bats.co.nz/
 sector:
-  - arts
+  - arts and culture
 ---
 
 Situated in a stunning repurposed historic building in the heart of Wellington, BATS Theatre nurtures and empowers talented performers and bold visionaries. BATS Theatre is a buzzing, immersive hub of creativity and community empowerment.

@@ -4,8 +4,7 @@ first_published_at: '2026-11-10T19:40:22.698079+00:00'
 latest_revision_created_at: '2026-11-10T19:40:22.698079+00:00'
 site_url: https://www.culturalpromotion.ch/en/
 sector:
-- arts
-- culture
+- arts and culture
 ---
 
 Culturalpromotion.ch helps artists and cultural professionals across Switzerland find suitable funding opportunities. Supported by the Federal Office of Culture and the Migros Culture Percentage, the platform provides a searchable directory of public and private funding institutions.

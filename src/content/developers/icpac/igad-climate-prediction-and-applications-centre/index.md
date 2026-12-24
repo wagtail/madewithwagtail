@@ -4,8 +4,8 @@ first_published_at: '2022-05-30T08:17:31.474453+00:00'
 latest_revision_created_at: '2022-05-30T08:17:31.474453+00:00'
 site_url: https://www.icpac.net/
 sector:
-  - science
-  - climate
+  - science and research
+  - energy and environment
 ---
 
 ICPAC is a Climate Center accredited by the World Meteorological Organization that provides Climate Services to 11 East African Countries. Our services aim at creating resilience in a region deeply affected by climate change and extreme weather

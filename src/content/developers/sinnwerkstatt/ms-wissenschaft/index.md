@@ -4,7 +4,7 @@ first_published_at: '2019-11-01T08:12:23.883371+00:00'
 latest_revision_created_at: '2019-11-01T08:12:23.883371+00:00'
 site_url: https://ms-wissenschaft.de/
 sector:
-- science
+- science and research
 - education
 site_type:
 - events

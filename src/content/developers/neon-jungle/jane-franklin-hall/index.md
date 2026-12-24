@@ -6,7 +6,7 @@ site_url: https://jane.edu.au
 sector:
   - education
   - non-profit
-  - culture
+  - arts and culture
   - technology
 site_type:
   - documentation

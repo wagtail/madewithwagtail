@@ -4,8 +4,7 @@ first_published_at: '2026-12-23T20:33:12+00:00'
 latest_revision_created_at: '2026-12-23T20:33:12+00:00'
 site_url: https://research.google/
 sector:
-  - research
-  - science
+  - science and research
   - technology
 site_type:
   - blog

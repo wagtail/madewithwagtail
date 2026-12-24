@@ -5,7 +5,7 @@ latest_revision_created_at: '2021-10-05T17:53:49.902554+13:00'
 site_url: https://tassietourismambassador.com.au/
 sector:
   - education
-  - travel
+  - travel and hospitality
   - non-profit
 ---
 

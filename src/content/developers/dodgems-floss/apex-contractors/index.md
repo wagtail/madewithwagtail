@@ -8,8 +8,6 @@ sector:
   - technology
 capability:
   - headless
-technologies:
-  - Serverless
 ---
 
 Apex Contractors, deliver outstanding public and private sector construction projects. We partnered with Apex to create a new website that aligned with their updated branding and migrated their website from Joomla to Wagtail.
