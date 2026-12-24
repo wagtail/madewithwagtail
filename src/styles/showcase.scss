@@ -187,12 +187,20 @@ footer a,
   letter-spacing: -0.05em;
   gap: $zero;
   white-space: nowrap;
+  padding: $xs $compact $tight;
+  margin-inline: -$compact;
+  border-radius: $xs;
+}
+
+.brand:is(:hover, :focus-visible) {
+  color: inherit;
+  background-color: color-mix(in srgb, $sky 60%, $white);
 }
 
 .brand img {
   margin-inline-start: $tight;
   // Align the wordmark with the prefix, allowing for the bird’s tail.
-  transform: translateY(-7%);
+  transform: translateY(-9%);
 }
 
 .masthead nav {
@@ -469,6 +477,7 @@ details[open] summary,
     transform: translateY($spotlight-lift);
   }
 
+  .brand,
   .site-card .frame {
     transition: background-color 0.2s;
   }
@@ -777,7 +786,7 @@ dd {
 
   .brand img {
     width: 6rem;
-    transform: translateY(-5%);
+    transform: translateY(-7%);
   }
 
   .masthead .content-width {
@@ -884,6 +893,7 @@ dd {
 
   .brand img {
     width: clamp(4rem, 20vw, 4.8rem);
+    transform: translateY(-4%);
   }
 
   .masthead .btn {
