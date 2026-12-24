@@ -1,7 +1,5 @@
 import type { Site } from './showcase';
 
-export const spotlightId = 'nasa-jpl/nasa-jet-propulsion-laboratory';
-
 interface Metrics {
   origin: string | null;
   cruxRank: number | null;
@@ -15,100 +13,59 @@ interface Metrics {
   } | null;
 }
 
-// Recognisable names get first choice only while they remain in the top 100k.
-const preferred = [
-  'nhs-digital/the-nhs-website',
-  'wgbh-educational-foundation/nova',
-  'twilio-developer-education-team/twilio-documentation',
-  'neon-jungle/university-tasmania',
-  'ruv/ruv',
-  'springload/kiwibank',
-];
-
-// Editorial preferences apply only to sites that still clear the score thresholds.
-const favourites = [
-  'unattributed/gov-ie',
-  'siddharth-adelkar/peoples-archive-rural-india',
-  'the-developer-society/beat-eating-disorders',
-  'vohm/broadway-cinema-theatre',
-  'torchbox/leasehold-advisory-service',
-];
-const standouts = [
-  'wagtail/wagtail-cms',
-  'instrument/index-ventures',
-  'jason-martínez/salud-con-lupa',
-  'canelo/canelo',
-  'torchbox/torchbox',
-];
-
 export function featured(sites: Site[], scores: Record<string, Metrics>) {
   const candidates = sites.flatMap((site) => {
     const record = scores[site.id];
     const audit = record?.lighthouse;
+    const rank = record?.cruxRank;
     if (
-      site.id === spotlightId ||
       !record?.origin ||
+      rank === null ||
+      !Number.isInteger(rank) ||
+      rank < 1 ||
+      rank > 1_000_000 ||
       record.lighthouseError ||
       !audit ||
+      audit.accessibility < 99 ||
       audit.url !== site.data.site_url
     )
       return [];
-    const values = [audit.accessibility, audit.performance, audit.seo];
+    const values = [audit.accessibility, audit.performance, audit.seo, audit.bestPractices];
+    if (!values.every((score) => Number.isFinite(score) && score >= 0 && score <= 100)) return [];
     return [
       {
         site,
         origin: record.origin,
-        rank: record.cruxRank ?? Infinity,
-        minimum: Math.min(...values),
-        total: values.reduce((a, b) => a + b, 0),
-        bestPractices: audit.bestPractices,
+        rank,
+        total: values.reduce((sum, score) => sum + score, 0),
       },
     ];
   });
 
-  const used = new Set([scores[spotlightId]?.origin]);
-  function pick(ordered: typeof candidates) {
+  const byPopularity = candidates.toSorted(
+    (a, b) => a.rank - b.rank || b.total - a.total || a.site.id.localeCompare(b.site.id),
+  );
+  const byScore = candidates.toSorted(
+    (a, b) => b.total - a.total || a.rank - b.rank || a.site.id.localeCompare(b.site.id),
+  );
+
+  const used = new Set<string>();
+  function pick(ordered: typeof candidates, maxRank: number, limit: number) {
     const group: Site[] = [];
-    for (const { origin, site } of ordered) {
-      if (used.has(origin)) continue;
+    for (const { origin, rank, site } of ordered) {
+      if (rank > maxRank || used.has(origin)) continue;
       group.push(site);
       used.add(origin);
-      if (group.length === 6) break;
+      if (group.length === limit) break;
     }
     return group;
   }
 
-  function prioritise(ids: string[]) {
-    const order = new Map(ids.map((id, i) => [id, i]));
-    return (a: (typeof candidates)[number], b: (typeof candidates)[number]) =>
-      (order.get(a.site.id) ?? ids.length) - (order.get(b.site.id) ?? ids.length) ||
-      a.rank - b.rank ||
-      b.total + b.bestPractices - (a.total + a.bestPractices) ||
-      a.site.id.localeCompare(b.site.id);
-  }
-
-  return [
-    {
-      title: 'Popular sites',
-      sites: pick(candidates.filter((s) => s.rank <= 100_000).sort(prioritise(preferred))),
-    },
-    {
-      title: 'High-scoring favourites',
-      sites: pick(
-        candidates
-          .filter((s) => s.rank <= 1_000_000 && s.minimum >= 90)
-          .sort(prioritise(favourites)),
-      ),
-    },
-    {
-      title: 'Lighthouse standouts',
-      sites: pick(
-        candidates
-          .filter(
-            (s) => s.minimum >= 90 && s.bestPractices >= 90 && s.total + s.bestPractices >= 390,
-          )
-          .sort(prioritise(standouts)),
-      ),
-    },
+  const cards = [
+    ...pick(byPopularity, 50_000, 3),
+    ...pick(byPopularity, 500_000, 6),
+    ...pick(byScore, 1_000_000, 6),
   ];
+  const spotlight = byScore.find((candidate) => !used.has(candidate.origin))?.site;
+  return { cards, spotlight };
 }

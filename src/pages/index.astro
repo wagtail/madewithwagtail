@@ -4,7 +4,7 @@ import { parse } from 'yaml';
 import SiteCard from '../components/SiteCard.astro';
 import Toolbar from '../components/Toolbar.astro';
 import metrics from '../data/site-metrics.yaml?raw';
-import { featured, spotlightId } from '../featured';
+import { featured } from '../featured';
 import { absoluteUrl } from '../helpers';
 import { lookupImage } from '../images';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -12,11 +12,9 @@ import { collectionPageNode } from '../schema';
 import { sitePath } from '../showcase';
 
 const sites = await getCollection('sites');
-const groups = featured(sites, parse(metrics).sites);
-const spotlight = sites.find((site) => site.id === spotlightId);
-const screenshot = lookupImage(spotlightId, '.fill-1200x996.webp');
-const highlights = groups.flatMap((group) => group.sites);
-if (spotlight) highlights.unshift(spotlight);
+const { cards, spotlight } = featured(sites, parse(metrics).sites);
+const screenshot = spotlight && lookupImage(spotlight.id, '.fill-1200x996.webp');
+const highlights = spotlight ? [spotlight, ...cards] : cards;
 const jsonLd = [
   collectionPageNode({
     path: '/',
@@ -51,10 +49,9 @@ const jsonLd = [
   </div>
   <div class="content-width">
     <Toolbar featured />
-    {groups.map((group,i)=><section class="collection">
-      <h2 class:list={{'u-sr-only':i===0}}>{group.title}</h2>
-      <ul class="site-listing">{group.sites.map((site,j)=><li><SiteCard site={site} eager={i===0 && j<3}/></li>)}</ul>
-    </section>)}
+    <ol class="site-listing" aria-label="Featured sites">
+      {cards.map((site, i) => <li><SiteCard site={site} eager={i < 3} /></li>)}
+    </ol>
     <p class="center"><a class="btn" href="/page/1/">View all sites →</a></p>
   </div>
 </BaseLayout>

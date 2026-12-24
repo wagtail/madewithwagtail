@@ -392,16 +392,6 @@ details[open] summary,
   background: $sky;
 }
 
-.collection + .collection {
-  margin-top: $xl;
-  border-top: 1px solid $line;
-  padding-top: $xl;
-}
-
-.collection h2:not(.u-sr-only) {
-  margin-bottom: $m;
-}
-
 .count {
   color: $muted;
   margin-block: $xs $m;

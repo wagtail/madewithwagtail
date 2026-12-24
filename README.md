@@ -90,12 +90,18 @@ with `--resume` to reprocess those files without opening any websites.
 Replay skips unreadable files and mismatched URLs. Older reports cannot replace
 newer assessments. A rejected report needs a fresh audit to clear its error.
 
-[Homepage selection](src/featured.ts) reserves six slots for recognisable
-sites in the CrUX top 100,000. The next six need a top-million rank and at
-least 90 each for accessibility, performance and SEO. The final six need
-at least 90 in each of the four categories and a combined 390 out of 400.
-Within each group, eligible editorial picks come first, followed by CrUX
-rank and combined score. The spotlight and each origin appear once.
+[Homepage selection](src/featured.ts) takes up to three sites from the CrUX
+top 50,000, then up to six more from the top 500,000 and six more from the
+top million. Sites need a successful audit of the listed URL with a Lighthouse
+accessibility score of at least 99. The cards appear in one list, which
+can be shorter than 15 if too few sites qualify.
+
+The first two selections favour better CrUX ranks, breaking ties by the
+combined Lighthouse score for accessibility, performance, SEO and best
+practices out of 400. The final six and the spotlight favour higher totals,
+breaking ties by CrUX rank. Site IDs break any remaining ties alphabetically.
+The spotlight is selected last. Each origin appears at most once.
+
 After a bulk refresh, rerun likely winners with `--site` and `--runs 3`
 and check their local reports for unexpected content before publishing.
 
