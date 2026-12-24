@@ -43,6 +43,13 @@ export default defineConfig({
   // Serve content images as-is: no resizing, re-encoding, or format conversion.
   image: { service: passthroughImageService() },
   vite: {
+    build: {
+      assetsInlineLimit(filePath, content) {
+        // Astro can inline the Pagefind import before Vite resolves its preload
+        // placeholder. Keep these scripts in the bundle for Vite to finish.
+        if (filePath.endsWith('.js') && content.includes('__VITE_PRELOAD__')) return false;
+      },
+    },
     css: {
       lightningcss: {
         errorRecovery: true,
