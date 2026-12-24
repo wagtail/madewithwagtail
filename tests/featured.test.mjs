@@ -42,7 +42,18 @@ test('strict CrUX and accessibility cutoffs leave groups short when necessary', 
   assert.deepEqual(result, { cards: ['first', 'second', 'third'], spotlight: undefined });
 });
 
-test('incomplete or invalid metrics cannot qualify for a card or the spotlight', () => {
+test('the NASA JPL spotlight is independent of scores and reserves its origin', () => {
+  const id = 'nasa-jpl/nasa-jet-propulsion-laboratory';
+  const origin = 'https://www.jpl.nasa.gov';
+  const result = select([
+    { id, origin, rank: 500_000, accessibility: 93 },
+    { id: 'another-page', origin, rank: 500_000 },
+    { id: 'other-site', rank: 500_000 },
+  ]);
+  assert.deepEqual(result, { cards: ['other-site'], spotlight: id });
+});
+
+test('incomplete or invalid metrics cannot qualify for a card', () => {
   const result = select([
     { id: 'missing-accessibility', rank: 5_000, accessibility: undefined },
     { id: 'missing-performance', rank: 5_000, performance: null },
@@ -66,7 +77,7 @@ test('order the first nine by CrUX rank, then Lighthouse total and site ID', () 
   assert.deepEqual(select(entries.reverse()).cards, expected);
 });
 
-test('switch to Lighthouse totals after nine cards and spotlight the best remaining origin', () => {
+test('switch to Lighthouse totals after nine cards', () => {
   const entries = [
     { id: 'popular', rank: 50_000, performance: 50 },
     { id: 'next', rank: 50_000, performance: 40 },
@@ -101,18 +112,18 @@ test('switch to Lighthouse totals after nine cards and spotlight the best remain
       'large-2',
       'large-1',
     ],
-    spotlight: 'large-0',
+    spotlight: undefined,
   });
 });
 
-test('homepage uses distinct origins with successful audits of the listed URLs', () => {
+test('homepage cards use distinct origins with successful audits of the listed URLs', () => {
   const scores = readMetrics().sites;
   const sites = Object.entries(siteUrls()).map(([id, site_url]) => ({ id, data: { site_url } }));
   const { cards, spotlight } = featured(sites, scores);
-  const used = new Set();
-  const selected = spotlight ? [spotlight, ...cards] : cards;
-  assert.ok(selected.length > 0);
-  for (const site of selected) {
+  assert.equal(spotlight.id, 'nasa-jpl/nasa-jet-propulsion-laboratory');
+  const used = new Set([scores[spotlight.id].origin]);
+  assert.ok(cards.length > 0);
+  for (const site of cards) {
     const { origin, lighthouse, lighthouseError } = scores[site.id];
     assert.ok(origin && !used.has(origin), site.id);
     used.add(origin);
@@ -121,7 +132,7 @@ test('homepage uses distinct origins with successful audits of the listed URLs',
     assert.ok(lighthouse.accessibility >= 99, site.id);
   }
 
-  const changed = selected.map(({ id }) => ({
+  const changed = cards.map(({ id }) => ({
     id,
     data: { site_url: 'https://changed.example/' },
   }));
@@ -129,8 +140,8 @@ test('homepage uses distinct origins with successful audits of the listed URLs',
   assert.deepEqual(stale.cards, []);
   assert.equal(stale.spotlight, undefined);
 
-  for (const { id } of selected) scores[id].lighthouseError = { reason: 'Timeout' };
-  const failed = featured(selected, scores);
+  for (const { id } of cards) scores[id].lighthouseError = { reason: 'Timeout' };
+  const failed = featured(cards, scores);
   assert.deepEqual(failed.cards, []);
   assert.equal(failed.spotlight, undefined);
 });

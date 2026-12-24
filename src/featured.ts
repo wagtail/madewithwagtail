@@ -49,7 +49,8 @@ export function featured(sites: Site[], scores: Record<string, Metrics>) {
     (a, b) => b.total - a.total || a.rank - b.rank || a.site.id.localeCompare(b.site.id),
   );
 
-  const used = new Set<string>();
+  const spotlight = sites.find((site) => site.id === 'nasa-jpl/nasa-jet-propulsion-laboratory');
+  const used = new Set([spotlight && scores[spotlight.id]?.origin]);
   function pick(ordered: typeof candidates, maxRank: number, limit: number) {
     const group: Site[] = [];
     for (const { origin, rank, site } of ordered) {
@@ -66,6 +67,5 @@ export function featured(sites: Site[], scores: Record<string, Metrics>) {
     ...pick(byPopularity, 500_000, 6),
     ...pick(byScore, 1_000_000, 6),
   ];
-  const spotlight = byScore.find((candidate) => !used.has(candidate.origin))?.site;
   return { cards, spotlight };
 }
