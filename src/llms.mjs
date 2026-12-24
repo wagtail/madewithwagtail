@@ -89,7 +89,8 @@ export function buildLlmsTxt() {
 - [All sites](${SITE_URL}/page/1/): every showcased site, most recently published first.
 - [Sites by sector, type, technology, and capability](${SITE_URL}/sites/): hub for all ${facetCount} facet collections.
 - [Developers](${SITE_URL}/developers/): ${counts.developers} agencies and individual developers who build with Wagtail, each with a profile and site portfolio.
-- [Search](${SITE_URL}/search/): full-text search across the showcase.`,
+- [Search](${SITE_URL}/search/): full-text search across the showcase.
+- [About](${SITE_URL}/about/): what the showcase is, who maintains it, and how sites are added.`,
 
     facetSection('sector', counts.facets.sector),
     facetSection('type', counts.facets.type),

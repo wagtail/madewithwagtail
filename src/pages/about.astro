@@ -1,0 +1,78 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const sites = await getCollection('sites');
+const developers = await getCollection('developers');
+---
+
+<BaseLayout
+  title="About"
+  description="About Made with Wagtail, a community-maintained showcase of production websites and apps built with Wagtail CMS."
+>
+  <div class="content-width">
+    <div class="banner">
+      <h1>About</h1>
+    </div>
+    <div class="about">
+      <p>
+        Made with Wagtail is a community-maintained showcase of {sites.length} production websites
+        and apps built with <a href="https://wagtail.org/">Wagtail</a>, the open source Django
+        content management system.
+      </p>
+
+      <h2>What you'll find</h2>
+      <p>
+        Each site page includes a short description, the sectors, site types, technologies and
+        capabilities it uses, a screenshot where one is available, and the site's creator when
+        known. You can <a href="/search/">search</a> the whole showcase or browse it by{' '}
+        <a href="/sites/">collection</a>.
+      </p>
+      <p>
+        The <a href="/developers/">Developers directory</a> lists the {developers.length} agencies
+        and individual developers who build sites with Wagtail, with a portfolio for each. The
+        homepage highlights popular and high-scoring sites using Chrome UX Report popularity ranks
+        and mobile Lighthouse scores.
+      </p>
+
+      <h2>How sites are added</h2>
+      <p>
+        Submit a site with the <a href="/submit-your-site/">submission form</a>, which opens a
+        GitHub issue. An automated pipeline checks that the URL is a live production site built with
+        Wagtail, captures a screenshot, detects the technologies used, and opens a pull request. A
+        maintainer reviews every pull request before it is published.
+      </p>
+      <p>
+        Sites are re-checked periodically so screenshots, technologies and URLs stay current. Sites
+        that are no longer online or no longer built with Wagtail are removed. Site owners can ask
+        for a listing to be removed by{' '}
+        <a href="https://github.com/wagtail/madewithwagtail/issues">opening an issue</a>.
+      </p>
+
+      <h2>History and maintenance</h2>
+      <p>
+        Made with Wagtail was started at a <a href="https://springload.co.nz/">Springload</a>{' '}
+        hackathon in Wellington, New Zealand in 2015. It is maintained by the Wagtail community
+        under the official <a href="https://github.com/wagtail">wagtail</a> GitHub organisation.
+      </p>
+      <p>
+        The site is <a href="https://github.com/wagtail/madewithwagtail">open source</a> under the
+        MIT license. It is generated at build time with <a href="https://astro.build/">Astro</a>
+        {' '}
+        from Markdown content collections and deployed to GitHub Pages.
+      </p>
+
+      <h2>Questions and feedback</h2>
+      <p>
+        Found a problem or have a suggestion?{' '}
+        <a href="https://github.com/wagtail/madewithwagtail/issues">Open an issue</a>{' '}
+        on GitHub, or read the{' '}
+        <a href="https://github.com/wagtail/madewithwagtail/blob/main/CONTRIBUTING.md">
+          contributing guide
+        </a>{' '}
+        to get involved. For Wagtail CMS itself, visit the{' '}
+        <a href="https://wagtail.org/community/">Wagtail community</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>
