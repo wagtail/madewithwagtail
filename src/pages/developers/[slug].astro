@@ -95,8 +95,7 @@ const jsonLd = [
           <div class="company__logo">
             <img
               src={logo.src}
-              alt={developer.data.title}
-              title={developer.data.title}
+              alt=""
               width={logo.width}
               height={logo.height}
             />
@@ -136,7 +135,7 @@ const jsonLd = [
                 href={`https://twitter.com/${developer.data.twitter_handler.replace(/^@+/, '')}`}
               >
                 <Icon name="twitter" class="i--hover" />
-                {developer.data.twitter_handler}
+                <span class="u-sr-only">Twitter </span>{developer.data.twitter_handler}
               </a>
             </li>
           )}
@@ -144,7 +143,7 @@ const jsonLd = [
             <li class="company__info__item">
               <a class="icon-text" href={`https://github.com/${developer.data.github_user}`}>
                 <Icon name="github" class="i--hover" />
-                {developer.data.github_user}
+                <span class="u-sr-only">GitHub </span>{developer.data.github_user}
               </a>
             </li>
           )}

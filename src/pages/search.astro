@@ -26,33 +26,35 @@ for (const developer of await getCollection('developers')) {
     <div class="banner">
       <h1>Search</h1>
       <div class="intro">
-        <p>Find a website or developer in the Wagtail showcase.</p>
+        <p id="search-hint">Enter at least two characters to find sites, developers or sectors.</p>
       </div>
     </div>
 
     <search class="search-box">
+      <label for="q">Search the showcase</label>
       <form class="search-form" data-search-form>
         <input
           type="search"
           name="q"
-          placeholder="Search sites, developers, sectors…"
-          aria-label="Search the showcase"
+          id="q"
+          aria-describedby="search-hint"
           autocomplete="off"
+          disabled
           data-search-input
         >
-        <button type="submit" class="btn">
+        <button type="submit" class="btn" disabled>
           <Icon name="search" class="i--small u-middle" />
           <span class="u-sr-only">Search</span>
         </button>
       </form>
     </search>
 
-    <fieldset class="kinds" aria-label="Result type">
+    <fieldset disabled class="kinds" aria-label="Result type">
       <button type="button" data-kind="" aria-pressed="true">All results</button>
       <button type="button" data-kind="Site" aria-pressed="false">Sites</button>
       <button type="button" data-kind="Developer" aria-pressed="false">Developers</button>
     </fieldset>
-    <p class="search-status" role="status" data-search-status hidden></p>
+    <p class="search-status" role="status" data-search-status></p>
     <div
       class="search-results"
       data-images={JSON.stringify(images)}
@@ -61,13 +63,12 @@ for (const developer of await getCollection('developers')) {
     ></div>
     <button type="button" class="btn" hidden data-more>Show more results</button>
 
-    <noscript>
-      <p>
-        Search needs JavaScript. Browse <a href={withBase('/sites/')}>sites by sector</a> or{' '}
-        <a href={withBase('/developers/')}>developers</a>{' '}
-        instead.
-      </p>
-    </noscript>
+    <p data-search-fallback>
+      <noscript>Search needs JavaScript.</noscript>
+      Browse <a href={withBase('/sites/')}>sites by sector</a> or{' '}
+      <a href={withBase('/developers/')}>developers</a>{' '}
+      instead.
+    </p>
   </div>
 </BaseLayout>
 
@@ -77,6 +78,7 @@ const input = document.querySelector('[data-search-input]') as HTMLInputElement;
 const status = document.querySelector('[data-search-status]') as HTMLElement;
 const results = document.querySelector('[data-search-results]') as HTMLElement;
 
+const fallback = document.querySelector('[data-search-fallback]') as HTMLElement;
 const images: Record<string, string> = JSON.parse(results.dataset.images ?? '{}');
 const buttons = document.querySelectorAll<HTMLButtonElement>('[data-kind]');
 const more = document.querySelector('[data-more]') as HTMLButtonElement;
@@ -99,7 +101,6 @@ if (![...buttons].some((button) => button.dataset.kind === kind)) kind = '';
 let pagefind: Pagefind;
 let request = 0;
 const pageSize = Number(results.dataset.pageSize);
-let limit = pageSize;
 
 function render(item: Result) {
   const link = document.createElement('a');
@@ -135,7 +136,7 @@ function render(item: Result) {
   return link;
 }
 
-async function search() {
+async function search(append = false) {
   const id = ++request;
   const query = input.value.trim();
   const url = new URL(location.href);
@@ -146,31 +147,44 @@ async function search() {
   history.replaceState(null, '', url);
   for (const button of buttons)
     button.setAttribute('aria-pressed', String(button.dataset.kind === kind));
-  more.hidden = true;
-  status.hidden = false;
+  const start = append ? results.childElementCount : 0;
+  more.hidden = !append;
+  if (append) more.setAttribute('aria-disabled', 'true');
+  fallback.hidden = true;
   if (query.length < 2) {
     status.textContent = query ? 'Enter at least two characters.' : '';
     results.replaceChildren();
     return;
   }
-  status.textContent = 'Searching…';
+  const loading = setTimeout(() => {
+    if (id === request) status.textContent = 'Searching…';
+  }, 300);
   try {
     const response = await pagefind.search(query, { filters: kind ? { kind } : {} });
     const items = await Promise.all(
-      response.results.slice(0, limit).map((result) => result.data()),
+      response.results.slice(start, start + pageSize).map((result) => result.data()),
     );
     if (id !== request) return;
     const count = response.results.length;
     status.textContent = count
       ? `${count} result${count === 1 ? '' : 's'} for “${query}”`
       : `No results for “${query}”. Try another search or result type.`;
-    results.replaceChildren(...items.map(render));
-    more.hidden = count <= limit;
-    if (limit > pageSize) results.querySelectorAll('a')[limit - pageSize]?.focus();
+    const links = items.map(render);
+    if (append) {
+      results.append(...links);
+      if (document.activeElement === more) links[0]?.focus();
+    } else {
+      results.replaceChildren(...links);
+    }
+    more.hidden = count <= results.childElementCount;
   } catch {
     if (id !== request) return;
-    results.replaceChildren();
+    if (!append) results.replaceChildren();
+    fallback.hidden = false;
     status.textContent = 'Search is unavailable. Please try again later.';
+  } finally {
+    if (id === request) more.removeAttribute('aria-disabled');
+    clearTimeout(loading);
   }
 }
 
@@ -182,16 +196,17 @@ async function init() {
     pagefind = await import(/* @vite-ignore */ moduleUrl);
     await pagefind.options({ baseUrl: '/' });
   } catch {
-    status.hidden = false;
     status.textContent = import.meta.env.DEV
       ? 'Run pnpm build to create the local search index.'
       : 'Search is unavailable. Please try again later.';
     return;
   }
+  input.disabled = false;
+  form.querySelector('button')?.removeAttribute('disabled');
+  document.querySelector('.kinds')?.removeAttribute('disabled');
   let debounce: ReturnType<typeof setTimeout>;
   function reset() {
     clearTimeout(debounce);
-    limit = pageSize;
     search();
   }
   form.addEventListener('submit', (event) => {
@@ -202,7 +217,7 @@ async function init() {
     request++;
     more.hidden = true;
     clearTimeout(debounce);
-    debounce = setTimeout(reset, 180);
+    debounce = setTimeout(reset, 500);
   });
   for (const button of buttons) {
     button.onclick = () => {
@@ -211,8 +226,8 @@ async function init() {
     };
   }
   more.onclick = () => {
-    limit += pageSize;
-    search();
+    if (more.getAttribute('aria-disabled') === 'true') return;
+    search(true);
   };
   reset();
 }

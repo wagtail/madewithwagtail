@@ -12,6 +12,4 @@ online_profiles:
   - https://www.linkedin.com/company/sinnwerkstatt
 ---
 
-####
-
 We are a sustainable Berlin media agency and support responsible companies and organizations in the communication of their socio-ecological ideas.
