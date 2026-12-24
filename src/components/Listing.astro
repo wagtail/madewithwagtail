@@ -27,6 +27,11 @@ if (filters.tech) {
 } else if (labels.length) name = `${labels.join(' · ')} sites`;
 const description = filters.tech ? name : `${name} built with Wagtail`;
 const start = (current - 1) * PAGE_SIZE;
+// Combined facet pages (e.g. sector + technology) are mostly thin
+// near-duplicates of the single-facet pages and of the sites' own pages. Keep
+// them for browsing, but out of search indexes (and out of the sitemap, see
+// astro.config.mjs). Single-facet pages stay indexable.
+const noindex = keys.filter((key) => filters[key]).length > 1;
 const summary =
   total === 1 ? '1 site' : `${start + 1}–${start + sites.length} of ${total} sites · Newest first`;
 const jsonLd: Record<string, unknown>[] = [
@@ -53,6 +58,7 @@ if (path)
   title={name+(current>1?` – Page ${current}`:'')}
   description={`${description}, newest first. Showing ${start+1}–${start+sites.length} of ${total}.`}
   jsonLd={jsonLd}
+  noindex={noindex}
 >
   <div class="content-width">
     <div class="banner">

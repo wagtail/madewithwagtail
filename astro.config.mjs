@@ -1,14 +1,30 @@
 // @ts-check
 
+import { existsSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig, passthroughImageService } from 'astro/config';
 import { getLastmodForUrl } from './src/lastmod.mjs';
 import { llmsTxt } from './src/llms.mjs';
 
+// Whether the built page for a URL has a robots noindex meta tag. The
+// sitemap is generated once the pages are written to dist/.
+const outDir = fileURLToPath(new URL('./dist/', import.meta.url));
+/** @param {string} url */
+function isNoindex(url) {
+  const file = `${outDir}${decodeURIComponent(new URL(url).pathname)}index.html`;
+  return (
+    existsSync(file) && /<meta name="robots" content="noindex/.test(readFileSync(file, 'utf8'))
+  );
+}
+
 // https://astro.build/config
 export default defineConfig({
   site: 'https://madewithwagtail.org',
+  // Pages are served from directories (GitHub Pages redirects to the slashed
+  // URL), so generate links, including paginate() ones, with the slash.
+  trailingSlash: 'always',
   integrations: [
     react(),
     sitemap({
@@ -18,6 +34,11 @@ export default defineConfig({
         // /developers/page/1/ duplicates the developer directory,
         // so keep it out of the sitemap.
         if (/\/developers\/page\/1\/$/.test(new URL(item.url).pathname)) {
+          return undefined;
+        }
+        // Pages marked noindex (e.g. thin facet combinations) don't belong
+        // in the sitemap either.
+        if (isNoindex(item.url)) {
           return undefined;
         }
         const lastmod = getLastmodForUrl(item.url);
