@@ -1,5 +1,4 @@
 ---
-import { logoAccent } from '../../accent';
 import DeveloperCard from '../../components/DeveloperCard.astro';
 import { developersBySiteCount } from '../../developers';
 import { absoluteUrl, withBase } from '../../helpers.ts';
@@ -46,12 +45,12 @@ const jsonLd = [
       <section class="developers__section" aria-label="Top developers">
         <!-- biome-ignore lint/a11y/noRedundantRoles: Safari needs the role when list markers are removed. -->
         <ul class="developers__grid developers__grid--top" role="list">
-          {topDevelopers.map(async (dev) => (
+          {topDevelopers.map((dev) => (
             <DeveloperCard
+              id={dev.id}
               title={dev.data.title}
               url={withBase(`/developers/${dev.id}/`)}
               logo={dev.logo}
-              logoColor={await logoAccent(dev.id)}
               location={dev.data.location}
             />
           ))}
@@ -63,11 +62,11 @@ const jsonLd = [
       <section class="developers__section" id="more-developers" aria-label="More developers">
         <!-- biome-ignore lint/a11y/noRedundantRoles: Safari needs the role when list markers are removed. -->
         <ul class="developers__grid" role="list">
-          {moreDevelopers.map(async (dev) => (
+          {moreDevelopers.map((dev) => (
             <DeveloperCard
+              id={dev.id}
               title={dev.data.title}
               url={withBase(`/developers/${dev.id}/`)}
-              logoColor={await logoAccent(dev.id)}
               location={dev.data.location}
             />
           ))}

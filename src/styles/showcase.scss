@@ -677,20 +677,11 @@ dd {
   display: flex;
   align-items: center;
   height: 100%;
-  border: 1px solid $line;
   border-radius: $xs;
-  padding: $compact;
+  padding: $xs;
   gap: $compact;
-  background: color-mix(in srgb, var(--logo-accent, #b8aa80) 7%, $white);
+  background: color-mix(in srgb, var(--logo-accent, #b8aa80) 9%, $white);
   text-decoration: none;
-}
-
-.developer-card--top {
-  min-height: 5.5rem;
-}
-
-.developer-card:is(:hover, :focus-visible) {
-  border-color: $blue;
 }
 
 .developer-card:is(:hover, :focus-visible) .developer-card__title {
@@ -699,18 +690,24 @@ dd {
 
 .developer-card__logo {
   display: grid;
-  flex: 0 0 4.25rem;
+  flex: 0 0 3.75rem;
   place-items: center;
-  height: 4.25rem;
-  padding: $tight;
-  border-radius: $tight;
-  background: $white;
+  height: 3.75rem;
 }
 
 .developer-card__logo img {
   max-height: 3.55rem;
   width: auto;
   object-fit: contain;
+}
+
+.developer-card__logo--dark {
+  padding: $tight;
+  border-radius: $tight;
+}
+
+.developer-card__logo--dark img {
+  max-height: 3.05rem;
 }
 
 .developer-card__title {
