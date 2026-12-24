@@ -22,6 +22,9 @@ function isNoindex(url) {
 // https://astro.build/config
 export default defineConfig({
   site: 'https://madewithwagtail.org',
+  // Pages are served from directories (GitHub Pages redirects to the slashed
+  // URL), so generate links, including paginate() ones, with the slash.
+  trailingSlash: 'always',
   integrations: [
     react(),
     sitemap({
