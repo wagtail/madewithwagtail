@@ -15,4 +15,4 @@ This website showcases our projects, services and expertise, and our studios, va
 
 After some experience with Wagtail for our clients, we've overhauled our own website to use Wagtail in early 2017, to the extreme delight of our own communication department.
 
-For the Dutch version of our site, visit [fabrique.nl](https://fabrique.nl), which is managed from the same admin (language of the site is determined by the domain name).
+The [Dutch version of our site](https://fabrique.nl) is managed from the same admin (language of the site is determined by the domain name).

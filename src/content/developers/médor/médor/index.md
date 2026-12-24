@@ -9,6 +9,6 @@ sector:
 
 Investigative and storytelling magazine
 
-Graphic design by Variable (http://www.variable.club/), Brussels, Belgium
+Graphic design by [Variable](http://www.variable.club/), Brussels, Belgium
 
 Development by Unboxed-Logic SPRL, Namur, Belgium

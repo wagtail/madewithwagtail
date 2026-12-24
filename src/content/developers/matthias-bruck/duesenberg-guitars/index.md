@@ -9,4 +9,4 @@ technologies:
   - Bootstrap
 ---
 
-[Duesenberg.de](http://duesenberg.de/) is a high-quality online destination for guitar enthusiasts and musicians alike. The website was built in partnership with [Windrich & Sörgel](https://www.windrich-soergel.de/) and another UI/UX freelancer, and the main goal was to give Duesenberg's exceptional guitars the web presence they deserved.
+The [Duesenberg Guitars website](http://duesenberg.de/) is a high-quality online destination for guitar enthusiasts and musicians alike. The website was built in partnership with [Windrich & Sörgel](https://www.windrich-soergel.de/) and another UI/UX freelancer, and the main goal was to give Duesenberg's exceptional guitars the web presence they deserved.

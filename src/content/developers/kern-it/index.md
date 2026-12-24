@@ -2,7 +2,7 @@
 title: KERN IT
 first_published_at: '2023-09-26T11:46:08.595948+00:00'
 latest_revision_created_at: '2026-09-18T21:51:25.323026+00:00'
-location: Brussels
+location: Brussels, Belgium
 lat: '50.842770'
 lon: '4.368080'
 company_url: https://www.kern-it.be

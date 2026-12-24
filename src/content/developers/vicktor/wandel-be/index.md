@@ -9,4 +9,4 @@ capability:
   - multisite
 ---
 
-The platform for hikers in Belgium. Hiking near or far? On wandel.be you will find the most beautiful hiking routes in Flanders, Wallonia and far beyond.
+The platform for hikers in Belgium. Hiking near or far? On [the Wandel.be hiking platform](https://wandel.be) you will find the most beautiful hiking routes in Flanders, Wallonia and far beyond.

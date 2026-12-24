@@ -10,4 +10,4 @@ capability:
   - maps
 ---
 
-Powered by the world's top ocean scientists, Tidetech provides highly accurate metocean data in accessible ways. We built them a beautiful and functional marketing website as well as a system for paid users to access data via an API and data download tool (see <https://www.tidetech.org/data/swell-sample/>).
+Powered by the world's top ocean scientists, Tidetech provides highly accurate metocean data in accessible ways. We built them a beautiful and functional marketing website as well as a system for paid users to access data via an API and data download tool (see [a sample of the swell data](https://www.tidetech.org/data/swell-sample/)).

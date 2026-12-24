@@ -2,7 +2,7 @@
 title: CodeRed
 first_published_at: '2019-09-19T19:14:57.721169+12:00'
 latest_revision_created_at: '2026-09-18T21:48:08.385125+00:00'
-location: Cleveland, Ohio, USA
+location: Cleveland, OH, USA
 lat: '41.500180'
 lon: '-81.696032'
 company_url: https://www.coderedcorp.com/

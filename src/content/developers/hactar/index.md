@@ -2,7 +2,7 @@
 title: Hactar
 first_published_at: '2019-09-23T11:22:38.686761+12:00'
 latest_revision_created_at: '2026-09-18T21:50:16.200828+00:00'
-location: London
+location: London, UK
 company_url: https://www.hactar.is
 twitter_handler: '@hactar'
 online_profiles:

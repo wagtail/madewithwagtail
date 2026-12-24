@@ -2,7 +2,7 @@
 title: Catalyst Cloud
 first_published_at: '2018-03-09T16:58:05.670288+13:00'
 latest_revision_created_at: '2026-09-18T21:47:42.015004+00:00'
-location: Wellington, New Zealand
+location: Wellington, NZ
 lat: '-41.286460'
 lon: '174.776236'
 company_url: https://catalystcloud.nz

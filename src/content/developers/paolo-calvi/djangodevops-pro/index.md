@@ -20,4 +20,4 @@ Skills showcase highlighting expertise in Python, Kubernetes, and modern web tec
 Minimalist, content-focused design that demonstrates progressive enhancement principles
 Dark/light mode toggle for improved user experience
 
-DjangoDevOps.pro serves as a professional hub showcasing over a decade of technical expertise in Python development, Kubernetes orchestration, and AI-enhanced DevOps practices. The site itself exemplifies the modern tech stack it promotes: a Wagtail CMS backend for content flexibility paired with Tailwind's utility-first CSS framework for clean, responsive design.
+The [DjangoDevOps.pro website](https://djangodevops.pro/) serves as a professional hub showcasing over a decade of technical expertise in Python development, Kubernetes orchestration, and AI-enhanced DevOps practices. The site itself exemplifies the modern tech stack it promotes: a Wagtail CMS backend for content flexibility paired with Tailwind's utility-first CSS framework for clean, responsive design.

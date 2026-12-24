@@ -7,4 +7,4 @@ site_type:
   - portfolio
 ---
 
-We of course use Wagtail for our own website. Overcast.is is a simple and clean portfolio site where we write about our projects and other things we care about.
+We of course use Wagtail for our own website. [The Overcast website](https://www.overcast.is/) is a simple and clean portfolio site where we write about our projects and other things we care about.

@@ -10,4 +10,4 @@ site_type:
 
 Belgian Human Ressource company website built by KERN IT
 
-https://www.kern-it.be/fr/cases/pahrtners/
+Read [KERN IT’s Pahrtners case study](https://www.kern-it.be/fr/cases/pahrtners/).

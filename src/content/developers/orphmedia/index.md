@@ -2,7 +2,7 @@
 title: Orphmedia
 first_published_at: '2019-09-24T11:09:36.842490+12:00'
 latest_revision_created_at: '2026-09-18T21:53:22.999506+00:00'
-location: New York, NY USA
+location: New York, NY, USA
 lat: '40.730610'
 lon: '-73.935242'
 company_url: https://orphmedia.com

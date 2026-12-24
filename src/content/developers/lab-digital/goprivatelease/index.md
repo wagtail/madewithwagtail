@@ -7,4 +7,4 @@ sector:
   - finance
 ---
 
-Goprivatelease.nl is a website from Louwman Financiële Diensten (Financial services) which is part of Alcredis Finance. The website was build with one goal: make private lease easy.  By creating a scalable easy to use website customer can easy find the model they like and calculate the monthly cost. Lab Digital  developed the entire platform on Wagtail, the website as well as the quotation system. The different components are easy to adjust and reusable.
+[GoPrivateLease](https://www.goprivatelease.nl/) is a website from Louwman Financiële Diensten (Financial services) which is part of Alcredis Finance. The website was build with one goal: make private lease easy.  By creating a scalable easy to use website customer can easy find the model they like and calculate the monthly cost. Lab Digital  developed the entire platform on Wagtail, the website as well as the quotation system. The different components are easy to adjust and reusable.

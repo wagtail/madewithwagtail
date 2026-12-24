@@ -7,4 +7,4 @@ sector:
   - healthcare
 ---
 
-The NHS website for England (www.nhs.uk) is the UK's biggest health website, with more than 50 million visits every month.
+The [NHS website for England](https://www.nhs.uk/) is the UK's biggest health website, with more than 50 million visits every month.

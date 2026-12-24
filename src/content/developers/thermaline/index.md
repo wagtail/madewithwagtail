@@ -2,7 +2,7 @@
 title: Thermaline
 first_published_at: '2016-05-10T11:24:29.180846+12:00'
 latest_revision_created_at: '2026-09-18T21:55:50.628883+00:00'
-location: Auburn, USA
+location: Auburn, WA, USA
 lat: '47.3212471'
 lon: '-122.25327620000002'
 company_url: https://www.thermaline.com/

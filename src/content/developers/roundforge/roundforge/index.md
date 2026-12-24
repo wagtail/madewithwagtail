@@ -15,4 +15,4 @@ technologies:
 
 Roundforge is a static 4x4 industry website that highlights best practices, tools, parts, and techniques for fourwheeling enthusiasts that want to learn more about their vehicles and increase safety while exploring wild areas.
 
-The site focuses on better data organization and specifications as in entries for the winch database (https://www.roundforge.com/winch-database/), and on better awareness and safety as in "All About Winch Cable" (https://www.roundforge.com/articles/all-about-winch-cable/).
+The site focuses on better data organization and specifications as in entries for the [winch database](https://www.roundforge.com/winch-database/), and on better awareness and safety as in [“All About Winch Cable”](https://www.roundforge.com/articles/all-about-winch-cable/).

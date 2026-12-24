@@ -2,7 +2,7 @@
 title: Insite
 first_published_at: '2019-09-19T18:51:57.611764+12:00'
 latest_revision_created_at: '2026-09-18T21:50:39.821248+00:00'
-location: Dallas, USA
+location: Dallas, TX, USA
 lat: '32.820981'
 lon: '-96.802865'
 company_url: https://insite.net

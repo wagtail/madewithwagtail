@@ -9,4 +9,4 @@ capability:
   - multilingual
 ---
 
-gov.ie brings Irish government services and information together in English and Irish. People can find out how to apply for a passport, register a birth or access welfare payments, and read news and publications from government departments.
+The [gov.ie website](https://www.gov.ie/en/) brings Irish government services and information together in English and Irish. People can find out how to apply for a passport, register a birth or access welfare payments, and read news and publications from government departments.

@@ -9,7 +9,7 @@ site_type:
   - e-commerce
 ---
 
-myBaze.com is fashion aggregation website with around 3M products updated on a daily basis using ~70 e-commerce stores.
+The [myBaze.com fashion aggregation website](https://mybaze.com/pl/) has around 3M products updated on a daily basis using ~70 e-commerce stores.
 
 It's currently available to a polish market only. However we are working on including other european countries in the following 2021 year.
 

@@ -2,7 +2,7 @@
 title: Mostly Serious
 first_published_at: '2017-03-14T04:45:27.238530+13:00'
 latest_revision_created_at: '2026-09-18T21:52:39.548314+00:00'
-location: Springfield, Missouri, United States
+location: Springfield, MO, USA
 lat: '37.206881'
 lon: '-93.29014949999998'
 company_url: https://mostlyserious.io/

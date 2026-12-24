@@ -11,5 +11,5 @@ Outdoorsy is the world's largest and most trusted RV rental and outdoor experien
 
 Example pages:
 
-https://www.outdoorsy.com/rv-rental/california/los-angeles
-https://www.outdoorsy.com/guide/parks
+- [RV rentals in Los Angeles](https://www.outdoorsy.com/rv-rental/california/los-angeles)
+- [Park guide](https://www.outdoorsy.com/guide/parks)

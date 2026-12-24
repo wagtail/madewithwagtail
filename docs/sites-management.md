@@ -4,6 +4,8 @@ We want to showcase all kinds of sites built with Wagtail. We reserve the right 
 
 ## Site submissions
 
+See the [content style guide](./content-style-guide.md) for developer locations and links in site descriptions.
+
 Submit new sites and new developer profiles through the [site submission form](https://github.com/wagtail/madewithwagtail/issues/new?template=site-submission.yml). The submission then goes through our GitHub Actions submission workflow:
 
 1. **Validates** the submission — checks the URL, generates slugs, and rejects duplicates.

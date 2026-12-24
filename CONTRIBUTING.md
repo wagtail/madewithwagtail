@@ -50,6 +50,7 @@ Content changes are picked up automatically by the dev server. Data is regenerat
 ## Site submissions
 
 See how we manage site submissions in our docs: [Sites management](./docs/sites-management.md).
+Follow the [content style guide](./docs/content-style-guide.md) when writing or editing listings and profiles.
 
 ## Quality assurance
 

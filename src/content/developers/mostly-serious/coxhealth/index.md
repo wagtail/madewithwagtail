@@ -7,4 +7,4 @@ sector:
   - healthcare
 ---
 
-CoxHealth.com is the premiere online presence for CoxHealth, the Southwest Missouri region's only locally owned, not-for-profit health care network that employs more than 10,000 providers and staff. A leader in both compassionate health care and community involvement, the more than 700 informational web pages accessible through CoxHealth.com help cultivate healthier, happier communities.
+The [CoxHealth website](https://www.coxhealth.com/) is the premiere online presence for CoxHealth, the Southwest Missouri region's only locally owned, not-for-profit health care network that employs more than 10,000 providers and staff. A leader in both compassionate health care and community involvement, the more than 700 informational web pages accessible through the site help cultivate healthier, happier communities.

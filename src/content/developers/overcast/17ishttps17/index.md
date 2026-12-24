@@ -7,6 +7,6 @@ sector:
   - education
 ---
 
-17.is is an online driving school where students can buy access to study materials and take their driving tests.
+At the [17.is online driving school](https://17.is/), students can buy access to study materials and take their driving tests.
 
 With clean and simple design their Wagtail website is very user-friendly and easy to use.

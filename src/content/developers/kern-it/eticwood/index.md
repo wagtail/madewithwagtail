@@ -10,6 +10,4 @@ site_type:
 
 Eticwood is a company specializing in forest management in a sustainable and ecological manner.
 
-Website built by KERN IT
-
-https://www.kern-it.be/
+Website built by [KERN IT](https://www.kern-it.be/)

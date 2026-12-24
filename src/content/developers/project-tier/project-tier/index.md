@@ -13,4 +13,4 @@ Website for Project TIER, an open-source (AGPL-licensed) Wagtail site.
 
 Project TIER (Teaching Integrity in Empirical Research) promotes the integration of principles and practices related to transparency and replicability in the research training of social scientists.
 
-Source code: https://github.com/ProjectTIER/projecttier.org
+[Project TIER source code](https://github.com/ProjectTIER/projecttier.org)

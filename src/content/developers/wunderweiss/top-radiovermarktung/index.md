@@ -9,7 +9,6 @@ capability:
   - multisite
 ---
 
-TOP Radiovermarktung is one of the leading radio marketing companies in the Berlin-Brandenburg region.
+[TOP Radiovermarktung](https://www.topradio.de) is one of the leading radio marketing companies in the Berlin-Brandenburg region.
 
-https://www.topradio.de
-https://www.medienzentrum-berlin.de
+[Medienzentrum Berlin](https://www.medienzentrum-berlin.de)

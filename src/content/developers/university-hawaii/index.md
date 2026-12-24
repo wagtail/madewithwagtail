@@ -2,7 +2,7 @@
 title: University of Hawai‘i
 first_published_at: '2016-09-07T22:15:33.919532+12:00'
 latest_revision_created_at: '2026-09-18T21:56:22.998371+00:00'
-location: Honolulu, Hawaii, U.S.
+location: Honolulu, HI, USA
 lat: '21.3038056'
 lon: '-157.8599794'
 company_url: https://hawaii.edu/

@@ -2,7 +2,7 @@
 title: Numiko
 first_published_at: '2019-09-19T15:12:12.630066+12:00'
 latest_revision_created_at: '2026-09-18T21:53:09.619825+00:00'
-location: Leeds
+location: Leeds, UK
 lat: '53.801747'
 lon: '-1.547782'
 company_url: https://numiko.com

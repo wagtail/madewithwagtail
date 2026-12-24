@@ -2,7 +2,7 @@
 title: WAAT Ltd
 first_published_at: '2018-05-28T16:08:04.454034+12:00'
 latest_revision_created_at: '2026-09-18T21:56:48.235961+00:00'
-location: London, United Kingdom
+location: London, UK
 lat: '51.5287352'
 lon: '-0.3817799'
 company_url: https://www.waat.eu

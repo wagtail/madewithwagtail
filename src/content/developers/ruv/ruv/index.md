@@ -7,4 +7,4 @@ site_type:
   - news
 ---
 
-All news and content from RÚV, the National Broadcasting company in Iceland. RÚV delivers domestic and foreign news, covers culture and sports. Launched in December 2022 the RÚV.is website is run with Wagtail as headless CMS relying on Django's REST API.
+All news and content from RÚV, the National Broadcasting company in Iceland. RÚV delivers domestic and foreign news, covers culture and sports. Launched in December 2022 the [RÚV website](https://www.ruv.is) is run with Wagtail as headless CMS relying on Django's REST API.

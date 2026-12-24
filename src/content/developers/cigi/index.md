@@ -2,7 +2,7 @@
 title: CIGI
 first_published_at: '2015-07-16T11:26:20.867522+12:00'
 latest_revision_created_at: '2026-09-18T21:47:56.540063+00:00'
-location: Ontario, CA
+location: Ontario, Canada
 lat: '43.463645'
 lon: '-80.52561600000001'
 company_url: https://www.cigionline.org/
