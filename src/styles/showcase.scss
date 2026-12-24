@@ -554,6 +554,15 @@ dd {
   margin-top: $l;
 }
 
+.about {
+  max-width: 68ch;
+  font-size: $lead;
+}
+
+.about h2 {
+  margin-block: $xl $s;
+}
+
 .portfolio {
   margin-block: $l;
 }
