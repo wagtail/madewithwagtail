@@ -160,6 +160,13 @@ summary,
   gap: $xs;
 }
 
+.masthead .content-width,
+.toolbar nav,
+.pagination,
+.pager {
+  flex-wrap: wrap;
+}
+
 .masthead .content-width {
   min-height: 5.25rem;
   justify-content: space-between;
@@ -223,6 +230,10 @@ footer .content-width {
 
 footer strong {
   margin-inline-end: auto;
+}
+
+footer a:focus-visible {
+  outline-color: $sky;
 }
 
 footer a:hover {
@@ -520,7 +531,7 @@ details[open] summary,
 
 .facts .btn {
   margin-block: $m;
-  background: color-mix(in srgb, var(--accent) 48%, $ink);
+  background: color-mix(in srgb, var(--accent) 38%, $ink);
 }
 
 .facts .btn:hover {
@@ -548,6 +559,10 @@ dd {
 
 .story {
   margin-top: $l;
+}
+
+.portfolio .site-card {
+  scroll-margin-block: $s;
 }
 
 .portfolio {
@@ -901,7 +916,12 @@ dd {
   align-items: center;
 }
 
+.search-box label {
+  font-weight: $medium;
+}
+
 .search-form {
+  margin-top: $xs;
   border: 1px solid $ink;
   padding: $xs;
   border-radius: 3rem;

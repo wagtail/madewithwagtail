@@ -30,7 +30,7 @@ const fields = Object.keys(labels) as (keyof typeof labels)[];
       </svg
       >Featured</a
     >
-    <a href="/page/1/" aria-current={!featured?'page':undefined}
+    <a href="/page/1/" aria-current={Astro.url.pathname === '/page/1/' ? 'page' : undefined}
       >All sites <small>{sites.length}</small></a
     >
   </nav>
@@ -43,7 +43,7 @@ const fields = Object.keys(labels) as (keyof typeof labels)[];
         <summary class:list={{selected:active}}>{active?.display??labels[key]}<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg></summary>
         <div class="options">
           {active && <a href={filterPath(rest)?`/sites/${filterPath(rest)}/`:'/page/1/'}>Clear {labels[key].toLowerCase()}</a>}
-          {options.map(o=><a aria-current={o===active?'page':undefined} href={`/sites/${filterPath({...rest,[key]:o.slug})}/`}>{o.display}<small>{o.count}</small></a>)}
+          {options.map(o=><a aria-current={o===active?'true':undefined} href={`/sites/${filterPath({...rest,[key]:o.slug})}/`}>{o.display}<small>{o.count}</small></a>)}
         </div>
       </details>
     })}
