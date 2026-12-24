@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://madewithwagtail.org/sitemap-index.xml
+Sitemap: https://madewithwagtail.org/sitemap.xml

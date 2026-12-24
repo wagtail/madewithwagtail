@@ -1,6 +1,6 @@
 // @ts-check
 
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, renameSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
@@ -48,6 +48,14 @@ export default defineConfig({
         return item;
       },
     }),
+    {
+      name: 'rename-sitemap-index',
+      hooks: {
+        'astro:build:done': ({ dir }) => {
+          renameSync(new URL('sitemap-index.xml', dir), new URL('sitemap.xml', dir));
+        },
+      },
+    },
     llmsTxt(),
   ],
   redirects: {
