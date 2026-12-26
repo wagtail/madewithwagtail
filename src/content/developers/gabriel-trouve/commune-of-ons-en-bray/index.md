@@ -8,6 +8,8 @@ sector:
 site_type:
   - news
   - events
+technologies:
+  - Bootstrap
 ---
 
 The municipal website of Ons-en-Bray, France publishes news, council records, events and practical information for residents.

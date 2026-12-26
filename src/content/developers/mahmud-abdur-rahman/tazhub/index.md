@@ -7,6 +7,8 @@ site_type:
   - product
 sector:
   - technology
+technologies:
+  - Svelte
 ---
 
 Tazhub offers a cloud platform for business operations. Its website describes tools for commerce, customer management, accounting and human resources.

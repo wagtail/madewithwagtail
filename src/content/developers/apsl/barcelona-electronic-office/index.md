@@ -8,6 +8,10 @@ sector:
 capability:
 - headless
 - multilingual
+technologies:
+  - Bootstrap
+  - Nuxt
+  - Vue.js
 ---
 
 Barcelona City Council’s electronic office provides a central entry point for municipal procedures, official notices and public administration information.

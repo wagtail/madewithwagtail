@@ -7,6 +7,8 @@ sector:
   - non-profit
   - education
   - healthcare
+technologies:
+  - Svelte
 ---
 
 Unique Aid describes its humanitarian relief, education, healthcare and community projects in Bangladesh.

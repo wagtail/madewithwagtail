@@ -7,6 +7,8 @@ sector:
   - non-profit
 site_type:
   - news
+technologies:
+  - Svelte
 ---
 
 The Dhaka Journalists’ Union publishes news, notices and information for its members.

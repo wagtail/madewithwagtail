@@ -9,6 +9,8 @@ sector:
 site_type:
   - news
   - events
+technologies:
+  - Bootstrap
 ---
 
 AUSTRIANFASHION.NET is a digital magazine and nonprofit platform for contemporary Austrian fashion. It publishes features and news and documents exhibitions, workshops and other projects connecting fashion, design and art.

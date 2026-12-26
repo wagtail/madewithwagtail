@@ -7,6 +7,8 @@ sector:
   - professional services
 capability:
 - maps
+technologies:
+  - Alpine.js
 ---
 
 Search for homes on Spain's Costa Blanca using map-based property listings. The site also publishes guides for buyers.

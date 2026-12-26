@@ -12,6 +12,7 @@ capability:
   - headless
 technologies:
   - React
+  - Bootstrap
 ---
 
 BiGDUG sells shelving, racking and workplace equipment. Wagtail supplies the storefront with buying advice and information about services such as warehouse design and installation.

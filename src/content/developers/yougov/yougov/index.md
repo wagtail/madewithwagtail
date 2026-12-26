@@ -13,6 +13,8 @@ capability:
   - headless
   - multilingual
   - multisite
+technologies:
+  - Bootstrap
 ---
 
 YouGov publishes opinion polls and research on politics, brands and public life. Its engineering team [chose headless Wagtail](https://wagtail.org/blog/yougov/) to share editorial content across national sites in multiple languages.

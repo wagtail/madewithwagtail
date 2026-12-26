@@ -7,6 +7,8 @@ site_type:
   - news
 capability:
 - headless
+technologies:
+  - Svelte
 ---
 
 Raj Times is a Bengali-language online newspaper. It covers Rajshahi and publishes national and international news.

@@ -8,6 +8,8 @@ sector:
 site_type:
   - reports
   - events
+technologies:
+  - Svelte
 ---
 
 The Centre for Inclusive Policy and Governance shares research, publications and events on public policy in Bangladesh.
