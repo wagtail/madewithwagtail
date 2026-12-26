@@ -6,6 +6,11 @@ site_url: https://quikstrip.co.uk
 technologies:
 - React
 - Tailwind CSS
+sector:
+  - industry
+site_type:
+  - product
+  - documentation
 ---
 
 The public website for Quikstrip.

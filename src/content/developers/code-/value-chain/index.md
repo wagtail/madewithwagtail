@@ -6,6 +6,11 @@ site_url: https://valuechain.be/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - industry
+site_type:
+  - news
+  - events
 ---
 
 Value Chain publishes Belgian supply-chain news, analysis, events and a digital magazine archive.

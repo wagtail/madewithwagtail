@@ -4,10 +4,10 @@ first_published_at: '2026-12-24T17:48:26.409781+00:00'
 latest_revision_created_at: '2026-12-24T17:48:26.409781+00:00'
 site_url: https://droughtwatch.icpac.net/
 sector:
-- energy and environment
-- science and research
+  - energy and environment
+  - science and research
 site_type:
-- reports
+  - reports
 capability:
 - maps
 technologies:

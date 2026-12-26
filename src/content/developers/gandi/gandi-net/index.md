@@ -7,6 +7,7 @@ sector:
   - technology
 site_type:
   - e-commerce
+  - product
 capability:
   - multilingual
 ---

@@ -4,9 +4,9 @@ first_published_at: '2026-12-24T19:10:05.074095+00:00'
 latest_revision_created_at: '2026-12-24T19:10:05.074095+00:00'
 site_url: https://zincroofingcompany.com/
 sector:
-- industry
+  - industry
 site_type:
-- portfolio
+  - portfolio
 technologies:
 - htmx
 ---

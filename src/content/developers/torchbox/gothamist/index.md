@@ -6,6 +6,11 @@ site_url: https://gothamist.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - non-profit
+  - arts and culture
+site_type:
+  - news
 ---
 
 Gothamist publishes local news, reporting and culture coverage for New York City.

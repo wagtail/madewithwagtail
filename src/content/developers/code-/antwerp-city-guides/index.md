@@ -6,6 +6,11 @@ site_url: https://antwerpcityguides.eu/nl/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - travel and hospitality
+site_type:
+  - events
+  - e-commerce
 ---
 
 The Antwerp city guides association offers walks and sells tickets for tours and events.

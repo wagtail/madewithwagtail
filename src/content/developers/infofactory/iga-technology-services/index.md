@@ -5,6 +5,10 @@ latest_revision_created_at: '2026-12-24T18:02:05.833932+00:00'
 site_url: https://igatechnology.com/
 technologies:
 - htmx
+sector:
+  - science and research
+  - technology
+  - professional services
 ---
 
 IGA Technology Services presents its genomics, sequencing and bioinformatics services.

@@ -6,6 +6,9 @@ site_url: https://www.h2-powerd.de/willkommen/
 technologies:
 - Svelte
 - Tailwind CSS
+sector:
+  - energy and environment
+  - science and research
 ---
 
 The H2-PowerD web atlas maps potential hydrogen production and use in Germany.

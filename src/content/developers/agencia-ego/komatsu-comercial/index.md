@@ -6,6 +6,10 @@ site_url: https://komatsu-mitsui.com.pe/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 Komatsu Comercial presents equipment, parts and services for construction, mining and industry in Peru. Visitors can browse machinery and find service locations.

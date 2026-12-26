@@ -6,6 +6,11 @@ site_url: https://export.ebay.com/en/
 technologies:
 - Next.js
 - React
+sector:
+  - retail
+  - technology
+site_type:
+  - documentation
 ---
 
 eBay Export explains how sellers can list products on eBay, configure international shipping and reach buyers in other markets.

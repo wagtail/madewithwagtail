@@ -4,7 +4,7 @@ first_published_at: '2026-12-24T21:34:28.178052+00:00'
 latest_revision_created_at: '2026-12-24T21:34:28.178052+00:00'
 site_url: https://benaa.org.sa/ar/about/who-we-are/
 sector:
-- non-profit
+  - non-profit
 capability:
 - multilingual
 technologies:

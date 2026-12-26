@@ -6,6 +6,10 @@ site_url: https://joiresearch.com/
 technologies:
 - Svelte
 - Tailwind CSS
+sector:
+  - science and research
+site_type:
+  - reports
 ---
 
 The Journal of One Initiative Research & Development publishes multidisciplinary research and provides access to its issues.

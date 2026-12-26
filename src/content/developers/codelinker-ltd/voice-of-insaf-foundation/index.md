@@ -6,6 +6,10 @@ site_url: https://voifbd.org/
 technologies:
 - Svelte
 - Tailwind CSS
+sector:
+  - non-profit
+  - education
+  - healthcare
 ---
 
 The Voice of Insaf Foundation presents its volunteer work in education, healthcare and community welfare in Bangladesh.

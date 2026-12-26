@@ -4,9 +4,10 @@ first_published_at: '2026-12-24T18:39:39.839452+00:00'
 latest_revision_created_at: '2026-12-24T18:39:39.839452+00:00'
 site_url: https://nicklee.co.uk/
 sector:
-- professional services
+  - professional services
+  - technology
 site_type:
-- portfolio
+  - portfolio
 technologies:
 - Tailwind CSS
 ---

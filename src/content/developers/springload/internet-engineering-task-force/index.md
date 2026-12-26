@@ -3,6 +3,11 @@ title: Internet Engineering Task Force
 first_published_at: '2026-12-24T20:46:13.653609+00:00'
 latest_revision_created_at: '2026-12-24T20:46:13.653609+00:00'
 site_url: https://www.ietf.org/
+sector:
+  - technology
+site_type:
+  - documentation
+  - events
 ---
 
 The IETF publishes information about Internet standards, working groups, meetings and participation.

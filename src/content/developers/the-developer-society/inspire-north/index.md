@@ -4,7 +4,8 @@ first_published_at: '2026-12-24T17:18:52.499737+00:00'
 latest_revision_created_at: '2026-12-24T17:18:52.499737+00:00'
 site_url: https://www.inspirenorth.co.uk/
 sector:
-- non-profit
+  - non-profit
+  - healthcare
 technologies:
 - React
 ---

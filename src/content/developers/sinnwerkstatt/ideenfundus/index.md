@@ -6,6 +6,10 @@ site_url: https://ideenfundus.dpjw.org/
 technologies:
 - Svelte
 - Tailwind CSS
+sector:
+  - education
+site_type:
+  - resource hub
 ---
 
 The German-Polish Youth Office’s bilingual resource library provides methods and games for youth exchanges.

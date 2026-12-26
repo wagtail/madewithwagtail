@@ -7,6 +7,10 @@ technologies:
 - Alpine.js
 - htmx
 - Tailwind CSS
+sector:
+  - travel and hospitality
+site_type:
+  - events
 ---
 
 Bruges Guides describes city walks, private tours and themed visits around Bruges.

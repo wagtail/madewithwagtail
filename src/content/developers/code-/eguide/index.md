@@ -6,6 +6,11 @@ site_url: https://eguide.app/en/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - technology
+  - travel and hospitality
+site_type:
+  - product
 ---
 
 Eguide helps tour operators manage bookings, guide schedules, payments and communications.

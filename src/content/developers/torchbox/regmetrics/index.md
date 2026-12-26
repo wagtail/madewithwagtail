@@ -6,6 +6,11 @@ site_url: https://www.reg-metrics.com/
 technologies:
 - htmx
 - Tailwind CSS
+sector:
+  - technology
+  - healthcare
+site_type:
+  - product
 ---
 
 RegMetrics provides regulatory guidance for developers of medical technologies.

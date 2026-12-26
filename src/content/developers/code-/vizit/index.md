@@ -6,6 +6,11 @@ site_url: https://vizit.be/nl/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - travel and hospitality
+  - arts and culture
+site_type:
+  - events
 ---
 
 Vizit offers themed and culinary guided walks in Belgium.

@@ -6,6 +6,10 @@ site_url: https://dessomville.be/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - food and agriculture
+site_type:
+  - product
 ---
 
 Dessomville presents coffee, food and drink products, and equipment for businesses.

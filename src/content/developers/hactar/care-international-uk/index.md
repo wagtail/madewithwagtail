@@ -7,6 +7,8 @@ technologies:
 - Alpine.js
 - React
 - Tailwind CSS
+sector:
+  - non-profit
 ---
 
 CARE International UK shares humanitarian programmes, appeals and ways to support its work.

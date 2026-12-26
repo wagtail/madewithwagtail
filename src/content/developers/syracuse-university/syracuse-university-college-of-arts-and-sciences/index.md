@@ -4,7 +4,8 @@ first_published_at: '2026-12-24T18:28:39.305048+00:00'
 latest_revision_created_at: '2026-12-24T18:28:39.305048+00:00'
 site_url: https://artsandsciences.syracuse.edu/
 sector:
-- education
+  - education
+  - science and research
 technologies:
 - Vue.js
 ---

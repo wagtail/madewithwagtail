@@ -4,9 +4,10 @@ first_published_at: '2026-12-24T17:51:53.531189+00:00'
 latest_revision_created_at: '2026-12-24T17:51:53.531189+00:00'
 site_url: https://ellexx.com/en/
 sector:
-- finance
+  - finance
+  - education
 site_type:
-- news
+  - news
 capability:
 - headless
 technologies:

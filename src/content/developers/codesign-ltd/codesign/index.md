@@ -6,6 +6,11 @@ site_url: https://co.design/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - professional services
+  - technology
+site_type:
+  - portfolio
 ---
 
 COdesign presents its branding, digital design and web development projects.

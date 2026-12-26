@@ -4,9 +4,10 @@ first_published_at: '2026-12-24T18:37:26.274162+00:00'
 latest_revision_created_at: '2026-12-24T18:37:26.274162+00:00'
 site_url: https://itav.brussels/fr/
 sector:
-- non-profit
+  - non-profit
+  - healthcare
 site_type:
-- events
+  - events
 technologies:
 - Tailwind CSS
 ---

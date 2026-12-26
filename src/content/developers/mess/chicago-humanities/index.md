@@ -4,10 +4,10 @@ first_published_at: '2026-12-24T18:04:38.234785+00:00'
 latest_revision_created_at: '2026-12-24T18:04:38.234785+00:00'
 site_url: https://www.chicagohumanities.org/
 sector:
-- arts and culture
-- non-profit
+  - arts and culture
+  - non-profit
 site_type:
-- events
+  - events
 capability:
 - headless
 technologies:

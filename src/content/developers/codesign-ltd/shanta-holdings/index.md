@@ -6,6 +6,10 @@ site_url: https://shantaholdings.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - industry
+site_type:
+  - portfolio
 ---
 
 Shanta Holdings develops residential and commercial properties in Bangladesh. Its website presents current developments, completed projects and company information.

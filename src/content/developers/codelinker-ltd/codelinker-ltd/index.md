@@ -6,6 +6,12 @@ site_url: https://codelinker.com/
 technologies:
 - Svelte
 - Tailwind CSS
+sector:
+  - technology
+  - professional services
+site_type:
+  - product
+  - portfolio
 ---
 
 CodeLinker Ltd. presents its enterprise software and its work with newsrooms, nonprofits and other organisations.

@@ -6,6 +6,9 @@ site_url: https://magnify.partners/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - professional services
+  - finance
 ---
 
 Magnify Partners advises clients on establishing a base in Portugal and navigating residency and investment options.

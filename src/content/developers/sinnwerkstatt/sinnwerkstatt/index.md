@@ -6,6 +6,11 @@ site_url: https://sinnwerkstatt.com/
 technologies:
 - Svelte
 - Tailwind CSS
+sector:
+  - professional services
+  - technology
+site_type:
+  - portfolio
 ---
 
 Berlin digital agency Sinnwerkstatt presents its design, communications and web development work for social and environmental projects.

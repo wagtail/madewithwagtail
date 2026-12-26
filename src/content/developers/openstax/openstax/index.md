@@ -8,6 +8,8 @@ sector:
   - non-profit
 capability:
   - headless
+site_type:
+  - resource hub
 ---
 
 OpenStax, a nonprofit initiative at Rice University, publishes free, openly licensed textbooks. Its [open-source Wagtail backend](https://github.com/openstax/openstax-cms) supplies the website with book and subject information through an API.

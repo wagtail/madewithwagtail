@@ -4,7 +4,8 @@ first_published_at: '2026-12-24T17:50:08.561970+00:00'
 latest_revision_created_at: '2026-12-24T17:50:08.561970+00:00'
 site_url: https://www.brabantsedelta.nl/
 sector:
-- government
+  - government
+  - energy and environment
 capability:
 - multisite
 technologies:

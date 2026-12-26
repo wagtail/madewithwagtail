@@ -10,6 +10,11 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - technology
+  - industry
+site_type:
+  - product
 ---
 
 Health and safety management software for New Zealand construction businesses.

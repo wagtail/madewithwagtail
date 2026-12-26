@@ -4,9 +4,9 @@ first_published_at: '2026-12-24T17:31:33.798480+00:00'
 latest_revision_created_at: '2026-12-24T17:31:33.798480+00:00'
 site_url: https://museocarnico.it/it/
 sector:
-- arts and culture
+  - arts and culture
 site_type:
-- events
+  - events
 capability:
 - multilingual
 technologies:
