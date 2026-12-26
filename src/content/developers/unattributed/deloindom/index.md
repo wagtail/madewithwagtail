@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - blog
+technologies:
+  - Next.js
+  - React
 ---
 
 Slovenian advice on homes, renovation and gardening.

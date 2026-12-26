@@ -8,6 +8,9 @@ sector:
   - finance
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 SmartLandlord’s Spanish site offers property analysis and portfolio management tools for real estate investors.

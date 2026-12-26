@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - news
+technologies:
+  - Next.js
+  - React
 ---
 
 An online news and media publication covering Africa.

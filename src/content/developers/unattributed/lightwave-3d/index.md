@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 The product website for LightWave 3D modelling, animation and rendering software.

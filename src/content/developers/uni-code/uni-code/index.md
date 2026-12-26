@@ -6,6 +6,9 @@ site_url: https://unicode-it.de/
 sector:
   - technology
   - professional services
+technologies:
+  - Alpine.js
+  - Tailwind CSS
 ---
 
 Software development and IT infrastructure for public-interest organisations.

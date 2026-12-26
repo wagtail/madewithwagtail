@@ -7,6 +7,8 @@ sector:
   - science and research
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 News, documents and information on European research policy and its implementation in Austria.

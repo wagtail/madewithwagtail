@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 Programme and presenter resources for the 20th Southern California Geobiology Symposium at Caltech.

@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+technologies:
+  - Bootstrap
 ---
 
 Australian online store for office desks, chairs and storage, with custom fit-out services and a showroom in Beresfield.

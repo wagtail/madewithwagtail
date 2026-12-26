@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 Information about GIR’s fuel management products and services.

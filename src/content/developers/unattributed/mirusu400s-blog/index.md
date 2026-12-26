@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - blog
+technologies:
+  - Bootstrap
 ---
 
 A Korean-language personal blog about software, projects, and computer security.

@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - blog
+technologies:
+  - Bootstrap
 ---
 
 The personal homepage and blog of Jochen and Katharina Wersdörfer.

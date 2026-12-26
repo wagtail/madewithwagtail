@@ -7,6 +7,9 @@ sector:
   - industry
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 Hydraulics components and engineering services from BIBUS Hydraulik in Switzerland.

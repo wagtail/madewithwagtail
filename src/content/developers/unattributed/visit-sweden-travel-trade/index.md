@@ -7,6 +7,9 @@ sector:
   - travel and hospitality
 site_type:
   - resource hub
+technologies:
+  - Next.js
+  - React
 ---
 
 Resources for travel industry professionals from Visit Sweden.

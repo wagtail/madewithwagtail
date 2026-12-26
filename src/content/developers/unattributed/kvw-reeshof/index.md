@@ -7,6 +7,8 @@ sector:
   - sport and leisure
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 A Dutch organisation running holiday activities for children in Reeshof.

@@ -7,6 +7,8 @@ sector:
   - non-profit
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 The programme shares training and resources that support social protection systems across Pacific island countries.

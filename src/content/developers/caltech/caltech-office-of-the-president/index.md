@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - news
+technologies:
+  - Bootstrap
 ---
 
 Messages, news, and information from Caltech’s Office of the President.

@@ -7,6 +7,9 @@ sector:
   - energy and environment
 site_type:
   - resource hub
+technologies:
+  - Next.js
+  - React
 ---
 
 EnergyMate helps New Zealand households understand their electricity bills and find support with energy costs.

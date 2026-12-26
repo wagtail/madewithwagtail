@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - product
+technologies:
+  - Alpine.js
 ---
 
 A compliance and sustainability reporting software provider.

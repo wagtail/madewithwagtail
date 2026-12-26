@@ -7,6 +7,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 An Italian sugar and sweetener brand.

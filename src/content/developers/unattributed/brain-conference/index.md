@@ -7,6 +7,8 @@ sector:
   - science and research
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 Programme and event information for the Guarantors of Brain’s neurology conference.

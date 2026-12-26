@@ -7,6 +7,9 @@ sector:
   - retail
 site_type:
   - product
+technologies:
+  - Nuxt
+  - Vue.js
 ---
 
 A guitar brand’s product catalogue, artist profiles and support information.

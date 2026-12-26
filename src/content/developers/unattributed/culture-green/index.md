@@ -7,6 +7,9 @@ sector:
   - energy and environment
 site_type:
   - news
+technologies:
+  - Next.js
+  - React
 ---
 
 Veolia’s French publication on environmental culture and initiatives.

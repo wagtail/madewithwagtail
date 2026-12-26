@@ -8,6 +8,8 @@ sector:
   - science and research
 site_type:
   - reports
+technologies:
+  - Bootstrap
 ---
 
 Published survey results and market research charts.

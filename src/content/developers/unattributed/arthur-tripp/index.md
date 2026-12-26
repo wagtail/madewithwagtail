@@ -7,6 +7,9 @@ sector:
   - technology
 site_type:
   - portfolio
+technologies:
+  - Bootstrap
+  - htmx
 ---
 
 Arthur Tripp’s portfolio of technical implementation, communications and software projects.

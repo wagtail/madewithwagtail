@@ -7,6 +7,8 @@ sector:
   - non-profit
 site_type:
   - news
+technologies:
+  - Bootstrap
 ---
 
 A Québec publication covering politics, labour and society.

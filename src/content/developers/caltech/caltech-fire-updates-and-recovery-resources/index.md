@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - news
+technologies:
+  - Bootstrap
 ---
 
 Caltech’s public updates and recovery resources for its community following the Los Angeles-area fires.

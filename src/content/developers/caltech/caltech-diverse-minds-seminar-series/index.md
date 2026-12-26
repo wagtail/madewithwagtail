@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 Speaker profiles and talks from Caltech’s campus-wide Diverse Minds seminar series.

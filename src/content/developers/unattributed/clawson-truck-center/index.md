@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 The Fresno dealership’s commercial and used truck information and inventory.

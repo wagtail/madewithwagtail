@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - reports
+technologies:
+  - Bootstrap
 ---
 
 The municipal transparency portal for Ingenio, Gran Canaria.

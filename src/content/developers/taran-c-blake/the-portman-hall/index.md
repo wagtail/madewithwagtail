@@ -7,6 +7,8 @@ sector:
   - non-profit
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 Shillingstone’s village hall shares information about community events, facilities, and bookings.

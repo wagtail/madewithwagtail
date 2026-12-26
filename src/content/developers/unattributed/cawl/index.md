@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - product
+technologies:
+  - Svelte
 ---
 
 Payment services for businesses and retailers.

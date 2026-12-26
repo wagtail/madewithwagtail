@@ -7,6 +7,9 @@ sector:
   - finance
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 A private-market financial services platform for private company shareholders.

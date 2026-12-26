@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 A distributor of electronic components.

@@ -7,6 +7,8 @@ sector:
   - science and research
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 A cloud computing service for life sciences research in Germany.

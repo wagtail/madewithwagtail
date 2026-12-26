@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 A conference about science, technology, engineering and mathematics in early childhood education.

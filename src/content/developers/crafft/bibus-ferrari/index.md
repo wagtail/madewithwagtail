@@ -7,6 +7,9 @@ sector:
   - industry
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 The Italian BIBUS Ferrari site presents industrial automation, motion and engineering products.

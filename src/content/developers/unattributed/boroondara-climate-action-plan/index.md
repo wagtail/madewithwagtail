@@ -7,6 +7,9 @@ sector:
   - government
 site_type:
   - reports
+technologies:
+  - Next.js
+  - React
 ---
 
 The City of Boroondara’s public dashboard for climate actions and progress.

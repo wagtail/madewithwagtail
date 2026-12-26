@@ -7,6 +7,9 @@ sector:
   - finance
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 A Kenyan website for the Be.Well health insurance service from Savannah Informatics.

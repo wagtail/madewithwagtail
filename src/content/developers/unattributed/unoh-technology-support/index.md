@@ -8,6 +8,8 @@ sector:
   - technology
 site_type:
   - documentation
+technologies:
+  - Bootstrap
 ---
 
 IT support resources from the University of Northwestern Ohio.

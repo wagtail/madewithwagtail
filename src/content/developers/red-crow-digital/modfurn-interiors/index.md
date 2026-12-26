@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 A Melbourne interiors company offering flooring, wall finishes and doors.

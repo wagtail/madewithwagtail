@@ -6,6 +6,8 @@ site_url: https://rubino.people.caltech.edu/
 sector:
   - science and research
   - education
+technologies:
+  - Bootstrap
 ---
 
 A Caltech-hosted record of Vito Rubino’s research, publications and teaching.

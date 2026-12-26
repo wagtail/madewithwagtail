@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - product
+technologies:
+  - Vue.js
 ---
 
 A UK digital asset platform for individuals and businesses.

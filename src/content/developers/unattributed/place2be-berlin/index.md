@@ -7,6 +7,8 @@ sector:
   - travel and hospitality
 site_type:
   - resource hub
+technologies:
+  - Svelte
 ---
 
 A guide to LGBTQI+ travel and culture in Berlin.

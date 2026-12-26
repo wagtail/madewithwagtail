@@ -6,6 +6,8 @@ site_url: https://qse.caltech.edu/
 sector:
   - science and research
   - education
+technologies:
+  - Bootstrap
 ---
 
 Caltech’s interdisciplinary quantum science and engineering initiative, with research, education and opportunities.

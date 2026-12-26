@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+technologies:
+  - Bootstrap
 ---
 
 Computers and accessories from a Nairobi retailer.

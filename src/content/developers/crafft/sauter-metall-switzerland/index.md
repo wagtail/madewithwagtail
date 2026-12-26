@@ -7,6 +7,9 @@ sector:
   - industry
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 Sauter Metall supplies aluminium, stainless steel, and other metal products and services in Switzerland.

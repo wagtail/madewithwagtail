@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Amenities, policies, contacts and practical resources for residents of Caltech’s Bechtel Residence.

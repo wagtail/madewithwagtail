@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - blog
+technologies:
+  - Bootstrap
 ---
 
 A personal site with articles about software development and Django.

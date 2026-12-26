@@ -5,6 +5,9 @@ latest_revision_created_at: '2026-12-26T08:04:31.948283+00:00'
 site_url: https://www.stallofcourse.se/
 sector:
   - sport and leisure
+technologies:
+  - Next.js
+  - React
 ---
 
 A Swedish website for shared ownership of harness racing horses.

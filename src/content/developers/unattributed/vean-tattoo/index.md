@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T00:04:36.130862+00:00'
 site_url: https://vean-tattoo.com/
 sector:
   - arts and culture
+technologies:
+  - Bootstrap
 ---
 
 Tattoo and piercing studio locations, services and booking information.

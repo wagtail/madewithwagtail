@@ -5,6 +5,9 @@ latest_revision_created_at: '2026-12-26T10:02:11.400409+00:00'
 site_url: https://www.carltonrioja.com/
 sector:
   - travel and hospitality
+technologies:
+  - Bootstrap
+  - htmx
 ---
 
 A hotel in Logroño, Spain.

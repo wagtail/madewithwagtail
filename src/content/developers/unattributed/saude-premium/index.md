@@ -7,6 +7,8 @@ sector:
   - healthcare
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 A Brazilian healthcare discount service website.

@@ -7,6 +7,9 @@ sector:
   - food and agriculture
 site_type:
   - product
+technologies:
+  - Nuxt
+  - Vue.js
 ---
 
 An olive oil producer and visitor destination in Mallorca.

@@ -7,6 +7,9 @@ sector:
   - finance
 site_type:
   - portfolio
+technologies:
+  - Next.js
+  - React
 ---
 
 A venture capital firm’s site covering its investment teams, funds and portfolio.

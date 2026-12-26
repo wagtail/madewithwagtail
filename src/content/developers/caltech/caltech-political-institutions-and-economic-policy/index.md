@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 Conference site with programmes and selected papers on political institutions and economic policymaking.

@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Information about the Caltech prizes recognizing student research and innovation.

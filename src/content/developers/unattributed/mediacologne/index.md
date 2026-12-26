@@ -7,6 +7,9 @@ sector:
   - professional services
 site_type:
   - portfolio
+technologies:
+  - Next.js
+  - React
 ---
 
 MediaCologne provides design, digital media, and print production services in Germany.

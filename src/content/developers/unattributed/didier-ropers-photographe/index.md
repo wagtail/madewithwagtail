@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - portfolio
+technologies:
+  - Next.js
+  - React
 ---
 
 A wedding photographer’s portfolio in Brittany.

@@ -6,6 +6,8 @@ site_url: https://wnycma.com/
 sector:
   - food and agriculture
   - professional services
+technologies:
+  - Bootstrap
 ---
 
 A grower-owned cooperative providing crop management and soil testing services.

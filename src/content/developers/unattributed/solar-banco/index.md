@@ -7,6 +7,9 @@ sector:
   - finance
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 The website of Paraguayan bank Solar Banco, with product and service information.

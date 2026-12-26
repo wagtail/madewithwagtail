@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - news
+technologies:
+  - Vue.js
 ---
 
 Market news and analysis from OANDA’s MarketPulse publication.

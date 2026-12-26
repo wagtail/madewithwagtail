@@ -7,6 +7,8 @@ sector:
   - food and agriculture
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Information and resources from Colombia’s national federation of rice growers.

@@ -7,6 +7,10 @@ sector:
   - arts and culture
 site_type:
   - portfolio
+technologies:
+  - Alpine.js
+  - htmx
+  - Tailwind CSS
 ---
 
 Arts and cultural projects rooted in the landscapes and communities of the River Tweed.

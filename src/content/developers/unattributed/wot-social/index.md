@@ -5,6 +5,9 @@ latest_revision_created_at: '2026-12-26T10:48:46.847188+00:00'
 site_url: https://www.wotsocial.com/
 sector:
   - travel and hospitality
+technologies:
+  - Bootstrap
+  - htmx
 ---
 
 A website for WOT’s hostel properties and bookings in Portugal.

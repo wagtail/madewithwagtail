@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 Professional education and training for mental healthcare practitioners in the Netherlands.

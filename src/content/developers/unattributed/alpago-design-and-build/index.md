@@ -7,6 +7,9 @@ sector:
   - industry
 site_type:
   - portfolio
+technologies:
+  - Next.js
+  - React
 ---
 
 The public Alpago Design and Build site.

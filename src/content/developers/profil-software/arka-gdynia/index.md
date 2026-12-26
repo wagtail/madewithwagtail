@@ -7,6 +7,9 @@ sector:
   - sport and leisure
 site_type:
   - news
+technologies:
+  - Next.js
+  - React
 ---
 
 The official website of the Polish football club, with club news, fixtures and team information.

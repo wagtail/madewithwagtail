@@ -8,6 +8,8 @@ sector:
 site_type:
   - news
   - events
+technologies:
+  - Svelte
 ---
 
 Berlin queer culture, news and events.

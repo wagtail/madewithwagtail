@@ -7,6 +7,8 @@ sector:
   - food and agriculture
 site_type:
   - e-commerce
+technologies:
+  - Bootstrap
 ---
 
 A German bakery offering regional organic sourdough bread for pre-order and pickup.

@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T10:10:05.439648+00:00'
 site_url: https://www.scotlime.org/
 sector:
   - non-profit
+technologies:
+  - Bootstrap
 ---
 
 A Scottish building conservation and traditional skills training charity.

@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 Caltech’s 2024 symposium programme and resources celebrating John H. Seinfeld and the research community he mentored.

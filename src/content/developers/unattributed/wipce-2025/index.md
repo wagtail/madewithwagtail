@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 The 2025 World Indigenous Peoples’ Conference on Education in Auckland.

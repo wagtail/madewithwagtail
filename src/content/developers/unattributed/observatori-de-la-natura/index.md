@@ -7,6 +7,8 @@ sector:
   - energy and environment
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 The Catalan observatory for natural heritage and biodiversity.

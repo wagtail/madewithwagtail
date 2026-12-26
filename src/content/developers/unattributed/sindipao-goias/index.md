@@ -6,6 +6,8 @@ site_url: https://sindipaogo.sitedosindicato.com.br/
 sector:
   - food and agriculture
   - industry
+technologies:
+  - Bootstrap
 ---
 
 The website of the baking industry association in Goiás, Brazil.

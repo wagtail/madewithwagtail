@@ -8,6 +8,8 @@ sector:
   - travel and hospitality
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 Czech holiday sports camps for paddling and skiing.

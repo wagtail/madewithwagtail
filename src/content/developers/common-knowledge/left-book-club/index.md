@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - e-commerce
+technologies:
+  - Alpine.js
+  - Tailwind CSS
 ---
 
 Book subscriptions, events and reading lists from Left Book Club.

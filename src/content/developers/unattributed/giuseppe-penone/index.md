@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - portfolio
+technologies:
+  - Nuxt
+  - Vue.js
 ---
 
 The artist’s official site covering his work, exhibitions and publications.

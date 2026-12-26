@@ -6,6 +6,9 @@ site_url: https://wotsoul.com/
 sector:
   - travel and hospitality
   - sport and leisure
+technologies:
+  - Bootstrap
+  - htmx
 ---
 
 A hospitality and surf accommodation brand in Portugal.

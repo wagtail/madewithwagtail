@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - news
+technologies:
+  - Bootstrap
 ---
 
 An online publication covering contemporary art.

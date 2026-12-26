@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 The public website and type catalogue of Type Network.

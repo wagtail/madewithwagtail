@@ -7,6 +7,9 @@ sector:
   - travel and hospitality
 site_type:
   - e-commerce
+technologies:
+  - Next.js
+  - React
 ---
 
 The public AJI website.
