@@ -4,10 +4,10 @@ first_published_at: '2026-12-24T17:51:57.602298+00:00'
 latest_revision_created_at: '2026-12-24T17:51:57.602298+00:00'
 site_url: https://portalhq.cc/
 sector:
-- education
-- technology
+  - education
+  - technology
 site_type:
-- product
+  - product
 technologies:
 - Bootstrap
 ---

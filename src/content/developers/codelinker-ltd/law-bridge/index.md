@@ -6,6 +6,8 @@ site_url: https://lawbridgebd.com/
 technologies:
 - Svelte
 - Tailwind CSS
+sector:
+  - professional services
 ---
 
 Law Bridge presents its legal services and practice areas in Dhaka.

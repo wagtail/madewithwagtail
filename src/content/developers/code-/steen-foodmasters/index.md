@@ -6,6 +6,10 @@ site_url: https://steenfoodmasters.be/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - food and agriculture
+site_type:
+  - product
 ---
 
 Steen Foodmasters supplies baked goods and other food products to hospitality and food service businesses.

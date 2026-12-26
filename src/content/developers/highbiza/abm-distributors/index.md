@@ -6,6 +6,10 @@ site_url: https://abmdistributors.co.uk/
 technologies:
 - React
 - Tailwind CSS
+sector:
+  - industry
+site_type:
+  - e-commerce
 ---
 
 The public website for ABM Distributors.

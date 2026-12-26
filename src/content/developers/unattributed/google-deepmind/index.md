@@ -9,6 +9,7 @@ sector:
 site_type:
   - blog
   - news
+  - product
 ---
 
 Google DeepMind publishes research papers and introduces the AI models behind its work. Visitors can explore projects such as AlphaFold and read how researchers use them in the lab.

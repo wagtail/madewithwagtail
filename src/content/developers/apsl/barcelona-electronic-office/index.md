@@ -4,7 +4,7 @@ first_published_at: '2026-12-24T17:26:31.937537+00:00'
 latest_revision_created_at: '2026-12-24T17:26:31.937537+00:00'
 site_url: https://seuelectronica.ajuntament.barcelona.cat/ca
 sector:
-- government
+  - government
 capability:
 - headless
 - multilingual

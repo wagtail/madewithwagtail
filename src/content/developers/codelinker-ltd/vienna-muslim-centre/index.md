@@ -6,6 +6,11 @@ site_url: https://viennamuslimcentre.org/
 technologies:
 - Svelte
 - Tailwind CSS
+sector:
+  - non-profit
+  - education
+site_type:
+  - events
 ---
 
 Vienna Muslim Centre shares prayer information, community events and Quran classes in Vienna.

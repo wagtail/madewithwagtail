@@ -6,6 +6,11 @@ site_url: https://www.vernis-webshop.nl
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - retail
+  - arts and culture
+site_type:
+  - e-commerce
 ---
 
 The public website for Vernis Webshop.

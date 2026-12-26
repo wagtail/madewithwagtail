@@ -6,6 +6,8 @@ site_url: https://bengallens.com/
 technologies:
 - Svelte
 - Tailwind CSS
+site_type:
+  - news
 ---
 
 Bengal Lens publishes evidence-based investigations and fact checks on Bangladesh.

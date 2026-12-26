@@ -6,6 +6,11 @@ site_url: https://hpt.io/
 technologies:
 - htmx
 - Tailwind CSS
+sector:
+  - technology
+  - professional services
+site_type:
+  - portfolio
 ---
 
 High Performance Technologies presents its technology and digital services and publishes case studies.

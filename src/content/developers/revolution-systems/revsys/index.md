@@ -4,10 +4,11 @@ first_published_at: '2026-12-24T18:22:00.512051+00:00'
 latest_revision_created_at: '2026-12-24T18:22:00.512051+00:00'
 site_url: https://www.revsys.com/
 sector:
-- professional services
-- technology
+  - professional services
+  - technology
 site_type:
-- blog
+  - blog
+  - portfolio
 technologies:
 - Tailwind CSS
 ---

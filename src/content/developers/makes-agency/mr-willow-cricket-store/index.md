@@ -4,11 +4,11 @@ first_published_at: '2026-12-20T14:02:46.531351+00:00'
 latest_revision_created_at: '2026-12-20T14:02:46.531351+00:00'
 site_url: https://mrwillowcricket.com/
 sector:
-- retail
-- sport and leisure
+  - retail
+  - sport and leisure
 site_type:
-- e-commerce
-- product
+  - e-commerce
+  - product
 capability:
 - booking
 - 3D

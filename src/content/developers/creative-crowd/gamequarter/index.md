@@ -4,9 +4,9 @@ first_published_at: '2026-12-24T17:43:03.420332+00:00'
 latest_revision_created_at: '2026-12-24T17:43:03.420332+00:00'
 site_url: https://www.gamequarter.be/
 sector:
-- sport and leisure
+  - sport and leisure
 site_type:
-- news
+  - news
 technologies:
 - Next.js
 - React

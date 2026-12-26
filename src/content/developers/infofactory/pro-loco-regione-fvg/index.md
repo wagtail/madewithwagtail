@@ -7,6 +7,13 @@ technologies:
 - Bootstrap
 - htmx
 - React
+sector:
+  - non-profit
+  - travel and hospitality
+  - arts and culture
+site_type:
+  - news
+  - events
 ---
 
 The regional Pro Loco association publishes news and resources for local associations in Friuli Venezia Giulia.

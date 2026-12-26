@@ -6,6 +6,11 @@ site_url: https://korei.be/nl/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - travel and hospitality
+  - arts and culture
+site_type:
+  - events
 ---
 
 Korei offers guided walks and architectural visits in Brussels.

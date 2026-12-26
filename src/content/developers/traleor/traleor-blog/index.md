@@ -4,9 +4,10 @@ first_published_at: '2026-12-24T18:29:40.254867+00:00'
 latest_revision_created_at: '2026-12-24T18:29:40.254867+00:00'
 site_url: https://blog.traleor.com/headless-nextjs-wagtail
 sector:
-- technology
+  - technology
+  - education
 site_type:
-- blog
+  - blog
 capability:
 - headless
 technologies:

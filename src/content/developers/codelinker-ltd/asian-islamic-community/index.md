@@ -6,6 +6,10 @@ site_url: https://asianislamiccommunity.org/
 technologies:
 - Svelte
 - Tailwind CSS
+sector:
+  - non-profit
+site_type:
+  - events
 ---
 
 The Asian Islamic Community in Austria shares information about its congregations, services and events.

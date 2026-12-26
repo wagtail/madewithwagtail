@@ -4,7 +4,8 @@ first_published_at: '2026-12-24T17:58:24.917742+00:00'
 latest_revision_created_at: '2026-12-24T17:58:24.917742+00:00'
 site_url: https://www.rnib.org.uk/
 sector:
-- non-profit
+  - non-profit
+  - healthcare
 ---
 
 RNIB publishes advice and information for people with sight loss and explains how to access its services.

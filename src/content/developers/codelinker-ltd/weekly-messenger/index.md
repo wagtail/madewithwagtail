@@ -6,6 +6,8 @@ site_url: https://weeklymessenger.com/
 technologies:
 - Svelte
 - Tailwind CSS
+site_type:
+  - news
 ---
 
 Weekly Messenger publishes a Bengali-language news magazine and makes its archive available online.

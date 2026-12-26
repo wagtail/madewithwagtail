@@ -4,9 +4,10 @@ first_published_at: '2026-12-24T18:13:01.667975+00:00'
 latest_revision_created_at: '2026-12-24T18:13:01.667975+00:00'
 site_url: https://filmfestival.gr/el/
 sector:
-- arts and culture
+  - arts and culture
 site_type:
-- events
+  - events
+  - news
 capability:
 - multilingual
 technologies:

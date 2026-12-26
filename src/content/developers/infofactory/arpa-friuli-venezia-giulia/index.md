@@ -6,6 +6,12 @@ site_url: https://www.arpa.fvg.it/
 technologies:
 - Bootstrap
 - Svelte
+sector:
+  - energy and environment
+  - government
+  - science and research
+site_type:
+  - reports
 ---
 
 ARPA FVG publishes environmental monitoring, data and public information for Friuli Venezia Giulia.

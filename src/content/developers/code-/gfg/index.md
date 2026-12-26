@@ -6,6 +6,9 @@ site_url: https://gfg.be/nl-be/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - finance
+  - travel and hospitality
 ---
 
 Garantiefonds Reizen provides insolvency protection for travel organisers and agencies, helping protect their customers if a travel business fails.

@@ -4,9 +4,9 @@ first_published_at: '2026-12-24T18:11:08.882559+00:00'
 latest_revision_created_at: '2026-12-24T18:11:08.882559+00:00'
 site_url: https://www.mqw.at/de/
 sector:
-- arts and culture
+  - arts and culture
 site_type:
-- events
+  - events
 capability:
 - multilingual
 technologies:

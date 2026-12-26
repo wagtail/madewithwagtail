@@ -4,7 +4,7 @@ first_published_at: '2026-12-24T17:30:09.630659+00:00'
 latest_revision_created_at: '2026-12-24T17:30:09.630659+00:00'
 site_url: https://allout.org/en/
 sector:
-- non-profit
+  - non-profit
 capability:
 - multilingual
 technologies:

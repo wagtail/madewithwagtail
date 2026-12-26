@@ -7,6 +7,9 @@ technologies:
 - Nuxt
 - Tailwind CSS
 - Vue.js
+sector:
+  - arts and culture
+  - non-profit
 ---
 
 The public website for Die Welt Verbunden.

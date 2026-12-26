@@ -4,7 +4,7 @@ first_published_at: '2026-12-24T18:42:34.502583+00:00'
 latest_revision_created_at: '2026-12-24T18:42:34.502583+00:00'
 site_url: https://cydialogue.org/
 sector:
-- non-profit
+  - non-profit
 technologies:
 - Alpine.js
 - Tailwind CSS
