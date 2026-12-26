@@ -6,6 +6,11 @@ site_url: https://www.alphuesli.swiss/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - retail
+  - food and agriculture
+site_type:
+  - e-commerce
 ---
 
 A Swiss shop selling regional food from Graubünden.

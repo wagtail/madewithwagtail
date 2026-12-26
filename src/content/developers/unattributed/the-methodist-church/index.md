@@ -6,6 +6,8 @@ site_url: https://www.methodist.org.uk/
 technologies:
 - htmx
 - React
+site_type:
+  - news
 ---
 
 News, resources and information from the Methodist Church in Britain.

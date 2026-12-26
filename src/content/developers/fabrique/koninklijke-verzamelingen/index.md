@@ -6,6 +6,8 @@ site_url: https://www.koninklijkeverzamelingen.nl/
 technologies:
 - Next.js
 - React
+sector:
+  - arts and culture
 ---
 
 The archives, library and art collections of the Dutch Royal House.

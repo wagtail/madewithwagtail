@@ -6,6 +6,11 @@ site_url: https://www.theorb.tas.gov.au/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - education
+  - arts and culture
+site_type:
+  - resource hub
 ---
 
 Learning resources about Tasmanian Aboriginal histories and cultures, produced with the Tasmanian Aboriginal community.

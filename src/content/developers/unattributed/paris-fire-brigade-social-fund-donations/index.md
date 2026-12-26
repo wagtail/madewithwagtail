@@ -6,6 +6,8 @@ site_url: https://donner.oeuvresocialepompiersparis.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The donation site for the Paris Fire Brigade’s social support fund.

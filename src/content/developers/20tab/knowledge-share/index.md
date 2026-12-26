@@ -6,6 +6,8 @@ site_url: https://www.knowledge-share.eu/
 technologies:
 - Next.js
 - React
+sector:
+  - science and research
 ---
 
 An Italian platform linking publicly funded research and industry.

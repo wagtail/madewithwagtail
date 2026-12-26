@@ -6,6 +6,8 @@ site_url: https://www.sminor.is/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
 ---
 
 The public website of an Icelandic electrical equipment supplier.

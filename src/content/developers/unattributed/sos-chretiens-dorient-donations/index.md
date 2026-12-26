@@ -6,6 +6,8 @@ site_url: https://jedonne.soschretiensdorient.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The donation site for the French charity SOS Chrétiens d’Orient.

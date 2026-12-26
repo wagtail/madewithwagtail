@@ -6,6 +6,8 @@ site_url: https://zbieramyrazem.org/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - non-profit
 ---
 
 A Polish foundation supporting charitable fundraising.

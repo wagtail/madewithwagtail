@@ -6,6 +6,11 @@ site_url: https://wageindicator.org/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - science and research
+site_type:
+  - reports
+  - resource hub
 ---
 
 Global resources and data about wages, work and labour rights.

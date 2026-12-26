@@ -6,6 +6,8 @@ site_url: https://www.burlottispedizioni.it/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
 ---
 
 An Italian freight and logistics company website.

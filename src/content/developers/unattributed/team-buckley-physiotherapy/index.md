@@ -6,6 +6,8 @@ site_url: https://www.teambuckleyphysio.co.uk/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - healthcare
 ---
 
 A physiotherapy practice website in the United Kingdom.

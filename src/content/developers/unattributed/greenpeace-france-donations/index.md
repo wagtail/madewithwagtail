@@ -6,6 +6,8 @@ site_url: https://don.greenpeace.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - energy and environment
 ---
 
 Fundraising campaigns and donations for Greenpeace France.

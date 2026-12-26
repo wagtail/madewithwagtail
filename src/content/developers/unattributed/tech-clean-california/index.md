@@ -6,6 +6,10 @@ site_url: https://techcleanca.com/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - energy and environment
+site_type:
+  - reports
 ---
 
 A California initiative supporting adoption of heat pumps, with programme information and public reporting.

@@ -3,6 +3,8 @@ title: Comune di Arzano
 first_published_at: '2026-12-26T04:40:50.193433+00:00'
 latest_revision_created_at: '2026-12-26T04:40:50.193433+00:00'
 site_url: https://www.comune.arzano.na.it/
+sector:
+  - government
 ---
 
 Municipal information, notices and services from Arzano, Italy.

@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-25T02:56:52.635592+00:00'
 site_url: https://ccid.caltech.edu/
 technologies:
 - Bootstrap
+sector:
+  - education
 ---
 
 Programs and resources supporting inclusion and community at Caltech.

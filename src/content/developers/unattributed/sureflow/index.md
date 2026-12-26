@@ -6,6 +6,11 @@ site_url: https://www.sureflow.com/
 technologies:
 - Next.js
 - React
+sector:
+  - technology
+  - energy and environment
+site_type:
+  - product
 ---
 
 Connected sensors and software for monitoring water, energy and home conditions.

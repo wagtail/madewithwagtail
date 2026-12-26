@@ -6,6 +6,8 @@ site_url: https://www.mrmenu.co/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - travel and hospitality
 ---
 
 A restaurant guide and food publication based in Guatemala.

@@ -6,6 +6,10 @@ site_url: https://abudhabiplaza.info/
 technologies:
 - Next.js
 - React
+sector:
+  - professional services
+site_type:
+  - resource hub
 ---
 
 Visitor information for the mixed-use development in Astana, Kazakhstan.

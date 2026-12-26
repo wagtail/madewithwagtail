@@ -7,6 +7,11 @@ technologies:
 - Alpine.js
 - htmx
 - Tailwind CSS
+sector:
+  - science and research
+  - education
+site_type:
+  - events
 ---
 
 Research, academic programs, events, and resources from the University of Toronto’s Department of Physics.

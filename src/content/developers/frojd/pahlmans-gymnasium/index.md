@@ -6,6 +6,8 @@ site_url: https://www.pahlmansgymnasium.se/
 technologies:
 - Next.js
 - React
+sector:
+  - education
 ---
 
 Upper secondary school in Stockholm, Sweden.

@@ -6,6 +6,8 @@ site_url: https://vinci.fm/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - education
 ---
 
 A Polish education provider website.

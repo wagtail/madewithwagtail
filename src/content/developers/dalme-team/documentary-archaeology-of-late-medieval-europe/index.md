@@ -6,6 +6,8 @@ site_url: https://dalme.org/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - science and research
 ---
 
 A research project and digital resources for the study of late medieval material culture.

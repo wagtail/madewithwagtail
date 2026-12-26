@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T07:34:56.445936+00:00'
 site_url: https://fisica.tecnico.ulisboa.pt/
 technologies:
 - Bootstrap
+sector:
+  - education
 ---
 
 Ensino, investigação e notícias do Departamento de Física do Instituto Superior Técnico.

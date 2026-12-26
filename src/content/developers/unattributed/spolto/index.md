@@ -6,6 +6,11 @@ site_url: https://spolto.com/
 technologies:
 - Next.js
 - React
+sector:
+  - sport and leisure
+  - technology
+site_type:
+  - product
 ---
 
 A sports platform connecting athletes with coaches, clubs and academies.

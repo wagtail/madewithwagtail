@@ -5,6 +5,10 @@ latest_revision_created_at: '2026-12-25T01:05:02.382059+00:00'
 site_url: https://foodsafety.ces.ncsu.edu/
 technologies:
 - Tailwind CSS
+sector:
+  - education
+site_type:
+  - resource hub
 ---
 
 NC State Extension publishes food safety and food business resources on its [shared Wagtail platform](https://eit.ces.ncsu.edu/news/working-with-wagtail-2-months-in/). The Food Safety site is featured here.

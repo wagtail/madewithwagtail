@@ -6,6 +6,8 @@ site_url: https://lepietri.com/
 technologies:
 - Alpine.js
 - Tailwind CSS
+sector:
+  - travel and hospitality
 ---
 
 An independently operated hotel and bistro in central Rabat, Morocco.

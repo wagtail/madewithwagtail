@@ -6,6 +6,8 @@ site_url: https://www.cruise-express.be/
 technologies:
 - Next.js
 - React
+sector:
+  - travel and hospitality
 ---
 
 A shuttle service serving cruise passengers in Zeebrugge.

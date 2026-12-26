@@ -6,6 +6,8 @@ site_url: https://www.halder.eu/
 technologies:
 - Next.js
 - React
+sector:
+  - finance
 ---
 
 Information from the German private equity firm.

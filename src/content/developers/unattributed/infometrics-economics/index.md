@@ -6,6 +6,10 @@ site_url: https://economics.infometrics.co.nz/articles
 technologies:
 - Next.js
 - React
+sector:
+  - finance
+site_type:
+  - blog
 ---
 
 Articles and commentary from the Infometrics economics consultancy.

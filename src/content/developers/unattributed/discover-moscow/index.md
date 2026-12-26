@@ -6,6 +6,8 @@ site_url: https://discover.moscow/
 technologies:
 - Next.js
 - React
+sector:
+  - travel and hospitality
 ---
 
 An English-language visitor guide to Moscow, including places, events and itineraries.

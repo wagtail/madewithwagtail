@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 - htmx
 - React
+sector:
+  - professional services
 ---
 
 A building cleaning company serving the Bern region of Switzerland.

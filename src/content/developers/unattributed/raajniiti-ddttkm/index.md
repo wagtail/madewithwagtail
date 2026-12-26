@@ -6,6 +6,8 @@ site_url: https://www.rajneete.com/
 technologies:
 - Next.js
 - React
+site_type:
+  - news
 ---
 
 বাংলা সংবাদমাধ্যম, যেখানে বাংলাদেশের রাজনীতি ও সমসাময়িক খবর প্রকাশিত হয়।

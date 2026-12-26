@@ -6,6 +6,8 @@ site_url: https://agwm.org/en/
 technologies:
 - htmx
 - Tailwind CSS
+sector:
+  - non-profit
 ---
 
 Information about the organisation’s global missions, programmes and resources.

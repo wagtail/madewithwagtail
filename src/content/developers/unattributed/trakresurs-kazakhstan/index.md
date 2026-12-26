@@ -6,6 +6,10 @@ site_url: https://forklifts.kz/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 A supplier of industrial handling equipment in Kazakhstan.

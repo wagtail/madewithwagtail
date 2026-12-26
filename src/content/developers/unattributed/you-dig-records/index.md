@@ -6,6 +6,9 @@ site_url: https://youdigrecords.nz/
 technologies:
 - Next.js
 - React
+sector:
+  - retail
+  - arts and culture
 ---
 
 A New Zealand independent record shop.

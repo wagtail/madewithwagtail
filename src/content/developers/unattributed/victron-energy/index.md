@@ -7,6 +7,12 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - energy and environment
+  - technology
+site_type:
+  - product
+  - documentation
 ---
 
 Product information and resources for Victron Energy’s battery-based and renewable power systems.

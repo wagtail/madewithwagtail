@@ -6,6 +6,10 @@ site_url: https://blog.yescapa.co.uk/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - travel and hospitality
+site_type:
+  - blog
 ---
 
 Motorhome travel guides and ideas from Yescapa.

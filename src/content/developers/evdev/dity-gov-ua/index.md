@@ -6,6 +6,8 @@ site_url: https://dity.gov.ua/uk
 technologies:
 - Next.js
 - React
+sector:
+  - government
 ---
 
 Ukraine’s public portal for adoption, foster care, and other forms of family-based care.

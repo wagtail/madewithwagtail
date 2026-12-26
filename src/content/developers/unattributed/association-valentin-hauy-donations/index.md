@@ -6,6 +6,8 @@ site_url: https://donner.avh.asso.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The fundraising site for the Association Valentin Haüy.

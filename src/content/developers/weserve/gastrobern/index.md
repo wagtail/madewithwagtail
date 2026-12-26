@@ -6,6 +6,8 @@ site_url: https://www.gastrobern.ch/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - travel and hospitality
 ---
 
 The association representing the hospitality industry in the canton of Bern, Switzerland.

@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T01:41:55.115453+00:00'
 site_url: https://m7.org.qa/en/
 technologies:
 - React
+sector:
+  - arts and culture
 ---
 
 A design, fashion and entrepreneurship centre in Doha.

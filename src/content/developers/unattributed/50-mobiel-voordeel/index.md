@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 - React
 - Tailwind CSS
+sector:
+  - technology
 ---
 
 Discounts and offers for customers of the Dutch mobile provider 50+ Mobiel.

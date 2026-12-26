@@ -7,6 +7,10 @@ technologies:
 - Alpine.js
 - React
 - Tailwind CSS
+sector:
+  - non-profit
+  - food and agriculture
+  - energy and environment
 ---
 
 A French foundation that helps farmers access agricultural land and supports sustainable farming.

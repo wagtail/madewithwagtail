@@ -6,6 +6,8 @@ site_url: https://bonus.ethias.be/nl/
 technologies:
 - Bootstrap
 - Tailwind CSS
+sector:
+  - finance
 ---
 
 An offers and benefits programme for Ethias customers in Belgium.

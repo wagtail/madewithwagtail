@@ -6,6 +6,10 @@ site_url: https://technology.bibus.com/ua-en/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 Industrial technology, engineering products and support from BIBUS Ukraine.

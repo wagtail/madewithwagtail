@@ -6,6 +6,9 @@ site_url: https://www.solvership.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - professional services
+  - technology
 ---
 
 A data and analytics consultancy.

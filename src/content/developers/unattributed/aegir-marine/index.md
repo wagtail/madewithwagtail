@@ -7,6 +7,8 @@ technologies:
 - Alpine.js
 - htmx
 - React
+sector:
+  - industry
 ---
 
 International marine services company specialising in stern seals, propulsion systems and ship maintenance.

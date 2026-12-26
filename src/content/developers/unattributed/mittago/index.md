@@ -6,6 +6,8 @@ site_url: https://mittago.cl/
 technologies:
 - Next.js
 - React
+sector:
+  - travel and hospitality
 ---
 
 A car rental and mobility service in Chile.

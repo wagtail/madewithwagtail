@@ -6,6 +6,10 @@ site_url: https://skydivekstate.com/
 technologies:
 - Next.js
 - React
+sector:
+  - sport and leisure
+site_type:
+  - events
 ---
 
 A Kansas skydiving club with public training and event information.

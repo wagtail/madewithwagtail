@@ -7,6 +7,10 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - sport and leisure
+site_type:
+  - resource hub
 ---
 
 Horse racing schedules, race information and related services from the New York Racing Association.

@@ -6,6 +6,8 @@ site_url: https://collections.qm.org.qa/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - arts and culture
 ---
 
 An online catalogue of objects and artworks held across the Qatar Museums collections.

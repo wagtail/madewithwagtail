@@ -7,6 +7,10 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - government
+site_type:
+  - resource hub
 ---
 
 Information, decisions, and consumer guidance from Ireland’s independent energy and water regulator.

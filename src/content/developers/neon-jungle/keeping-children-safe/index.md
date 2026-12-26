@@ -6,6 +6,10 @@ site_url: https://keepingchildrensafe.tas.gov.au/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - government
+site_type:
+  - resource hub
 ---
 
 Tasmanian Government information and resources about child safety and protection.

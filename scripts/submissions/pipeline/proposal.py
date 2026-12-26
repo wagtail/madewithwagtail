@@ -55,6 +55,7 @@ SITE_TYPE_VALUES = frozenset(
         "portfolio",
         "product",
         "reports",
+        "resource hub",
     }
 )
 CAPABILITY_VALUES = frozenset(

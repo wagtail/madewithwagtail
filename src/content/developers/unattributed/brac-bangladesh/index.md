@@ -6,6 +6,8 @@ site_url: https://www.brac.net/
 technologies:
 - htmx
 - React
+sector:
+  - non-profit
 ---
 
 The Bangladesh site of BRAC, covering its development programmes and social enterprises.

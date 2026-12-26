@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-25T06:40:06.626530+00:00'
 site_url: https://thisis.caltech.edu/
 technologies:
 - Bootstrap
+sector:
+  - education
 ---
 
 An introduction to academics, research and campus life at Caltech.

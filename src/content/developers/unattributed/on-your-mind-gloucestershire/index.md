@@ -6,6 +6,10 @@ site_url: https://www.onyourmindglos.nhs.uk/
 technologies:
 - Next.js
 - React
+sector:
+  - healthcare
+site_type:
+  - resource hub
 ---
 
 Mental health guidance and services for young people in Gloucestershire.

@@ -6,6 +6,10 @@ site_url: https://www.platformart.com/
 technologies:
 - Next.js
 - React
+sector:
+  - arts and culture
+site_type:
+  - e-commerce
 ---
 
 An online marketplace for contemporary art.

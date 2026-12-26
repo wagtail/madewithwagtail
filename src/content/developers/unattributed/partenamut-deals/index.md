@@ -6,6 +6,8 @@ site_url: https://partenamutdeals.be/fr/
 technologies:
 - Bootstrap
 - Tailwind CSS
+sector:
+  - finance
 ---
 
 Promotions and loyalty offers for Partenamut health insurance members in Belgium.

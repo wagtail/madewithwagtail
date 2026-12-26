@@ -6,6 +6,10 @@ site_url: https://cantabsrowing.org.uk/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - sport and leisure
+site_type:
+  - events
 ---
 
 Club news, squads and rowing events in Cambridge.

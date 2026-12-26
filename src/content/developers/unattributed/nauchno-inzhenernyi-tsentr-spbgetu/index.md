@@ -6,6 +6,8 @@ site_url: https://nicetu.spb.ru/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - science and research
 ---
 
 The public website of a university engineering centre in Saint Petersburg.

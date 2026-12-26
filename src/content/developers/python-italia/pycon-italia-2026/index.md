@@ -7,6 +7,10 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - technology
+site_type:
+  - events
 ---
 
 Talks, schedules and information for the 2026 Python Italia conference.

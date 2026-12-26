@@ -6,6 +6,10 @@ site_url: https://www.arcticresearchfoundation.ca/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
+  - science and research
+  - energy and environment
 ---
 
 Canadian nonprofit supporting Arctic research and community-led programmes.

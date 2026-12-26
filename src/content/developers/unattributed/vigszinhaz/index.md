@@ -6,6 +6,10 @@ site_url: https://vigszinhaz.hu/
 technologies:
 - Next.js
 - React
+sector:
+  - arts and culture
+site_type:
+  - events
 ---
 
 Performances and visitor information for Vígszínház in Budapest.

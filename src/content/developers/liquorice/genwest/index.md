@@ -7,6 +7,8 @@ technologies:
 - Astro
 - Tailwind CSS
 - Vue.js
+sector:
+  - non-profit
 ---
 
 A Victorian community organisation providing family violence support and working toward gender equity.

@@ -6,6 +6,8 @@ site_url: https://cality.es/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - sport and leisure
 ---
 
 A vehicle subscription service in Mallorca and Menorca.

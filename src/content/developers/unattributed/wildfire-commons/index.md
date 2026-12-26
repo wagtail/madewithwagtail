@@ -6,6 +6,9 @@ site_url: https://www.wildfirecommons.org/
 technologies:
 - Next.js
 - React
+sector:
+  - energy and environment
+  - science and research
 ---
 
 A public resource for wildfire data, tools and research collaboration.

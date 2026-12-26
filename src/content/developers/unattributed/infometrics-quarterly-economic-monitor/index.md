@@ -6,6 +6,10 @@ site_url: https://quarterly.infometrics.co.nz/wellington-city
 technologies:
 - Next.js
 - React
+sector:
+  - finance
+site_type:
+  - reports
 ---
 
 Regional economic monitoring reports from New Zealand’s Infometrics.

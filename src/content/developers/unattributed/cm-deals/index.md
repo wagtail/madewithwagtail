@@ -6,6 +6,8 @@ site_url: https://cm-deals.be/nl/
 technologies:
 - Bootstrap
 - Tailwind CSS
+sector:
+  - finance
 ---
 
 Offers and benefits for members of Belgian health insurer CM.

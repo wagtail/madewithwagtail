@@ -6,6 +6,8 @@ site_url: https://www.sporthallendelft.nl/
 technologies:
 - Next.js
 - React
+sector:
+  - sport and leisure
 ---
 
 Public information and bookings for sports halls in Delft.

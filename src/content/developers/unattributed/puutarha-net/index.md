@@ -6,6 +6,8 @@ site_url: https://puutarha.net/
 technologies:
 - Next.js
 - React
+sector:
+  - food and agriculture
 ---
 
 Finnish gardening articles, plant information and a community discussion forum.

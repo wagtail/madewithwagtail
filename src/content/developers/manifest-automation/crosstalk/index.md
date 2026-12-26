@@ -6,6 +6,8 @@ site_url: https://crosstalk.ai/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - non-profit
 ---
 
 A website for Bible study and a shared prayer wall.

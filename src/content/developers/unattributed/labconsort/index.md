@@ -6,6 +6,10 @@ site_url: https://labconsort.com/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 The public website of Labconsort.

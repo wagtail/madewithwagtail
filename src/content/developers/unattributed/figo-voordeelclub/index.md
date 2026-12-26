@@ -6,6 +6,8 @@ site_url: https://voordeelclub.figopet.nl/nl/
 technologies:
 - Bootstrap
 - Tailwind CSS
+sector:
+  - finance
 ---
 
 A rewards programme for Figo pet insurance customers in the Netherlands.

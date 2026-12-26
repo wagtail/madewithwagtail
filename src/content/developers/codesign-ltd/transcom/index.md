@@ -6,6 +6,8 @@ site_url: https://www.transcombd.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - industry
 ---
 
 The corporate website of the Bangladeshi Transcom group.

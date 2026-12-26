@@ -6,6 +6,8 @@ site_url: https://phq.nz/
 technologies:
 - Next.js
 - React
+sector:
+  - professional services
 ---
 
 A creative and digital agency in Auckland.

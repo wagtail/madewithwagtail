@@ -6,6 +6,8 @@ site_url: https://don.fondationvee.org/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The fundraising site for Fondation Villages d’Enfance Ensemble, formerly SOS Villages d’Enfants.

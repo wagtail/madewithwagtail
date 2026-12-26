@@ -6,6 +6,8 @@ site_url: https://donate.planinternational.be/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 Fundraising campaigns and donations for Plan International Belgium.

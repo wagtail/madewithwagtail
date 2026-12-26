@@ -7,6 +7,10 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - professional services
+site_type:
+  - resource hub
 ---
 
 Dutch guidance and practical resources for professionals in infrastructure, mobility and public space.

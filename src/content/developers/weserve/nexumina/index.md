@@ -6,6 +6,8 @@ site_url: https://www.nexumina.ch/de/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - professional services
 ---
 
 Nexumina presents its services for companies and nonprofit projects in Switzerland and internationally.

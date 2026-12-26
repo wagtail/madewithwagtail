@@ -6,6 +6,8 @@ site_url: https://dachnik-spb.ru/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
 ---
 
 A residential construction company in Saint Petersburg.

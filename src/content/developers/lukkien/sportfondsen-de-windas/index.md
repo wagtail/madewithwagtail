@@ -6,6 +6,8 @@ site_url: https://windas.sportfondsen.nl/
 technologies:
 - Next.js
 - React
+sector:
+  - sport and leisure
 ---
 
 Visitor information, opening hours and activities for Sportfondsen De Windas.

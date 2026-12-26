@@ -6,6 +6,10 @@ site_url: https://rakentaja.pro/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - news
 ---
 
 Finnish construction industry news, products and technical information for professionals.

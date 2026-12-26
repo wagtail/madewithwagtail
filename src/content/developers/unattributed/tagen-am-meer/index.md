@@ -6,6 +6,10 @@ site_url: https://www.tagen-am-meer.de/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - travel and hospitality
+site_type:
+  - events
 ---
 
 Conference and event information from Hotel Neptun in Warnemünde.

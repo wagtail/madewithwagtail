@@ -7,6 +7,10 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 New Zealand supplier of exhibition stands, event displays, signage and portable display systems.

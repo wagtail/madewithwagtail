@@ -6,6 +6,8 @@ site_url: https://emilyhotel.com/destinations/chicago/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - travel and hospitality
 ---
 
 An independent hotel in Chicago’s Fulton Market district.

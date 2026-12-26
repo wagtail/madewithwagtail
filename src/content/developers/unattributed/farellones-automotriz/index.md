@@ -6,6 +6,10 @@ site_url: https://www.farellonesautomotriz.cl/
 technologies:
 - Next.js
 - React
+sector:
+  - retail
+site_type:
+  - product
 ---
 
 A Chilean vehicle dealership and sales website.

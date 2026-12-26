@@ -6,6 +6,9 @@ site_url: https://www.strykeforce.org/
 technologies:
 - Alpine.js
 - Tailwind CSS
+sector:
+  - education
+  - technology
 ---
 
 The website of a student robotics team in Kalamazoo, Michigan.

@@ -6,6 +6,10 @@ site_url: https://rakentaja.fi/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - resource hub
 ---
 
 Finnish guidance and articles about building, renovating and maintaining homes.

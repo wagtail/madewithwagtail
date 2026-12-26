@@ -6,6 +6,10 @@ site_url: https://menos.bibus.com/pl-pl/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 Polish supplier of industrial automation, pneumatic and hydraulic components.

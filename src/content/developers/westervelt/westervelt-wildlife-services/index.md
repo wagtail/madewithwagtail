@@ -6,6 +6,9 @@ site_url: https://westerveltwildlife.com/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - energy and environment
+  - sport and leisure
 ---
 
 Wildlife habitat management, hunting lease information and outdoor services in the southeastern United States.

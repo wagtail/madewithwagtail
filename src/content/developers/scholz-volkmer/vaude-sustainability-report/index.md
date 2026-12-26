@@ -7,6 +7,10 @@ technologies:
 - Nuxt
 - Tailwind CSS
 - Vue.js
+sector:
+  - retail
+site_type:
+  - reports
 ---
 
 The outdoor equipment company’s sustainability reporting and progress data.

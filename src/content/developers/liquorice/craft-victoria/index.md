@@ -6,6 +6,10 @@ site_url: https://craft.org.au/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - arts and culture
+site_type:
+  - events
 ---
 
 Exhibitions, events, and resources for contemporary craft and makers in Victoria, Australia.

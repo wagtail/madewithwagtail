@@ -6,6 +6,9 @@ site_url: https://www.kulturama.se/
 technologies:
 - Next.js
 - React
+sector:
+  - education
+  - arts and culture
 ---
 
 A Stockholm school for arts, music and performing arts education.

@@ -6,6 +6,10 @@ site_url: https://utasstadium.com.au/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - sport and leisure
+site_type:
+  - events
 ---
 
 Visitor and event information for the stadium in Launceston, Tasmania.

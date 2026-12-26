@@ -7,6 +7,10 @@ technologies:
 - Alpine.js
 - htmx
 - Tailwind CSS
+sector:
+  - energy and environment
+site_type:
+  - product
 ---
 
 The international website of a European solar energy company.

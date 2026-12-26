@@ -3,6 +3,9 @@ title: Whipple Museum Collections
 first_published_at: '2026-12-26T04:13:00.315851+00:00'
 latest_revision_created_at: '2026-12-26T04:13:00.315851+00:00'
 site_url: https://collections.whipplemuseum.cam.ac.uk/
+sector:
+  - arts and culture
+  - science and research
 ---
 
 The online collections of the University of Cambridge’s Whipple Museum of the History of Science.

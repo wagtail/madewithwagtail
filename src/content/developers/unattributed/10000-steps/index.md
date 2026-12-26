@@ -6,6 +6,10 @@ site_url: https://www.10000steps.org.au/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - healthcare
+site_type:
+  - resource hub
 ---
 
 A physical activity programme and resources from Central Queensland University.

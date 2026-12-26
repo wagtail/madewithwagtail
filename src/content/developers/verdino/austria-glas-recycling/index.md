@@ -7,6 +7,9 @@ technologies:
 - Alpine.js
 - Svelte
 - Tailwind CSS
+sector:
+  - energy and environment
+  - industry
 ---
 
 Austrian glass packaging recycling organization with collection guidance, recycling information and resources for businesses.

@@ -6,6 +6,8 @@ site_url: https://mandemakersfamilyclub.nl/nl/
 technologies:
 - Bootstrap
 - Tailwind CSS
+sector:
+  - retail
 ---
 
 The employee benefits and rewards programme for Mandemakers Group.

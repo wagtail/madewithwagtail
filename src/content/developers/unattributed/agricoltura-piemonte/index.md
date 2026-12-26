@@ -6,6 +6,10 @@ site_url: https://quaderniagricoltura.regione.piemonte.it/
 technologies:
 - Alpine.js
 - Bootstrap
+sector:
+  - government
+site_type:
+  - news
 ---
 
 Agricultural news and policy from the Piedmont regional government.

@@ -6,6 +6,8 @@ site_url: https://lagunaingatlan.hu/
 technologies:
 - Tailwind CSS
 - Vue.js
+sector:
+  - professional services
 ---
 
 A real estate agency in Budapest, Hungary.

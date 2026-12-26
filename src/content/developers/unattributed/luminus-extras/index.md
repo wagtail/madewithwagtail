@@ -6,6 +6,8 @@ site_url: https://extras.luminus.be/nl/
 technologies:
 - Bootstrap
 - Tailwind CSS
+sector:
+  - energy and environment
 ---
 
 Offers and loyalty benefits for Luminus energy customers in Belgium.

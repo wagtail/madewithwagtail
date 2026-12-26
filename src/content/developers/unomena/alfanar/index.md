@@ -6,6 +6,11 @@ site_url: https://www.alfanar.org/
 technologies:
 - Next.js
 - React
+sector:
+  - non-profit
+  - finance
+site_type:
+  - reports
 ---
 
 Venture philanthropy, impact reporting and social enterprise support across the Arab region.

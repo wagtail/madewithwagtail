@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T03:51:11.989783+00:00'
 site_url: https://www.roulonselectrique.ca/
 technologies:
 - Bootstrap
+sector:
+  - energy and environment
 ---
 
 An Équiterre campaign about electric mobility in Quebec.

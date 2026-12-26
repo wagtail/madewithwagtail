@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T11:59:20.237964+00:00'
 site_url: https://motoguzziworldclubofficial.it/
 technologies:
 - Bootstrap
+sector:
+  - sport and leisure
 ---
 
 An Italian club for Moto Guzzi motorcycle enthusiasts.

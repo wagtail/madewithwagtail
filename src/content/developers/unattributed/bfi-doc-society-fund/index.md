@@ -6,6 +6,8 @@ site_url: https://bfi.docsociety.org/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - non-profit
 ---
 
 Support and funding for independent documentary filmmaking in the UK.

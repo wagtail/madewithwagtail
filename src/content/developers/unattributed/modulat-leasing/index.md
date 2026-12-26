@@ -6,6 +6,8 @@ site_url: https://modulat-leasing.de/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - finance
 ---
 
 The website of a German leasing company.

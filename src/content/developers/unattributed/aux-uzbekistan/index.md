@@ -7,6 +7,10 @@ technologies:
 - Bootstrap
 - Nuxt
 - Vue.js
+sector:
+  - retail
+site_type:
+  - product
 ---
 
 The Uzbek public product and retail website for AUX appliances.

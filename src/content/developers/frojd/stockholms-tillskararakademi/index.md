@@ -6,6 +6,8 @@ site_url: https://www.tillskararakademin.com/
 technologies:
 - Next.js
 - React
+sector:
+  - education
 ---
 
 A Stockholm school offering courses in fashion, pattern cutting and tailoring.

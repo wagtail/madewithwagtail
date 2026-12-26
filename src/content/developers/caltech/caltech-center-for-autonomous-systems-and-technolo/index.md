@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-25T02:47:41.853455+00:00'
 site_url: https://cast.caltech.edu/
 technologies:
 - Bootstrap
+sector:
+  - science and research
 ---
 
 Research and facilities for autonomous systems at Caltech.

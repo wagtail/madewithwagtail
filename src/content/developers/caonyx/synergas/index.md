@@ -3,6 +3,10 @@ title: Synergas
 first_published_at: '2026-12-26T15:31:32.111955+00:00'
 latest_revision_created_at: '2026-12-26T15:31:32.111955+00:00'
 site_url: https://synergas.com.cy/en/
+sector:
+  - energy and environment
+site_type:
+  - product
 ---
 
 The company publishes information about LPG products, installation and related services in Cyprus.

@@ -6,6 +6,8 @@ site_url: https://dons.fnh.org/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The fundraising site for the Fondation pour la Nature et l’Homme.

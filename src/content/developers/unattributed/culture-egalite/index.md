@@ -6,6 +6,8 @@ site_url: https://www.cultureegalite.fr/
 technologies:
 - Alpine.js
 - Tailwind CSS
+sector:
+  - non-profit
 ---
 
 A feminist association based in Martinique.

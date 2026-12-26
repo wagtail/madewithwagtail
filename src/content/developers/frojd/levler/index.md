@@ -7,6 +7,10 @@ technologies:
 - Bootstrap
 - Next.js
 - React
+sector:
+  - finance
+site_type:
+  - product
 ---
 
 A Swedish savings and investment platform.

@@ -7,6 +7,8 @@ technologies:
 - Alpine.js
 - htmx
 - Tailwind CSS
+sector:
+  - non-profit
 ---
 
 Application portal for Open Technology Fund programmes.

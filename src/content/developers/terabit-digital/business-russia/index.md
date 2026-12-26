@@ -6,6 +6,10 @@ site_url: https://glavportal.com/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - news
 ---
 
 A publication covering Russian industry, transport and business.

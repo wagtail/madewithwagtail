@@ -7,6 +7,10 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 Hydraulic engineering, equipment and support in Portugal.

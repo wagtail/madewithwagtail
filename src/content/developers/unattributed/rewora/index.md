@@ -6,6 +6,10 @@ site_url: https://rewora.com/
 technologies:
 - Next.js
 - React
+sector:
+  - technology
+site_type:
+  - product
 ---
 
 Customer review and feedback tools for online stores.

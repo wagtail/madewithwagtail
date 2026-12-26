@@ -3,6 +3,8 @@ title: Prealpi Giulie Nature Park
 first_published_at: '2026-12-26T04:54:26.984257+00:00'
 latest_revision_created_at: '2026-12-26T04:54:26.984257+00:00'
 site_url: https://www.parcoprealpigiulie.it/
+sector:
+  - energy and environment
 ---
 
 Official information for visitors to the Italian regional nature park.

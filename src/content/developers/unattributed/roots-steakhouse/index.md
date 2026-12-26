@@ -6,6 +6,8 @@ site_url: https://www.rootssteakhouse.com/
 technologies:
 - Next.js
 - React
+sector:
+  - travel and hospitality
 ---
 
 A classic steakhouse with locations in New Jersey.

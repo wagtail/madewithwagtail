@@ -6,6 +6,9 @@ site_url: https://stade.digital/
 technologies:
 - Alpine.js
 - Tailwind CSS
+sector:
+  - professional services
+  - technology
 ---
 
 A German digital agency presenting its web design, marketing, and software services.

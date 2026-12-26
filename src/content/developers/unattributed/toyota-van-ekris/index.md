@@ -3,6 +3,10 @@ title: Toyota Netherlands dealer websites
 first_published_at: '2026-12-26T02:13:43.266561+00:00'
 latest_revision_created_at: '2026-12-26T02:13:43.266561+00:00'
 site_url: https://www.toyota-vanekris.nl/
+sector:
+  - retail
+site_type:
+  - product
 ---
 
 Toyota dealership sales, vehicle servicing, and leasing in the Netherlands.
