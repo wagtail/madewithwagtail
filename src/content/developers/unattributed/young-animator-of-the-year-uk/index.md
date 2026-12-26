@@ -8,6 +8,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - htmx
 ---
 
 An animation competition for young creators in the UK.

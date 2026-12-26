@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - news
+technologies:
+  - Bootstrap
 ---
 
 Readi publishes news and updates about its digital asset analytics platform.

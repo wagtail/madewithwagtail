@@ -7,6 +7,9 @@ sector:
   - technology
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 Classroom management software for schools.

@@ -8,6 +8,8 @@ sector:
   - industry
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 The corporate and product information website for Grupo TQ in Colombia.

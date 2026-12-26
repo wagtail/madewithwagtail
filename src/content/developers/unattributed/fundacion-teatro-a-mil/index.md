@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 Programme and resources from the Chilean performing arts foundation and its international theatre festival.

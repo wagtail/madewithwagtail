@@ -7,6 +7,8 @@ sector:
   - sport and leisure
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Online chess instruction and training programmes.

@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - portfolio
+technologies:
+  - Bootstrap
 ---
 
 An independent video game studio based in Manila, Philippines.

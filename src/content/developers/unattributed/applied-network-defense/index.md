@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - documentation
+technologies:
+  - Bootstrap
 ---
 
 Training and resources for cybersecurity defenders.

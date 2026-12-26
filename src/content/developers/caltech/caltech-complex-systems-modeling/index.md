@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T15:21:23.126507+00:00'
 site_url: https://cosymo.caltech.edu/
 sector:
   - science and research
+technologies:
+  - Bootstrap
 ---
 
 Research, publications and opportunities from Caltech’s Complex Systems Modeling group.

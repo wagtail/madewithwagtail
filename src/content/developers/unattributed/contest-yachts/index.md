@@ -7,6 +7,9 @@ sector:
   - industry
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 Yacht models and services from the Dutch boatbuilder.

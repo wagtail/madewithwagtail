@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T15:11:40.503192+00:00'
 site_url: https://provost.caltech.edu/
 sector:
   - education
+technologies:
+  - Bootstrap
 ---
 
 Leadership, faculty resources and academic programmes from Caltech’s Office of the Provost.

@@ -7,6 +7,8 @@ sector:
   - non-profit
 site_type:
   - news
+technologies:
+  - Bootstrap
 ---
 
 A nonprofit journalism publication covering the Black Sea region.

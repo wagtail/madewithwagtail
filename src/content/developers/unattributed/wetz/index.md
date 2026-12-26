@@ -7,6 +7,9 @@ sector:
   - industry
 site_type:
   - product
+technologies:
+  - Nuxt
+  - Vue.js
 ---
 
 A manufacturer of aftermarket parts for mining and construction equipment.

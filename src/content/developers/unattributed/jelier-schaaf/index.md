@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - portfolio
+technologies:
+  - Nuxt
+  - Vue.js
 ---
 
 A Dutch production company’s portfolio of commercials, films, photography and events.

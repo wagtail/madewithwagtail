@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 Proceedings and reflections from a Caltech symposium celebrating Frances Arnold and 25 years of directed evolution.

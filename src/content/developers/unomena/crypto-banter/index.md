@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - news
+technologies:
+  - Svelte
 ---
 
 Market coverage, streams and educational resources from Crypto Banter.

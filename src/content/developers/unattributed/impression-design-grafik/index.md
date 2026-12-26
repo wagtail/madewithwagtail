@@ -7,6 +7,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+technologies:
+  - Bootstrap
 ---
 
 A Quebec printing, graphic design and communications studio.

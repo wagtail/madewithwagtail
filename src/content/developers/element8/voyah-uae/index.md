@@ -7,6 +7,9 @@ sector:
   - industry
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 Vehicle information and services for VOYAH’s electric car range in the United Arab Emirates.

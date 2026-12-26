@@ -7,6 +7,8 @@ sector:
   - travel and hospitality
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Visitor and navigation information for Brightlingsea Harbour.

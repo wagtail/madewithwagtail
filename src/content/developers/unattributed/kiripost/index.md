@@ -7,6 +7,9 @@ sector:
   - government
 site_type:
   - news
+technologies:
+  - Next.js
+  - React
 ---
 
 Cambodian news, business and technology coverage in English.

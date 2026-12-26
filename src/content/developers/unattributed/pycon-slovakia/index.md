@@ -7,6 +7,9 @@ sector:
   - technology
 site_type:
   - events
+technologies:
+  - Next.js
+  - React
 ---
 
 The conference website publishes the programme, speakers and registration information for the Slovak Python community.

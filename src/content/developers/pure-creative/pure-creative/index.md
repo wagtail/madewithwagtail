@@ -7,6 +7,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+technologies:
+  - Bootstrap
 ---
 
 An Australian digital agency offering websites and an integrated business platform.

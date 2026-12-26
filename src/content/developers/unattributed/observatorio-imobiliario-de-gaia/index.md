@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - reports
+technologies:
+  - Bootstrap
 ---
 
 A public observatory for real estate market trends in Vila Nova de Gaia.

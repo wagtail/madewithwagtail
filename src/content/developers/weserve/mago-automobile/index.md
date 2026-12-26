@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 MAGO Automobile presents its Swiss garage, vehicle sales, and maintenance services.

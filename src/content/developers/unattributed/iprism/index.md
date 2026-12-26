@@ -7,6 +7,9 @@ sector:
   - finance
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 An underwriting agency and trading platform for insurance brokers.

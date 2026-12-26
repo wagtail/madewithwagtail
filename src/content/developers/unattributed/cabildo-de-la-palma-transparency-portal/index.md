@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - documentation
+technologies:
+  - Bootstrap
 ---
 
 Public information and transparency resources from the Cabildo of La Palma.

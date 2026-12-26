@@ -6,6 +6,8 @@ site_url: https://kirche-trubschachen.ch/de/
 site_type:
   - news
   - events
+technologies:
+  - Bootstrap
 ---
 
 The website of the Reformed parish in Trubschachen, Switzerland, with services, events and parish news.

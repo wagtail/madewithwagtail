@@ -7,6 +7,9 @@ sector:
   - food and agriculture
 site_type:
   - blog
+technologies:
+  - Next.js
+  - React
 ---
 
 Slovenian recipes, cooking guides and food stories.

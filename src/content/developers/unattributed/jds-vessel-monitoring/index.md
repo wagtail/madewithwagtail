@@ -7,6 +7,9 @@ sector:
   - technology
 site_type:
   - product
+technologies:
+  - Nuxt
+  - Vue.js
 ---
 
 A public website for maritime monitoring services from JDS.

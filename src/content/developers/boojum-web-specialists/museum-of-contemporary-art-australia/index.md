@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - events
+technologies:
+  - React
 ---
 
 Explore current and upcoming exhibitions, contemporary Australian art, and public programmes at the Sydney museum.

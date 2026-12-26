@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Caltech’s Faculty Housing site describes transitional housing and relocation resources for incoming and visiting faculty.

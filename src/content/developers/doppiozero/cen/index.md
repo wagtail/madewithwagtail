@@ -7,6 +7,8 @@ sector:
   - energy and environment
 site_type:
   - portfolio
+technologies:
+  - Bootstrap
 ---
 
 CEN presents its renewable energy services and clean energy projects.

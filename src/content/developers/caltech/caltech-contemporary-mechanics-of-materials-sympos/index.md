@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 The public archive for Caltech’s 2024 symposium celebrating the work of Kaushik Bhattacharya.

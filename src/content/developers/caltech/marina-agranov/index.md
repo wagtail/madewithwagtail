@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T15:19:58.639083+00:00'
 site_url: https://agranov.caltech.edu/
 sector:
   - science and research
+technologies:
+  - Bootstrap
 ---
 
 Research, teaching and publications from Caltech economist Marina Agranov.

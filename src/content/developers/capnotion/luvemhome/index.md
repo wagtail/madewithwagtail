@@ -7,6 +7,9 @@ sector:
   - retail
 site_type:
   - blog
+technologies:
+  - Next.js
+  - React
 ---
 
 LuvemHome publishes home product reviews and recommendations across furniture, appliances, lighting, and other categories.

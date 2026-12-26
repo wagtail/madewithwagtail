@@ -7,6 +7,9 @@ sector:
   - industry
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 Hydraulics products and engineering services for mobile and stationary applications.

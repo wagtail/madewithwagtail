@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 The programme and thesis archive for Caltech’s 2026 symposium marking Richard Flagan’s contributions to aerosol science.

@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - reports
+technologies:
+  - Bootstrap
 ---
 
 The digital annual report of the municipality of Thalwil, Switzerland.

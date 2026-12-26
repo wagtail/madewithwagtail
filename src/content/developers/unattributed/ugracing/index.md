@@ -9,6 +9,9 @@ sector:
 site_type:
   - portfolio
   - news
+technologies:
+  - Next.js
+  - React
 ---
 
 The University of Glasgow Formula Student team’s projects, partners and news.

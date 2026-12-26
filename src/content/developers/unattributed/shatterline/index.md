@@ -7,6 +7,8 @@ sector:
   - sport and leisure
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 The official website for the Shatterline video game.

@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 Public information and contact details for Howden’s employee benefits platform in Italy.

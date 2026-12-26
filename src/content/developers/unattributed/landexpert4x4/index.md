@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+technologies:
+  - Bootstrap
 ---
 
 A Portuguese retailer of parts and accessories for four-wheel-drive vehicles.

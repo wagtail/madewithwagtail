@@ -7,6 +7,8 @@ sector:
   - sport and leisure
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 The official site for the Swiss Gurnigel hill climb, with race dates, results and event information.

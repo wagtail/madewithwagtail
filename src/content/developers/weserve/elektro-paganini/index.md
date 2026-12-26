@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - portfolio
+technologies:
+  - Bootstrap
 ---
 
 A Swiss electrical contractor’s website, with services and project references.

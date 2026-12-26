@@ -7,6 +7,9 @@ sector:
   - travel and hospitality
 site_type:
   - resource hub
+technologies:
+  - Next.js
+  - React
 ---
 
 The professional portal of the Granada provincial tourism authority.

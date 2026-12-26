@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 A Portuguese fleet management and GPS services company.

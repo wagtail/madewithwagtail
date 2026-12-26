@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 Office supplies, equipment and furniture in Kenya.

@@ -6,6 +6,8 @@ site_url: https://collections.whipplemuseum.cam.ac.uk/
 sector:
   - arts and culture
   - science and research
+technologies:
+  - Bootstrap
 ---
 
 The online collections of the University of Cambridge’s Whipple Museum of the History of Science.

@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Caltech’s website for the De Logi research grants, with programme information and award announcements.

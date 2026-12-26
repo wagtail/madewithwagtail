@@ -7,6 +7,8 @@ sector:
   - science and research
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 An Italian research centre for seismic microzonation.

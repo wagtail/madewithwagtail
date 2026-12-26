@@ -7,6 +7,8 @@ sector:
   - science and research
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Research, data and analysis on the Gauteng city-region in South Africa.

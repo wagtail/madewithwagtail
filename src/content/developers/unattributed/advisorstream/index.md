@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 Marketing and client communication tools for financial advisers.

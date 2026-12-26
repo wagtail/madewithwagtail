@@ -7,6 +7,8 @@ sector:
   - travel and hospitality
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 A guide to mountain villages, trails and local experiences in central Portugal.

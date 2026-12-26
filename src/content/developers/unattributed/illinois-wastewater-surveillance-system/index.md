@@ -7,6 +7,8 @@ sector:
   - healthcare
 site_type:
   - reports
+technologies:
+  - Bootstrap
 ---
 
 Public data, findings and information from the Illinois Wastewater Surveillance System.

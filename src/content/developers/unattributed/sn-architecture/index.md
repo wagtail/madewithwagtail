@@ -7,6 +7,9 @@ sector:
   - professional services
 site_type:
   - portfolio
+technologies:
+  - Next.js
+  - React
 ---
 
 An architecture studio portfolio.

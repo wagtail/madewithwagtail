@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Application information and resources for prospective Caltech undergraduates.

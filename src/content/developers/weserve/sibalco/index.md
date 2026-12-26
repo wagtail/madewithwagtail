@@ -8,6 +8,8 @@ sector:
   - technology
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 Swiss supplier of industrial sensors, controls, signalling and connector products.

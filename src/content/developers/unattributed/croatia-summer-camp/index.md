@@ -7,6 +7,9 @@ sector:
   - sport and leisure
 site_type:
   - events
+technologies:
+  - Nuxt
+  - Vue.js
 ---
 
 Information about summer camp programmes and accommodation in Croatia.

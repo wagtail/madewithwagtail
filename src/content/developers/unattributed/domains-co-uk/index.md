@@ -7,6 +7,9 @@ sector:
   - technology
 site_type:
   - e-commerce
+technologies:
+  - Next.js
+  - React
 ---
 
 A UK domain brokerage and marketplace.

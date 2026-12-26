@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T04:13:00.181570+00:00'
 site_url: https://myliaison.com/
 sector:
   - education
+technologies:
+  - Tailwind CSS
 ---
 
 A platform for exploring education and career paths and finding programmes to apply to.

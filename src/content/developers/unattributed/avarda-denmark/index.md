@@ -7,6 +7,9 @@ sector:
   - finance
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 Avarda’s Danish site explains its checkout and payment services for merchants and shoppers.

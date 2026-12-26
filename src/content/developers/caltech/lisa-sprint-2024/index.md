@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 The Caltech-hosted 2024 LISA Sprint event site presents its scientific program and participant information.

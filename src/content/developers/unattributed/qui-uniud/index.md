@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - news
+technologies:
+  - Bootstrap
 ---
 
 News from the University of Udine.

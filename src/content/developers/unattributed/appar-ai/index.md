@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 Appar presents its voice assistant and AI automation services for businesses.

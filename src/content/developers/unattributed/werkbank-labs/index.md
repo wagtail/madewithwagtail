@@ -8,6 +8,9 @@ sector:
   - professional services
 site_type:
   - blog
+technologies:
+  - Next.js
+  - React
 ---
 
 Articles on design, technology and digital products from Werkbank.

@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - portfolio
+technologies:
+  - Bootstrap
 ---
 
 A Spanish home renovation company with a project portfolio and a renovation cost calculator.

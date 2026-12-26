@@ -6,6 +6,9 @@ site_url: https://www.restaurantspinnaker.com/
 sector:
   - travel and hospitality
   - food and agriculture
+technologies:
+  - Nuxt
+  - Vue.js
 ---
 
 A restaurant in Poreč, Croatia.

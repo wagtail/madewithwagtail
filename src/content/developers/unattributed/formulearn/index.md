@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+technologies:
+  - Vue.js
 ---
 
 FormuLearn provides tools and resources to make mathematical equations easier to learn.

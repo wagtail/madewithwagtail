@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Programme information and application guidance for undergraduate gravitational-wave research fellowships at Caltech.

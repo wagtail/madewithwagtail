@@ -8,6 +8,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 A programme supporting student science projects and exhibitions across Kenya.

@@ -7,6 +7,8 @@ sector:
   - energy and environment
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 A supplier of wood pellets in the Netherlands.

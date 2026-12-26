@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - portfolio
+technologies:
+  - Bootstrap
 ---
 
 The personal website of Dawn Wages, an open-source and Python community leader.

@@ -7,6 +7,8 @@ sector:
   - healthcare
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 The website of Switzerland’s public health conference, with programmes and practical information.

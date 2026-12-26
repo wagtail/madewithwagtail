@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 A Caltech-hosted site for a workshop about dynamical systems and the brain.

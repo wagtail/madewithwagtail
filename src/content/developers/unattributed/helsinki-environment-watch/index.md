@@ -7,6 +7,9 @@ sector:
   - government
 site_type:
   - reports
+technologies:
+  - Next.js
+  - React
 ---
 
 The City of Helsinki tracks the progress of its environmental plans, including city biodiversity and litter prevention.

@@ -7,6 +7,9 @@ sector:
   - education
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 A self-paced course and toolkit for MBA applicants.

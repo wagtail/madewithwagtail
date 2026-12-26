@@ -7,6 +7,9 @@ sector:
   - technology
 site_type:
   - product
+technologies:
+  - Next.js
+  - React
 ---
 
 Information and resources for users of the Dutch BouwZo construction platform.

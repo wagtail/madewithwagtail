@@ -6,6 +6,9 @@ site_url: https://stichtingkennisgebiedsontwikkeling.nl/
 sector:
   - non-profit
   - professional services
+technologies:
+  - Nuxt
+  - Vue.js
 ---
 
 A Dutch foundation supporting knowledge and collaboration in area development.

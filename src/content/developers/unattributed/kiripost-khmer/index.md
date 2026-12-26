@@ -7,6 +7,9 @@ sector:
   - government
 site_type:
   - news
+technologies:
+  - Next.js
+  - React
 ---
 
 Khmer-language journalism from Kiripost.

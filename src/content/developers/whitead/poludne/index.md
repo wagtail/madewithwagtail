@@ -8,6 +8,8 @@ sector:
   - technology
 site_type:
   - product
+technologies:
+  - Svelte
 ---
 
 A Ukrainian platform for discovering and reading literature.

@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 Packaging machinery and end-of-line automation from an Italian manufacturer.

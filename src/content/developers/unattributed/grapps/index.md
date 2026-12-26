@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - portfolio
+technologies:
+  - Bootstrap
 ---
 
 French agency offering web and mobile development.

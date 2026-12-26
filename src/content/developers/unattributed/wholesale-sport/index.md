@@ -8,6 +8,8 @@ sector:
   - sport and leisure
 site_type:
   - e-commerce
+technologies:
+  - Bootstrap
 ---
 
 An Italian online retailer of sporting goods and apparel.

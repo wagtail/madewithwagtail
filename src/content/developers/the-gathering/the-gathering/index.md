@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - events
+technologies:
+  - Astro
 ---
 
 Event information, news, and activities for the Norwegian computer festival The Gathering.

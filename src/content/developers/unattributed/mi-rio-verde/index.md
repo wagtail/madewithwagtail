@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - news
+technologies:
+  - Bootstrap
 ---
 
 Local and regional news from Rioverde and San Luis Potosí, Mexico.

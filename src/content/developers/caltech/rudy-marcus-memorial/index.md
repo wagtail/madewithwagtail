@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 Caltech’s memorial site for chemist Rudolph A. Marcus, with information about the celebration of his life.

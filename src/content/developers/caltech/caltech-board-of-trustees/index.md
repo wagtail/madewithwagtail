@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Trustee biographies, standing committees, governing documents and announcements from Caltech’s Board of Trustees.

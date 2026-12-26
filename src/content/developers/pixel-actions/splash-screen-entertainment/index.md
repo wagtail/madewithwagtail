@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - portfolio
+technologies:
+  - Alpine.js
+  - Tailwind CSS
 ---
 
 The film production company showcases its narrative, commercial and documentary projects.

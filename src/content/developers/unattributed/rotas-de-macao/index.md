@@ -7,6 +7,8 @@ sector:
   - travel and hospitality
 site_type:
   - resource hub
+technologies:
+  - Bootstrap
 ---
 
 Percursos pedestres, património e informação para visitantes no concelho de Mação.

@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+technologies:
+  - Bootstrap
 ---
 
 Caltech’s clean energy workshop site, with programmes and resources on carbon dioxide removal and related technologies.

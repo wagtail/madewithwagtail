@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - product
+technologies:
+  - Bootstrap
 ---
 
 Australian retailer of printers, supplies and office technology, with managed print and repair services for local businesses.
