@@ -1,0 +1,8 @@
+---
+title: iTicket.law
+first_published_at: '2026-12-25T05:39:07.596516+00:00'
+latest_revision_created_at: '2026-12-25T05:39:07.596516+00:00'
+site_url: https://www.iticket.law/
+---
+
+Information and online services for people seeking help with traffic tickets.

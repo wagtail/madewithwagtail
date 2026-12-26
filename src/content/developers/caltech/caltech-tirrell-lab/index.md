@@ -1,0 +1,8 @@
+---
+title: Caltech Tirrell Lab
+first_published_at: '2026-12-26T15:43:22.842193+00:00'
+latest_revision_created_at: '2026-12-26T15:43:22.842193+00:00'
+site_url: https://tirrell-lab.caltech.edu/
+---
+
+Caltech’s public archive of David Tirrell’s laboratory, with publications and a history of its work in macromolecular chemistry.

@@ -1,0 +1,8 @@
+---
+title: Splash Screen Entertainment
+first_published_at: '2026-12-26T16:45:54.875103+00:00'
+latest_revision_created_at: '2026-12-26T16:45:54.875103+00:00'
+site_url: https://splashscreen.online/
+---
+
+The film production company showcases its narrative, commercial and documentary projects.

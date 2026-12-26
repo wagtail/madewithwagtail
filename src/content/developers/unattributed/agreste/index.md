@@ -1,0 +1,8 @@
+---
+title: Agreste
+first_published_at: '2026-12-26T16:50:38.913158+00:00'
+latest_revision_created_at: '2026-12-26T16:50:38.913158+00:00'
+site_url: https://agreste.beta.gouv.fr
+---
+
+French government statistics on agriculture, forestry, food and rural areas.

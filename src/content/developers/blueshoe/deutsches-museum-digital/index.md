@@ -1,0 +1,10 @@
+---
+title: Deutsches Museum Digital
+first_published_at: '2026-12-25T07:23:48.108496+00:00'
+latest_revision_created_at: '2026-12-25T07:23:48.108496+00:00'
+site_url: https://digital.deutsches-museum.de/de/
+---
+
+Explore digitized collections, archives and library holdings from the Deutsches Museum.
+
+Blueshoe and 3pc collaborated on the portal relaunch.

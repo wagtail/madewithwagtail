@@ -1,0 +1,10 @@
+---
+title: NC State Extension Therapeutic Horticulture
+first_published_at: '2026-12-25T04:39:44.819473+00:00'
+latest_revision_created_at: '2026-12-25T04:39:44.819473+00:00'
+site_url: https://therapeutic-hort.ces.ncsu.edu/
+technologies:
+- Tailwind CSS
+---
+
+Educational resources and courses on therapeutic horticulture.

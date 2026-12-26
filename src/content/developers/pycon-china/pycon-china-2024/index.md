@@ -1,0 +1,8 @@
+---
+title: PyCon China 2024
+first_published_at: '2026-12-26T20:49:40.943167+00:00'
+latest_revision_created_at: '2026-12-26T20:49:40.943167+00:00'
+site_url: https://cn.pycon.org/2024/
+---
+
+Conference website for the 2024 PyCon China event. The [source project](https://github.com/PyConChina/PyConChina2024/blob/main/pyproject.toml) uses Wagtail to manage the content and Wagtail Bakery to publish the site.

@@ -1,0 +1,8 @@
+---
+title: Solea
+first_published_at: '2026-12-26T09:22:57.421426+00:00'
+latest_revision_created_at: '2026-12-26T09:22:57.421426+00:00'
+site_url: https://www.solea.no/
+---
+
+A Norwegian technology consultancy.
