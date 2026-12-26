@@ -11,6 +11,9 @@ site_type:
   - e-commerce
 capability:
 - headless
+technologies:
+  - Nuxt
+  - Vue.js
 ---
 
 Samson Technologies publishes product information and sells microphones, wireless systems, portable PA systems and other audio equipment.
