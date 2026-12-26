@@ -7,6 +7,10 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - technology
+site_type:
+  - portfolio
 ---
 
 A Chilean technology and digital marketing consultancy offering web development, automation, and multilingual publishing services.

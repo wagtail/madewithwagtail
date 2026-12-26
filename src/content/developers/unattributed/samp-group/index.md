@@ -6,6 +6,10 @@ site_url: https://www.sampgroup.com/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 An equipment manufacturer for the wire and cable industry.

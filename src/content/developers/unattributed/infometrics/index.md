@@ -6,6 +6,10 @@ site_url: https://www.infometrics.co.nz/
 technologies:
 - Next.js
 - React
+sector:
+  - finance
+site_type:
+  - reports
 ---
 
 Economic research, forecasts and analysis for organisations in New Zealand.

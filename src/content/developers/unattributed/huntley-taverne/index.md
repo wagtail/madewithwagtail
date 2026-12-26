@@ -6,6 +6,8 @@ site_url: https://www.thehuntleytaverne.com/
 technologies:
 - Next.js
 - React
+sector:
+  - travel and hospitality
 ---
 
 A restaurant in Summit, New Jersey.

@@ -8,6 +8,8 @@ technologies:
 - htmx
 - React
 - Tailwind CSS
+sector:
+  - finance
 ---
 
 The Dutch energy supplier Essent’s loyalty offers and benefits programme.

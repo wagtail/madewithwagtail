@@ -7,6 +7,9 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - food and agriculture
+  - non-profit
 ---
 
 Information about the French WWOOF association and its organic farming volunteer network.

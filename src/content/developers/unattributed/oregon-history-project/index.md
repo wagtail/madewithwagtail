@@ -6,6 +6,8 @@ site_url: https://www.oregonhistoryproject.org/
 technologies:
 - Bootstrap
 - Tailwind CSS
+sector:
+  - arts and culture
 ---
 
 Historical essays, documents and objects from the Oregon Historical Society’s collections.

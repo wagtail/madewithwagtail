@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 - Next.js
 - React
+sector:
+  - non-profit
 ---
 
 Information for residents and prospective tenants from the Abri housing association in southern England.

@@ -6,6 +6,8 @@ site_url: https://www.tematapihi.govt.nz/
 technologies:
 - Next.js
 - React
+sector:
+  - arts and culture
 ---
 
 The public website for Wellington’s Central Library and cultural hub.

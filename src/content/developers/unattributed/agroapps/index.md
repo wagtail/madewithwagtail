@@ -6,6 +6,10 @@ site_url: https://agroapps.gr/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - technology
+site_type:
+  - product
 ---
 
 Digital tools and research projects for agriculture and environmental monitoring.

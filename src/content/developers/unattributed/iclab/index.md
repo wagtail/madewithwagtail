@@ -6,6 +6,8 @@ site_url: https://www.iclabcn.com/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - industry
 ---
 
 The website of a Shenzhen electronics inspection and testing provider.

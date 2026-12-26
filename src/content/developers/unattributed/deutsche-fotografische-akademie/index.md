@@ -6,6 +6,10 @@ site_url: https://dfa.photography/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - arts and culture
+site_type:
+  - events
 ---
 
 A German photography academy with events and resources.

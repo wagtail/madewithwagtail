@@ -6,6 +6,8 @@ site_url: https://www.inveraep.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - finance
 ---
 
 Private equity firm investing in companies across southeastern Europe.

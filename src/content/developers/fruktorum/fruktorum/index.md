@@ -6,6 +6,10 @@ site_url: https://fruktorum.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - professional services
+site_type:
+  - portfolio
 ---
 
 Software development studio portfolio and information about its services.

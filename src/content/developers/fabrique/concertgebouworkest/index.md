@@ -7,6 +7,10 @@ technologies:
 - Nuxt
 - Vue.js
 in_cooperation_with_slug: q42
+sector:
+  - arts and culture
+site_type:
+  - events
 ---
 
 Concerts, tickets and information from the Royal Concertgebouw Orchestra.

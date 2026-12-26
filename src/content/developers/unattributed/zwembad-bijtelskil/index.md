@@ -6,6 +6,8 @@ site_url: https://www.zwembadbijtelskil.nl/
 technologies:
 - Next.js
 - React
+sector:
+  - sport and leisure
 ---
 
 Public information for visitors to a swimming pool in the Netherlands.

@@ -6,6 +6,10 @@ site_url: https://lowlands.nl/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - arts and culture
+site_type:
+  - events
 ---
 
 Programme and visitor information for the Dutch Lowlands music and arts festival.

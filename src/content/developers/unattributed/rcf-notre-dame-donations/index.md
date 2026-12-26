@@ -6,6 +6,8 @@ site_url: https://don.rcfnotredame.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The donation site for the RCF Notre Dame radio network.

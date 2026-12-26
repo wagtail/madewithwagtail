@@ -6,6 +6,8 @@ site_url: https://soutenir.fne.asso.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The fundraising site for the French environmental federation France Nature Environnement.

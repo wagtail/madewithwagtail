@@ -6,6 +6,10 @@ site_url: https://www.ukgamesexpo.co.uk/
 technologies:
 - htmx
 - Tailwind CSS
+sector:
+  - sport and leisure
+site_type:
+  - events
 ---
 
 Event and visitor information for the UK Games Expo tabletop games convention.

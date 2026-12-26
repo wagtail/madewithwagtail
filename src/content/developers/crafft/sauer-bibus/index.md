@@ -6,6 +6,10 @@ site_url: https://sauer.bibus.com/de-en/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 Mobile and industrial hydraulics products and engineering services.

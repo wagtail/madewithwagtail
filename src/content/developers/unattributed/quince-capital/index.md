@@ -6,6 +6,8 @@ site_url: https://www.quincecapital.in/
 technologies:
 - Bootstrap
 - Tailwind CSS
+sector:
+  - finance
 ---
 
 The public website of an Indian financial services company.

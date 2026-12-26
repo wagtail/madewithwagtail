@@ -7,6 +7,10 @@ technologies:
 - Alpine.js
 - Bootstrap
 - Tailwind CSS
+sector:
+  - healthcare
+site_type:
+  - product
 ---
 
 The public website of a clinical imaging training and assessment platform.

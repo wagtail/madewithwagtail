@@ -6,6 +6,9 @@ site_url: https://www.physmathschool.ru/
 technologies:
 - Next.js
 - React
+sector:
+  - education
+  - science and research
 ---
 
 An online mathematics and physics education website.

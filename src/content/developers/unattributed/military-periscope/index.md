@@ -6,6 +6,10 @@ site_url: https://www.militaryperiscope.com/
 technologies:
 - Next.js
 - React
+sector:
+  - government
+site_type:
+  - product
 ---
 
 A public information site for a subscription reference publication.

@@ -6,6 +6,8 @@ site_url: https://estig.unipb.pt/
 technologies:
 - Alpine.js
 - Tailwind CSS
+sector:
+  - education
 ---
 
 The School of Technology and Management at the Polytechnic Institute of Bragança in Portugal.

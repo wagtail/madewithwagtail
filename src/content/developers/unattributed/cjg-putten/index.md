@@ -3,6 +3,8 @@ title: CJG Putten
 first_published_at: '2026-12-26T09:11:54.259405+00:00'
 latest_revision_created_at: '2026-12-26T09:11:54.259405+00:00'
 site_url: https://www.cjgputten.nl/
+sector:
+  - government
 ---
 
 Local information and support for children, young people and families in Putten.

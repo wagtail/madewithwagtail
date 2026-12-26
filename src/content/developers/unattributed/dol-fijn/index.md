@@ -6,6 +6,8 @@ site_url: https://www.dol-fijn.nl/
 technologies:
 - Next.js
 - React
+sector:
+  - sport and leisure
 ---
 
 Swimming and recreation facilities in Maassluis, the Netherlands.

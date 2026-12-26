@@ -6,6 +6,11 @@ site_url: https://www.saunaworld.ch/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - retail
+  - sport and leisure
+site_type:
+  - e-commerce
 ---
 
 Information and shopping for the Swiss sauna, steam and wellness supplier Saunaworld.

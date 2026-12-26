@@ -6,6 +6,8 @@ site_url: https://don.raoul-follereau.org/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - healthcare
 ---
 
 The donation site for the French Fondation Raoul Follereau.

@@ -6,6 +6,8 @@ site_url: https://www.signalisten.se/
 technologies:
 - Next.js
 - React
+sector:
+  - government
 ---
 
 Municipal housing and tenant services in Solna, Sweden.

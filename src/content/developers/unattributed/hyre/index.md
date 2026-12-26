@@ -6,6 +6,8 @@ site_url: https://www.hyre.no/
 technologies:
 - Next.js
 - React
+sector:
+  - travel and hospitality
 ---
 
 A Nordic car-sharing service with app-based bookings and rentals.

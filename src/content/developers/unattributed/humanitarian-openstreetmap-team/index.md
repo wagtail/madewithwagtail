@@ -7,6 +7,8 @@ technologies:
 - Alpine.js
 - htmx
 - Tailwind CSS
+sector:
+  - non-profit
 ---
 
 A nonprofit supporting humanitarian response and development through open mapping.

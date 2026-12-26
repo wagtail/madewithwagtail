@@ -6,6 +6,10 @@ site_url: https://sd-metals.bibus.com/de-de/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 A supplier of titanium, nickel alloys and other high-performance metals.

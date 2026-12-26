@@ -6,6 +6,8 @@ site_url: https://bcstroy.org/
 technologies:
 - Alpine.js
 - Tailwind CSS
+sector:
+  - education
 ---
 
 A Christian school in Troy, Michigan.

@@ -3,6 +3,8 @@ title: Kelley Urban Land
 first_published_at: '2026-12-26T05:29:34.722514+00:00'
 latest_revision_created_at: '2026-12-26T05:29:34.722514+00:00'
 site_url: https://www.kelleyurbanland.com/
+sector:
+  - industry
 ---
 
 A land developer serving the Edmonton area in Alberta.

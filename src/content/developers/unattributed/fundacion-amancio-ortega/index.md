@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T03:46:42.053153+00:00'
 site_url: https://www.faortega.org/es/
 technologies:
 - Bootstrap
+sector:
+  - non-profit
 ---
 
 A Spanish foundation’s website covering its educational and social programmes.

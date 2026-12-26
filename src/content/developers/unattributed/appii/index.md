@@ -6,6 +6,8 @@ site_url: https://appii.pt/
 technologies:
 - Bootstrap
 - React
+sector:
+  - professional services
 ---
 
 The Portuguese association for real estate developers and investors.

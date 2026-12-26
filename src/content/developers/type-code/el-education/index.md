@@ -6,6 +6,10 @@ site_url: https://www.eleducation.org/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - education
+site_type:
+  - documentation
 ---
 
 Curriculum, professional learning and resources for educators from the nonprofit EL Education.

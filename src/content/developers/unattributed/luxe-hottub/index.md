@@ -6,6 +6,10 @@ site_url: https://luxehottub.nl/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - retail
+site_type:
+  - product
 ---
 
 A Dutch hot tub and outdoor wellness retailer.

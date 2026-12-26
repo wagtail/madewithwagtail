@@ -6,6 +6,8 @@ site_url: https://corporate.visitsweden.com/
 technologies:
 - Next.js
 - React
+sector:
+  - travel and hospitality
 ---
 
 Corporate information and resources from Visit Sweden.

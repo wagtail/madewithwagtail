@@ -6,6 +6,8 @@ site_url: https://soutenir.franceparkinson.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - healthcare
 ---
 
 The fundraising site for France Parkinson.

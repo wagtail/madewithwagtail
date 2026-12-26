@@ -6,6 +6,8 @@ site_url: https://vastauspalvelu.omataloyhtio.fi/
 technologies:
 - Next.js
 - React
+site_type:
+  - resource hub
 ---
 
 A Finnish question and answer service about housing companies and apartment building upkeep.

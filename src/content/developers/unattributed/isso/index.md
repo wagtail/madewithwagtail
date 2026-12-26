@@ -6,6 +6,10 @@ site_url: https://isso.nl/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - documentation
 ---
 
 Dutch technical knowledge and guidance for the built environment.

@@ -3,6 +3,8 @@ title: Uptree
 first_published_at: '2026-12-25T03:38:16.269121+00:00'
 latest_revision_created_at: '2026-12-25T03:38:16.269121+00:00'
 site_url: https://uptree.co/
+sector:
+  - education
 ---
 
 Career education and employer connections for young people.

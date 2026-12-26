@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 - React
 - Tailwind CSS
+sector:
+  - professional services
 ---
 
 Rewards and promotions for Tempo-Team workers in the Netherlands.

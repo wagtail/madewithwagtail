@@ -6,6 +6,8 @@ site_url: https://www.deshgroup.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - industry
 ---
 
 The corporate website of a Bangladeshi garment manufacturing group.

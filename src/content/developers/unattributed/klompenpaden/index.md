@@ -6,6 +6,10 @@ site_url: https://klompenpaden.nl/nieuws/Nieuwe-website-voor-Klompenpaden/26
 technologies:
 - Next.js
 - React
+sector:
+  - sport and leisure
+site_type:
+  - resource hub
 ---
 
 A Dutch walking route guide published by regional landscape organisations.

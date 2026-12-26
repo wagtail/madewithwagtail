@@ -6,6 +6,10 @@ site_url: https://www.lexhan-group.fr/
 technologies:
 - Alpine.js
 - Tailwind CSS
+sector:
+  - technology
+site_type:
+  - product
 ---
 
 A French provider of SIM cards and connectivity services for connected devices.

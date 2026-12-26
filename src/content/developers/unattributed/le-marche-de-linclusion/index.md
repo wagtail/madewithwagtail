@@ -6,6 +6,8 @@ site_url: https://lemarche.inclusion.gouv.fr/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - government
 ---
 
 A French marketplace connecting buyers with suppliers that support employment inclusion.

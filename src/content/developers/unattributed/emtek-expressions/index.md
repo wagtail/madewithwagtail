@@ -6,6 +6,10 @@ site_url: https://expressions.emtek.com/
 technologies:
 - Next.js
 - React
+sector:
+  - retail
+site_type:
+  - product
 ---
 
 Product collections and design inspiration from Emtek.

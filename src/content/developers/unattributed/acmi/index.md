@@ -6,6 +6,8 @@ site_url: https://www.acmi.net.au/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - arts and culture
 ---
 
 Exhibitions, screenings and learning resources from Australia’s national museum of screen culture.

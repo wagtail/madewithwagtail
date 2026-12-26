@@ -6,6 +6,10 @@ site_url: https://www.selgdittgullogsolv.no/
 technologies:
 - Alpine.js
 - React
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 Arven’s Norwegian service for selling and recycling gold and silver.

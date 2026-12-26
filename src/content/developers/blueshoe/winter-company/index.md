@@ -7,6 +7,10 @@ technologies:
 - Bootstrap
 - Nuxt
 - Vue.js
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 Cover materials and design resources for books, packaging and stationery.

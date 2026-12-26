@@ -6,6 +6,10 @@ site_url: https://hidrotos.bibus.com/tr-tr/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 Hydraulics and industrial automation products and services in Türkiye.

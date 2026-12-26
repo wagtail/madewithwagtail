@@ -6,6 +6,10 @@ site_url: https://flagedu.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - finance
+site_type:
+  - news
 ---
 
 An Arabic-language website covering investment, trading, and financial services.

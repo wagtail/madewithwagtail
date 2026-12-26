@@ -7,6 +7,8 @@ technologies:
 - Alpine.js
 - Tailwind CSS
 - Vue.js
+sector:
+  - finance
 ---
 
 Information about OANDA’s affiliate and introducing broker programmes.

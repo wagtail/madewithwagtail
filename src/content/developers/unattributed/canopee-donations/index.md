@@ -6,6 +6,8 @@ site_url: https://don.canopee.ong/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The fundraising site for the forest protection organisation Canopée.

@@ -6,6 +6,10 @@ site_url: https://fr.vibox.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - retail
+site_type:
+  - e-commerce
 ---
 
 A multilingual gaming PC store with a custom computer configurator.

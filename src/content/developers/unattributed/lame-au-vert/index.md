@@ -6,6 +6,8 @@ site_url: https://www.lameauvert.com/
 technologies:
 - Next.js
 - React
+sector:
+  - travel and hospitality
 ---
 
 A restaurant website in Avelin, France.

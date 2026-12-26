@@ -6,6 +6,10 @@ site_url: https://www.guateaprende.com/
 technologies:
 - Next.js
 - React
+sector:
+  - education
+site_type:
+  - resource hub
 ---
 
 Bantrab’s public learning platform with courses and professional development resources.

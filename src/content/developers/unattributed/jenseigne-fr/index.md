@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T04:36:50.360738+00:00'
 site_url: https://www.jenseigne.fr/
 technologies:
 - Bootstrap
+sector:
+  - education
 ---
 
 A French platform for finding teaching resources.

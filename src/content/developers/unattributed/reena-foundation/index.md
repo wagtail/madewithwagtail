@@ -6,6 +6,8 @@ site_url: https://reenafoundation.org/
 technologies:
 - Next.js
 - React
+sector:
+  - non-profit
 ---
 
 A Canadian foundation funding services for people with disabilities.

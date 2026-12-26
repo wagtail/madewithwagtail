@@ -3,6 +3,10 @@ title: Česká pirátská strana
 first_published_at: '2026-12-25T03:15:45.879586+00:00'
 latest_revision_created_at: '2026-12-25T03:15:45.879586+00:00'
 site_url: https://www.pirati.cz/
+sector:
+  - government
+site_type:
+  - news
 ---
 
 News, policies and information from the Czech Pirate Party.

@@ -8,6 +8,8 @@ technologies:
 - React
 - Svelte
 - Tailwind CSS
+sector:
+  - industry
 ---
 
 A Brazilian engineering and construction company.

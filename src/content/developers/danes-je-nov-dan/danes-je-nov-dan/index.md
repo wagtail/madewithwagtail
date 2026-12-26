@@ -6,6 +6,10 @@ site_url: https://danesjenovdan.si/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - non-profit
+site_type:
+  - portfolio
 ---
 
 Projects, publications and advocacy from a Slovenian civic technology organisation.

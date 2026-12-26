@@ -6,6 +6,8 @@ site_url: https://hongbaobd.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - travel and hospitality
 ---
 
 A restaurant in Dhaka, Bangladesh.

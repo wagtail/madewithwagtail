@@ -3,6 +3,8 @@ title: Moore County Center
 first_published_at: '2026-12-25T01:08:10.014993+00:00'
 latest_revision_created_at: '2026-12-25T01:08:10.014993+00:00'
 site_url: https://moore.ces.ncsu.edu/
+sector:
+  - education
 ---
 
 Local programmes, services and events from NC State Extension in Moore County.

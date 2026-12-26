@@ -6,6 +6,9 @@ site_url: https://www.stadtwerke-witten.de/
 technologies:
 - Next.js
 - React
+sector:
+  - energy and environment
+  - government
 ---
 
 The municipal utility serving Witten, Germany.

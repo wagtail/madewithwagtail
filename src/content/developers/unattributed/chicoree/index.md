@@ -6,6 +6,10 @@ site_url: https://chicoree.ch/de/
 technologies:
 - Next.js
 - React
+sector:
+  - retail
+site_type:
+  - product
 ---
 
 The German-language website of the Swiss fashion retailer Chicorée.

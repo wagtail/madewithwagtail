@@ -7,6 +7,10 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - professional services
+site_type:
+  - portfolio
 ---
 
 Ima Appweb’s website presents its software development and digital consulting services, products and case studies.

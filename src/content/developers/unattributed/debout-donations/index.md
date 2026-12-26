@@ -6,6 +6,8 @@ site_url: https://don.debout.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The donation site for the French political movement Debout.

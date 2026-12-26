@@ -6,6 +6,8 @@ site_url: https://don.onufemmes.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The donation site for ONU Femmes France.

@@ -7,6 +7,10 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - retail
+site_type:
+  - product
 ---
 
 Explore and customize architectural door and cabinet hardware.

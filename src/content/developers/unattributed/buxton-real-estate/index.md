@@ -7,6 +7,8 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - professional services
 ---
 
 Victorian real estate network offering property listings, rentals and local agency services.

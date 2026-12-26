@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-25T05:05:49.209435+00:00'
 site_url: https://iowa.planning.org/
 technologies:
 - Bootstrap
+sector:
+  - professional services
 ---
 
 The American Planning Association provides a shared Wagtail publishing platform for its chapters and divisions. The Iowa chapter is featured here. Each chapter and division publishes its own local or specialist content. [APA Iowa’s platform announcement](https://iowa.planning.org/documents/2845/Planning_Perspective_-_October_2019.pdf#page=2) and [APA Wisconsin’s Wagtail documentation](https://wisconsin.planning.org/connect-apa-wisconsin/help-website-or-report-problem/) describe the platform.

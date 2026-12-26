@@ -6,6 +6,9 @@ site_url: https://donate.surfrider.eu/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
+  - energy and environment
 ---
 
 A donation site supporting Surfrider Foundation Europe’s ocean and coastline conservation work.

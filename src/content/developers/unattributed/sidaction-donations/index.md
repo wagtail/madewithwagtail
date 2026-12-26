@@ -6,6 +6,8 @@ site_url: https://don.sidaction.org/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 Fundraising campaigns and donations for Sidaction.

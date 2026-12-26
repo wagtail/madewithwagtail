@@ -7,6 +7,8 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - finance
 ---
 
 The public website of a Paraguayan insurer.

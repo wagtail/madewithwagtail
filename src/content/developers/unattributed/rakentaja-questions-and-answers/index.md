@@ -6,6 +6,10 @@ site_url: https://vastauspalvelu.rakentaja.fi/
 technologies:
 - Next.js
 - React
+sector:
+  - industry
+site_type:
+  - resource hub
 ---
 
 A Finnish question and answer service for people building and renovating homes.

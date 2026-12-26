@@ -6,6 +6,10 @@ site_url: https://shop.komen.it/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
+site_type:
+  - e-commerce
 ---
 
 A fundraising shop supporting Komen Italia’s breast cancer awareness and prevention work.

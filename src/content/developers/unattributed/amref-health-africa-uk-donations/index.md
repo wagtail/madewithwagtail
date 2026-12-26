@@ -6,6 +6,8 @@ site_url: https://donate.amrefuk.org/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 A donation site supporting Amref Health Africa’s public health work.

@@ -6,6 +6,8 @@ site_url: https://easemycure.com/
 technologies:
 - Next.js
 - React
+sector:
+  - healthcare
 ---
 
 A healthcare directory and patient coordination service for people seeking treatment abroad.

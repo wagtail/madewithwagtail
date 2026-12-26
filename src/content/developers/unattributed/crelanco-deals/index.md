@@ -6,6 +6,8 @@ site_url: https://crelancodeals.be/nl/
 technologies:
 - Bootstrap
 - Tailwind CSS
+sector:
+  - finance
 ---
 
 An offers platform for members of the Belgian Crelan cooperative.

@@ -6,6 +6,8 @@ site_url: https://lina.community/
 technologies:
 - htmx
 - Tailwind CSS
+sector:
+  - professional services
 ---
 
 A European architecture platform connecting emerging practitioners with organisations and events.

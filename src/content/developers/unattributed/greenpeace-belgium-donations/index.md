@@ -6,6 +6,8 @@ site_url: https://donate.greenpeace.be/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - energy and environment
 ---
 
 Greenpeace Belgium’s fundraising site for its environmental campaigns.

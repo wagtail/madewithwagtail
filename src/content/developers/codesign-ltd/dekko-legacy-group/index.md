@@ -6,6 +6,8 @@ site_url: https://www.dekkolegacy.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - industry
 ---
 
 The corporate website of a Bangladeshi manufacturing group.

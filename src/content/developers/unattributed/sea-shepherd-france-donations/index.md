@@ -6,6 +6,8 @@ site_url: https://don.seashepherd.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The fundraising site for Sea Shepherd France’s marine conservation work.

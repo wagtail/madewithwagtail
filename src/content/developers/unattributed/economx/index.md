@@ -7,6 +7,8 @@ technologies:
 - Alpine.js
 - htmx
 - Tailwind CSS
+site_type:
+  - news
 ---
 
 Hungarian business and economics news and analysis.

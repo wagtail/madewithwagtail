@@ -3,6 +3,8 @@ title: Caltech Experts Guide
 first_published_at: '2026-12-25T06:40:22.221248+00:00'
 latest_revision_created_at: '2026-12-25T06:40:22.221248+00:00'
 site_url: https://experts.caltech.edu/
+sector:
+  - education
 ---
 
 A directory of Caltech researchers available to comment on their fields.

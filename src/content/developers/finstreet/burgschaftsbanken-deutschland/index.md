@@ -3,6 +3,8 @@ title: Ermöglicher public web platform
 first_published_at: '2026-12-26T15:31:38.223785+00:00'
 latest_revision_created_at: '2026-12-26T15:31:38.223785+00:00'
 site_url: https://www.ermoeglicher.de/de/
+sector:
+  - finance
 ---
 
 The German guarantee banks share a public web platform with the VDB umbrella organization and regional investment companies. The national landing site is featured here. finstreet helped implement the shared public websites for VDB and its member institutions. [VDB project report](https://vdb-verbandsbericht.de/gemeinsame-webauftritte-der-buergschaftsbanken/).

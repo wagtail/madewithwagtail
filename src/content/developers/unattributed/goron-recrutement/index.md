@@ -6,6 +6,8 @@ site_url: https://recrutement.goron.fr/
 technologies:
 - Bootstrap
 - React
+sector:
+  - professional services
 ---
 
 The recruitment site of French security services company Goron.

@@ -6,6 +6,8 @@ site_url: https://www.czn24.com/
 technologies:
 - Next.js
 - React
+site_type:
+  - news
 ---
 
 A Bengali-language news publication.

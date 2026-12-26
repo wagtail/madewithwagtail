@@ -6,6 +6,8 @@ site_url: https://mtrading.com/
 technologies:
 - Alpine.js
 - Tailwind CSS
+sector:
+  - finance
 ---
 
 The public website of the MTrading brokerage brand.

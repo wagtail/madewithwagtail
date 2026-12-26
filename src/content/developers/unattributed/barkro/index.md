@@ -6,6 +6,8 @@ site_url: https://barkro.com/
 technologies:
 - Next.js
 - React
+sector:
+  - travel and hospitality
 ---
 
 A car rental service website.

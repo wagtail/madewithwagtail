@@ -61,6 +61,7 @@ body:
         - portfolio
         - product
         - reports
+        - resource hub
     validations:
       required: false
   - type: dropdown

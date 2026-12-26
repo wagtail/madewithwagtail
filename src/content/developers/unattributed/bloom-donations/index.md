@@ -6,6 +6,8 @@ site_url: https://donate.bloomassociation.org/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 A donation site for BLOOM, a nonprofit focused on marine conservation.

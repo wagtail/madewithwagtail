@@ -6,6 +6,8 @@ site_url: https://ramains.com/
 technologies:
 - Next.js
 - React
+sector:
+  - finance
 ---
 
 The public site of Rama Insurance.

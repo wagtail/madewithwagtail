@@ -6,6 +6,10 @@ site_url: https://nrmnorth.org.au/
 technologies:
 - Next.js
 - React
+sector:
+  - energy and environment
+site_type:
+  - resource hub
 ---
 
 Public information about natural resource management in northern Tasmania.

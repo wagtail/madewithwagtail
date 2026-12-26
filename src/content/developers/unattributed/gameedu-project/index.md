@@ -6,6 +6,10 @@ site_url: https://www.gameedu.eu/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - education
+site_type:
+  - resource hub
 ---
 
 An open educational knowledge platform for exploring fictional worlds, games, and their source material.

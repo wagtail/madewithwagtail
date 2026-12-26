@@ -6,6 +6,10 @@ site_url: https://www.20tab.com/
 technologies:
 - Next.js
 - React
+sector:
+  - professional services
+site_type:
+  - portfolio
 ---
 
 The website of the Italian digital product consultancy 20tab.

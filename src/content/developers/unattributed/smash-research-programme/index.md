@@ -6,6 +6,9 @@ site_url: https://smash.ung.si/
 technologies:
 - htmx
 - Tailwind CSS
+sector:
+  - science and research
+  - education
 ---
 
 A University of Nova Gorica-led postdoctoral programme using machine learning and high-performance computing in research.

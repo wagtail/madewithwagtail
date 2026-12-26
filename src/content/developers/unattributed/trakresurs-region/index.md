@@ -6,6 +6,10 @@ site_url: https://www.liftnet.ru/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - industry
+site_type:
+  - product
 ---
 
 A distributor of forklifts and warehouse equipment.

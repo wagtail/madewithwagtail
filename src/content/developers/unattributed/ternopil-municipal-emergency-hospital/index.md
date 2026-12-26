@@ -6,6 +6,9 @@ site_url: https://www.likarnia.te.ua/
 technologies:
 - Next.js
 - React
+sector:
+  - healthcare
+  - government
 ---
 
 The official site of the municipal emergency hospital in Ternopil, Ukraine.

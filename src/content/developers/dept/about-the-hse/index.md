@@ -6,6 +6,8 @@ site_url: https://about.hse.ie/
 technologies:
 - Next.js
 - React
+sector:
+  - healthcare
 ---
 
 Organisational information, publications and news from Ireland’s Health Service Executive.

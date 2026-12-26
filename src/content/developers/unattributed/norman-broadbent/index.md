@@ -6,6 +6,8 @@ site_url: https://www.normanbroadbent.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - professional services
 ---
 
 An executive search and leadership advisory firm.

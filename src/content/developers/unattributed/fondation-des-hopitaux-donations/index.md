@@ -6,6 +6,8 @@ site_url: https://don.fondationhopitaux.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - healthcare
 ---
 
 The donation site for France’s Fondation des Hôpitaux.

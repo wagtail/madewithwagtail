@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-25T02:53:23.057482+00:00'
 site_url: https://www.ee.caltech.edu/
 technologies:
 - Bootstrap
+sector:
+  - education
 ---
 
 Research and academic programs in electrical engineering at Caltech.

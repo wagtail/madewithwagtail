@@ -6,6 +6,8 @@ site_url: https://research.academictransfer.com/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - science and research
 ---
 
 A platform for discovering research projects and careers in the Netherlands.

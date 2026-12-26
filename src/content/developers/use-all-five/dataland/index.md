@@ -6,6 +6,8 @@ site_url: https://www.dataland.art/
 technologies:
 - Next.js
 - React
+sector:
+  - arts and culture
 ---
 
 The website for Dataland, an immersive museum in Los Angeles featuring artworks generated from data.

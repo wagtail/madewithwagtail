@@ -6,6 +6,10 @@ site_url: https://mapgroup.co.kr/
 technologies:
 - Next.js
 - React
+sector:
+  - professional services
+site_type:
+  - portfolio
 ---
 
 The public website of the MAP Group architecture practice.

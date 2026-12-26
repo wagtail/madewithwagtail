@@ -6,6 +6,10 @@ site_url: https://salonparfumer.ru/
 technologies:
 - Next.js
 - React
+sector:
+  - retail
+site_type:
+  - e-commerce
 ---
 
 An online shop for niche fragrances, home scents and cosmetics, with boutiques in Saint Petersburg and Moscow.

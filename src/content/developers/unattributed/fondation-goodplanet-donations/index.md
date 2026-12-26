@@ -6,6 +6,8 @@ site_url: https://don.goodplanet.org/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The donation site for the GoodPlanet Foundation.

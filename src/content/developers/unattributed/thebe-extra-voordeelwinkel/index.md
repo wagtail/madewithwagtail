@@ -6,6 +6,8 @@ site_url: https://thebe-extra-voordeelwinkel.nl/nl/
 technologies:
 - Bootstrap
 - Tailwind CSS
+sector:
+  - retail
 ---
 
 A member discount programme for Thebe Extra in the Netherlands.

@@ -7,6 +7,11 @@ technologies:
 - Bootstrap
 - htmx
 - React
+sector:
+  - education
+  - travel and hospitality
+site_type:
+  - events
 ---
 
 A conference and education venue in Schwarzenberg, Switzerland.

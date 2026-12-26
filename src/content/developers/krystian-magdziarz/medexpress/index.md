@@ -7,6 +7,10 @@ technologies:
 - Alpine.js
 - htmx
 - Tailwind CSS
+sector:
+  - healthcare
+site_type:
+  - news
 ---
 
 A Polish news publication covering healthcare, medicine, and health policy.

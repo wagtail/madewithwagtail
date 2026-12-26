@@ -6,6 +6,8 @@ site_url: https://www.stockholmbusinessregion.se/
 technologies:
 - Next.js
 - React
+sector:
+  - government
 ---
 
 A City of Stockholm company working on business development and promotion.

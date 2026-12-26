@@ -7,6 +7,8 @@ technologies:
 - Alpine.js
 - htmx
 - Tailwind CSS
+sector:
+  - travel and hospitality
 ---
 
 An Alabama lodge with accommodation and group facilities.

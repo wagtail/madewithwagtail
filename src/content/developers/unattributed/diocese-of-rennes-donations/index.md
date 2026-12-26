@@ -6,6 +6,8 @@ site_url: https://don-rennes.catholique.fr/
 technologies:
 - Bootstrap
 - Vue.js
+sector:
+  - non-profit
 ---
 
 The donation site for the Catholic Diocese of Rennes.

@@ -3,6 +3,8 @@ title: Ostgut
 first_published_at: '2026-12-26T05:45:20.734496+00:00'
 latest_revision_created_at: '2026-12-26T05:45:20.734496+00:00'
 site_url: https://www.ostgut.berlin/
+sector:
+  - arts and culture
 ---
 
 A Berlin record label and its release catalogue.

@@ -6,6 +6,10 @@ site_url: https://luma-delikatessen.ch/de/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - food and agriculture
+site_type:
+  - e-commerce
 ---
 
 A Swiss online butcher shop offering meat, seafood, and other delicacies.

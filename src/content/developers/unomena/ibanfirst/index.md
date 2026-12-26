@@ -7,6 +7,10 @@ technologies:
 - Bootstrap
 - Next.js
 - React
+sector:
+  - finance
+site_type:
+  - product
 ---
 
 Cross-border payments and foreign exchange services for businesses.

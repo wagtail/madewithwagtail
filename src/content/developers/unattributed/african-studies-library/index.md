@@ -3,6 +3,8 @@ title: African Studies Library
 first_published_at: '2026-12-26T15:22:06.709343+00:00'
 latest_revision_created_at: '2026-12-26T15:22:06.709343+00:00'
 site_url: https://africanstudieslibrary.org/en/
+sector:
+  - science and research
 ---
 
 A discovery portal for African studies resources, research and news.

@@ -6,6 +6,10 @@ site_url: https://skolkovogolf.com/
 technologies:
 - Next.js
 - React
+sector:
+  - sport and leisure
+site_type:
+  - events
 ---
 
 Information about the course, facilities and events at Skolkovo Golf Club.

@@ -6,6 +6,11 @@ site_url: https://weetwatjeviert.nl/
 technologies:
 - Alpine.js
 - htmx
+sector:
+  - education
+  - arts and culture
+site_type:
+  - resource hub
 ---
 
 An educational website about religious and cultural celebrations by Museum Catharijneconvent.

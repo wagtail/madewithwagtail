@@ -6,6 +6,8 @@ site_url: https://remehaspaarprogramma.nl/nl/
 technologies:
 - Bootstrap
 - Tailwind CSS
+sector:
+  - industry
 ---
 
 A rewards programme for Remeha installers in the Netherlands.

@@ -6,6 +6,8 @@ site_url: https://rentaca.rs/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - travel and hospitality
 ---
 
 The website of a car rental service in Subotica, Serbia.

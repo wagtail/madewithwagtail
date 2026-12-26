@@ -6,6 +6,8 @@ site_url: https://www.takeform.net/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - professional services
 ---
 
 Signage, environmental graphics and wayfinding services.

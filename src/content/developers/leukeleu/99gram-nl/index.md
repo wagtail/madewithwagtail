@@ -6,6 +6,8 @@ site_url: https://www.99gram.nl/
 technologies:
 - Tailwind CSS
 - Vue.js
+sector:
+  - healthcare
 ---
 
 A Dutch platform offering anonymous support to young people concerned about eating or body image.

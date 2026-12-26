@@ -6,6 +6,10 @@ site_url: https://parentcap18.ca/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - healthcare
+site_type:
+  - resource hub
 ---
 
 A Québec resource supporting caregivers as young people with disabilities transition to adulthood.

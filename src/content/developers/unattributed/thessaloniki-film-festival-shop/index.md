@@ -6,6 +6,11 @@ site_url: https://shop.filmfestival.gr/
 technologies:
 - htmx
 - Tailwind CSS
+sector:
+  - arts and culture
+  - retail
+site_type:
+  - e-commerce
 ---
 
 Catalogues and merchandise from the Thessaloniki Film Festival.

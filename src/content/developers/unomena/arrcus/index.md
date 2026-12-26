@@ -6,6 +6,10 @@ site_url: https://arrcus.com/
 technologies:
 - Svelte
 - Tailwind CSS
+sector:
+  - technology
+site_type:
+  - product
 ---
 
 Enterprise networking software for data centres, cloud networks and service providers.

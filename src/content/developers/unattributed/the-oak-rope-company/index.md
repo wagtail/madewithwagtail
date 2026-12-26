@@ -6,6 +6,10 @@ site_url: https://theoakandropecompany.co.uk/
 technologies:
 - Nuxt
 - Vue.js
+sector:
+  - retail
+site_type:
+  - e-commerce
 ---
 
 A Kent workshop selling personalised oak gifts, homewares and garden furniture.

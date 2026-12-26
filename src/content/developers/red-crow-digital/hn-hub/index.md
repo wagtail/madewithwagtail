@@ -6,6 +6,10 @@ site_url: https://hnhub.com.au/dashboard/about/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - finance
+site_type:
+  - resource hub
 ---
 
 Holley Nethercote’s compliance platform for financial services, with training, resources and document tools.

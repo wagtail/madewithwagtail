@@ -6,6 +6,10 @@ site_url: https://beta.ncbi.nlm.nih.gov/
 technologies:
 - Next.js
 - React
+sector:
+  - science and research
+site_type:
+  - resource hub
 ---
 
 The public beta website of the National Center for Biotechnology Information.
