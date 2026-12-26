@@ -1,0 +1,8 @@
+---
+title: AVA VÖBB
+first_published_at: '2026-12-26T05:12:44.696772+00:00'
+latest_revision_created_at: '2026-12-26T05:12:44.696772+00:00'
+site_url: https://voebb.ava.watch/
+---
+
+A film streaming catalogue for the Berlin public library network.

@@ -11,3 +11,9 @@ capability:
 ---
 
 Sweden's official website for tourism and travel information.
+
+Language editions of the tourism website.
+
+- [Visit Sweden France](https://visitsweden.fr/)
+- [Visit Sweden Germany](https://visitsweden.de/)
+- [Visit Sweden Netherlands](https://visitsweden.nl/)

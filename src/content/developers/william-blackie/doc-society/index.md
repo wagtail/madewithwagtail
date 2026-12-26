@@ -1,0 +1,10 @@
+---
+title: Doc Society
+first_published_at: '2026-12-26T15:49:01.124744+00:00'
+latest_revision_created_at: '2026-12-26T15:49:01.124744+00:00'
+site_url: https://docsociety.org/
+technologies:
+- Bootstrap
+---
+
+Doc Society supports independent documentary filmmakers through funding, programmes, and resources.

@@ -1,0 +1,8 @@
+---
+title: SwissOptom
+first_published_at: '2026-12-26T09:32:59.649835+00:00'
+latest_revision_created_at: '2026-12-26T09:32:59.649835+00:00'
+site_url: https://www.swissoptom.ch/
+---
+
+A continuing education accreditation service for optometrists in Switzerland.

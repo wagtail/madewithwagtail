@@ -1,0 +1,8 @@
+---
+title: Áskell
+first_published_at: '2026-12-26T14:44:45.872399+00:00'
+latest_revision_created_at: '2026-12-26T14:44:45.872399+00:00'
+site_url: https://www.askell.is/
+---
+
+An Icelandic platform for recurring payments and subscriptions.

@@ -1,0 +1,8 @@
+---
+title: Búseti Axlarás
+first_published_at: '2026-12-25T23:52:38.631839+00:00'
+latest_revision_created_at: '2026-12-25T23:52:38.631839+00:00'
+site_url: https://axlaras.buseti.is/
+---
+
+Housing development information from Búseti.

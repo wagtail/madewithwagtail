@@ -1,0 +1,10 @@
+---
+title: Bertie County Center
+first_published_at: '2026-12-25T00:58:56.361007+00:00'
+latest_revision_created_at: '2026-12-25T00:58:56.361007+00:00'
+site_url: https://bertie.ces.ncsu.edu/
+technologies:
+- Tailwind CSS
+---
+
+Local programmes, events and advice from the Bertie County Center of North Carolina Cooperative Extension.

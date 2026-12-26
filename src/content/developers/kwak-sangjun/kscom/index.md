@@ -1,0 +1,10 @@
+---
+title: KSCOM
+first_published_at: '2026-12-25T02:32:42.483887+00:00'
+latest_revision_created_at: '2026-12-25T02:32:42.483887+00:00'
+site_url: https://kscom.or.kr/
+technologies:
+- Bootstrap
+---
+
+A Korean medical society website with member information, events, and educational resources.

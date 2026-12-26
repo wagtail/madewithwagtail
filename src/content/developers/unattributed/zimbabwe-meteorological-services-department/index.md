@@ -1,0 +1,8 @@
+---
+title: Zimbabwe Meteorological Services Department
+first_published_at: '2026-12-25T02:06:41.662448+00:00'
+latest_revision_created_at: '2026-12-25T02:06:41.662448+00:00'
+site_url: https://www.weatherzw.org.zw/
+---
+
+Weather forecasts, warnings, and climate information for Zimbabwe.

@@ -1,0 +1,8 @@
+---
+title: Meraki Beach
+first_published_at: '2026-12-26T12:03:50.652055+00:00'
+latest_revision_created_at: '2026-12-26T12:03:50.652055+00:00'
+site_url: https://www.merakibeach.com.br/
+---
+
+A beach restaurant and guesthouse in Brazil.

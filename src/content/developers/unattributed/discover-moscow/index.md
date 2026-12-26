@@ -1,0 +1,11 @@
+---
+title: Discover Moscow
+first_published_at: '2026-12-26T03:03:53.865394+00:00'
+latest_revision_created_at: '2026-12-26T03:03:53.865394+00:00'
+site_url: https://discover.moscow/
+technologies:
+- Next.js
+- React
+---
+
+An English-language visitor guide to Moscow, including places, events and itineraries.

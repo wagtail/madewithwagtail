@@ -1,0 +1,8 @@
+---
+title: The Josef and Anni Albers Foundation
+first_published_at: '2026-12-25T00:29:05.684349+00:00'
+latest_revision_created_at: '2026-12-25T00:29:05.684349+00:00'
+site_url: https://www.albersfoundation.org/
+---
+
+The foundation’s archive, exhibitions and publications on the work of Josef and Anni Albers.

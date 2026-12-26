@@ -1,0 +1,8 @@
+---
+title: Syracuse University Libraries
+first_published_at: '2026-12-25T07:23:48.040351+00:00'
+latest_revision_created_at: '2026-12-25T07:23:48.040351+00:00'
+site_url: https://library.syracuse.edu/
+---
+
+Library collections, research services and resources for the Syracuse University community.
