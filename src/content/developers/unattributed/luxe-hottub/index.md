@@ -10,6 +10,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - headless
 ---
 
 A Dutch hot tub and outdoor wellness retailer.

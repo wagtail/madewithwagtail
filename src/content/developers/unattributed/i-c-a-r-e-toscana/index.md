@@ -9,6 +9,8 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 A multilingual guide to accessing local health services in Tuscany.

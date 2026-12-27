@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - multisite
 ---
 
 Research and academic programs in applied physics and materials science at Caltech.

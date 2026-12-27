@@ -9,6 +9,8 @@ site_type:
   - product
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 A distributor of electronic components.

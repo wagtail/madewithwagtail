@@ -7,6 +7,9 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - events
+  - open source
 ---
 
 Weather forecasts and meteorological information for the Democratic Republic of the Congo.

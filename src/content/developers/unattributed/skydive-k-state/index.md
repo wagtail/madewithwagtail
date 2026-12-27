@@ -10,6 +10,8 @@ sector:
   - sport and leisure
 site_type:
   - events
+capability:
+  - headless
 ---
 
 A Kansas skydiving club with public training and event information.

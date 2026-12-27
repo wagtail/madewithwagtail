@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - donations
+  - events
 ---
 
 The Christchurch centre for music and the arts, with its programme, venue and booking information.

@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - multisite
 ---
 
 Research on the neural circuits underlying behavior.

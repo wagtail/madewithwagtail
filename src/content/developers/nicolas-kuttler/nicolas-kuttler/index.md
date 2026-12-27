@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - blog
+capability:
+  - multilingual
 ---
 
 A software and systems blog covering Python, Django, Linux and DevOps.

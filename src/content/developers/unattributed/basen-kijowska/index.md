@@ -7,6 +7,8 @@ sector:
   - sport and leisure
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 Information about a swimming pool and its programmes in Poland.

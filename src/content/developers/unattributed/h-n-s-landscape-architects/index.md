@@ -7,6 +7,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 A Dutch landscape architecture practice.

@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - headless
 ---
 
 Polish supplier of industrial automation, pneumatic and hydraulic components.

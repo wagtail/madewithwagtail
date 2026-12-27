@@ -10,6 +10,7 @@ sector:
 capability:
   - multilingual
   - booking
+  - personalization
 ---
 
 Website for the Ferry service between Texel and Den Helder in the north of the Netherlands. Provides useful information for tourists and frequent travellers. Ferry timetables are shown, partly based on realtime input by the traffic managers. The timetables are manageable in the CMS by a custom module.

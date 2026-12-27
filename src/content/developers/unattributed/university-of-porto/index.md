@@ -8,6 +8,8 @@ technologies:
 sector:
   - education
   - science and research
+capability:
+  - multilingual
 ---
 
 The institutional portal for the University of Porto, its programmes and research.

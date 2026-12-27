@@ -7,6 +7,10 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - events
+  - multilingual
+  - open source
 ---
 
 The 2026 PyCon China conference site publishes schedules, speaker information, and details for its host cities.

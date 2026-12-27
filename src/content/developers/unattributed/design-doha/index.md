@@ -9,6 +9,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
 ---
 
 A Qatar Museums biennial for design in the Middle East and North Africa.

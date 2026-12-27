@@ -8,6 +8,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 Slovenian national daily newspaper and online news portal.

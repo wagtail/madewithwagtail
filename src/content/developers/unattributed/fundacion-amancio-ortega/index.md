@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - non-profit
+capability:
+  - multilingual
 ---
 
 A Spanish foundation’s website covering its educational and social programmes.

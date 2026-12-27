@@ -11,6 +11,8 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+capability:
+  - headless
 ---
 
 GameQuarter is a Dutch-language gaming publication with news, reviews, features and interviews about video games.

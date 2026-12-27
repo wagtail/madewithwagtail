@@ -10,6 +10,8 @@ sector:
 site_type:
   - news
   - events
+capability:
+  - user accounts
 ---
 
 News, data and events covering real estate investment in Spain and Portugal.

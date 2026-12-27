@@ -10,6 +10,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - headless
 ---
 
 Software development studio portfolio and information about its services.

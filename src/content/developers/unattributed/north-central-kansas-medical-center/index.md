@@ -7,6 +7,8 @@ sector:
   - healthcare
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 A hospital in Concordia, Kansas.

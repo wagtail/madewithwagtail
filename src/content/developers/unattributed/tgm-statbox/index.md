@@ -10,6 +10,8 @@ site_type:
   - reports
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 Published survey results and market research charts.

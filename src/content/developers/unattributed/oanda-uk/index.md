@@ -9,6 +9,8 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 OANDA’s UK site provides trading platform information, market analysis and educational resources.

@@ -8,6 +8,7 @@ sector:
   - travel and hospitality
 capability:
 - booking
+- events
 site_type:
   - events
 ---

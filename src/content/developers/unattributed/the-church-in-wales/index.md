@@ -9,6 +9,8 @@ technologies:
 - React
 sector:
   - non-profit
+capability:
+  - multilingual
 ---
 
 The national website of the Anglican Church in Wales.

@@ -9,6 +9,8 @@ site_type:
   - blog
 technologies:
   - Bootstrap
+capability:
+  - open source
 ---
 
 The personal homepage and blog of Jochen and Katharina Wersdörfer.

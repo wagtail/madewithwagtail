@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 site_type:
   - news
+capability:
+  - events
 ---
 
 An Indian community and publication for women.

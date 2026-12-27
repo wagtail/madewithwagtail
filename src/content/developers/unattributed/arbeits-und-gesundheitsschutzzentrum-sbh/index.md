@@ -8,6 +8,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 An occupational health and safety service website in Germany.

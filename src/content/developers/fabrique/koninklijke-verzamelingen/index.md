@@ -10,6 +10,10 @@ technologies:
 - React
 sector:
   - arts and culture
+capability:
+  - headless
+  - collections
+  - events
 ---
 
 The archives, library and art collections of the Dutch Royal House.

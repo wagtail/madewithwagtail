@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 Open-source platform for public participation and collaborative decision-making.

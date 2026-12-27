@@ -9,6 +9,8 @@ site_type:
   - product
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 Appar presents its voice assistant and AI automation services for businesses.

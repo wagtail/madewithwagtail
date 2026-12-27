@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - industry
+capability:
+  - headless
 ---
 
 The corporate website of the Bangladeshi Transcom group.

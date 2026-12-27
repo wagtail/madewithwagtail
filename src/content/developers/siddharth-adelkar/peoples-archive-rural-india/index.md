@@ -9,6 +9,9 @@ sector:
   - education
   - non-profit
   - food and agriculture
+capability:
+  - multilingual
+  - open source
 ---
 
 People's Archive of Rural India is a journalism platform, a digital textbook and living journal of the Indian countryside. At PARI you will find the stories of the everyday lives of everyday people of India.

@@ -10,6 +10,9 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - headless
+  - multilingual
 ---
 
 The public website of the MAP Group architecture practice.

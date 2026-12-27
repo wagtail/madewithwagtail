@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Research interests, preprints and publications from mathematician Dylan King.

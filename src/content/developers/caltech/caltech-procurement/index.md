@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
+  - multisite
 ---
 
 Purchasing, supplier, and payment resources at Caltech.

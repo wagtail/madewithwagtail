@@ -8,6 +8,8 @@ sector:
   - energy and environment
 capability:
 - multisite
+- events
+- collections
 technologies:
 - Alpine.js
 ---

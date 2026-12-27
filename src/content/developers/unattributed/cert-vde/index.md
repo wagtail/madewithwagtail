@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 The VDE’s industrial cybersecurity coordination and advisory service.

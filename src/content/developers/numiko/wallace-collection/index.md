@@ -9,6 +9,9 @@ sector:
   - arts and culture
 capability:
   - booking
+  - collections
+  - events
+  - donations
 ---
 
 The Wallace Collection is a national museum which displays the wonderful works of art collected in the eighteenth and nineteenth centuries by the first four Marquesses of Hertford and Sir Richard Wallace, the son of the 4th Marquess. It was bequeathed to the British nation by Sir Richard's widow, Lady Wallace, in 1897.

@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - education
+capability:
+  - multilingual
 ---
 
 Degree programmes and university information in Portugal.

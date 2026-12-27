@@ -10,6 +10,9 @@ technologies:
 - Vue.js
 sector:
   - science and research
+capability:
+  - collections
+  - open source
 ---
 
 A research project and digital resources for the study of late medieval material culture.

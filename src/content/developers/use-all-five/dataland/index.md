@@ -8,6 +8,10 @@ technologies:
 - React
 sector:
   - arts and culture
+capability:
+  - headless
+  - personalization
+  - AI
 ---
 
 The website for Dataland, an immersive museum in Los Angeles featuring artworks generated from data.

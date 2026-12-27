@@ -7,6 +7,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The Caltech laboratory describes its research into neural computation and sensory systems.

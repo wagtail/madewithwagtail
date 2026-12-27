@@ -9,6 +9,8 @@ technologies:
 - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 CARE International UK shares humanitarian programmes, appeals and ways to support its work.

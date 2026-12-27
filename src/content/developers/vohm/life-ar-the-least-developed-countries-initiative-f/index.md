@@ -14,6 +14,7 @@ sector:
   - non-profit
 capability:
   - multilingual
+  - events
 ---
 
 The Least Developed Countries (LDC) Initiative for Effective Adaptation and Resilience (LIFE-AR) aims to enhance climate resilience by promoting a shift in how climate responses are prioritised, financed, coordinated and evaluated.

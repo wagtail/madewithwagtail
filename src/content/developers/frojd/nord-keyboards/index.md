@@ -8,6 +8,7 @@ sector:
   - arts and culture
 capability:
 - headless
+- collections
 technologies:
 - Next.js
 - React

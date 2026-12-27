@@ -8,6 +8,9 @@ sector:
   - non-profit
 capability:
   - headless
+  - collections
+  - user accounts
+  - open source
 site_type:
   - resource hub
 ---

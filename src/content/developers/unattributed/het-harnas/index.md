@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - retail
+capability:
+  - user accounts
 ---
 
 A jeweller and watch retailer in Apeldoorn, the Netherlands.

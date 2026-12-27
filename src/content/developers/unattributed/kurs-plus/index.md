@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - user accounts
 ---
 
 The public website of kurs plus in Germany.

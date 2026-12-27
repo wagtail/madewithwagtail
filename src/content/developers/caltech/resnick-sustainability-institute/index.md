@@ -9,6 +9,8 @@ sector:
   - science and research
   - education
   - energy and environment
+capability:
+  - events
 ---
 
 Sustainability research, education, and programs at Caltech.

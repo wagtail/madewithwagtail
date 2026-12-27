@@ -7,6 +7,9 @@ technologies:
   - Bootstrap
 sector:
   - industry
+capability:
+  - multilingual
+  - collections
 ---
 
 The project website for Onni Group’s mixed-use development in Burnaby, British Columbia.

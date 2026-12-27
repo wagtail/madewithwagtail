@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 Dutch online shop for wood pellets and related fuels.

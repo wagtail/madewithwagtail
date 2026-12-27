@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 The Ronald McDonald Business Breakfast is a monthly networking event for businesses and institutions in and around Arnhem, the Netherlands. The meetings aim to maintain business contacts and support the Ronald McDonald house in Arnhem.

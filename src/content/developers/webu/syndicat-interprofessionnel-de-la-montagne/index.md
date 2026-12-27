@@ -10,6 +10,8 @@ sector:
 technologies:
 - Alpine.js
 - Tailwind CSS
+capability:
+  - user accounts
 ---
 
 The Syndicat Interprofessionnel de la Montagne's member area, redesigned as a platform serving mountain professionals.

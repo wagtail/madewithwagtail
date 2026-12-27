@@ -10,6 +10,8 @@ sector:
   - non-profit
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 Projects, publications and advocacy from a Slovenian civic technology organisation.

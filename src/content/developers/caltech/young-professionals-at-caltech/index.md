@@ -9,6 +9,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The Caltech community group shares its activities and opportunities for young professionals.

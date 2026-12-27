@@ -10,6 +10,9 @@ technologies:
 - Vue.js
 sector:
   - sport and leisure
+capability:
+  - headless
+  - multilingual
 ---
 
 A vehicle subscription service in Mallorca and Menorca.

@@ -10,6 +10,8 @@ site_type:
   - news
 capability:
 - headless
+- multilingual
+- user accounts
 technologies:
 - Nuxt
 - Tailwind CSS

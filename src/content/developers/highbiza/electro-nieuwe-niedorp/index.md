@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - retail
+capability:
+  - user accounts
 ---
 
 Electronics and household appliances from a Dutch retailer.

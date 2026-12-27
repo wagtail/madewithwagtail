@@ -8,6 +8,9 @@ technologies:
 - React
 sector:
   - healthcare
+capability:
+  - headless
+  - collections
 ---
 
 Organisational information, publications and news from Ireland’s Health Service Executive.

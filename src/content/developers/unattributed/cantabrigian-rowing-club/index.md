@@ -10,6 +10,8 @@ sector:
   - sport and leisure
 site_type:
   - events
+capability:
+  - user accounts
 ---
 
 Club news, squads and rowing events in Cambridge.

@@ -10,6 +10,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 CovalentCareers provides career development resources for healthcare professionals.

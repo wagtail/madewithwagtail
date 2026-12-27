@@ -10,6 +10,8 @@ sector:
   - energy and environment
 capability:
 - multisite
+- design system
+- content workflows
 ---
 
 The Vallei and Veluwe water authority shares information about water management, current projects and public services.

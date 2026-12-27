@@ -11,6 +11,8 @@ technologies:
 - React
 sector:
   - non-profit
+capability:
+  - headless
 ---
 
 Information for residents and prospective tenants from the Abri housing association in southern England.

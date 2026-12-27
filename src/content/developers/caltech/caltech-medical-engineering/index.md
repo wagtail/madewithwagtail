@@ -8,6 +8,9 @@ technologies:
 sector:
   - education
   - science and research
+capability:
+  - events
+  - multisite
 ---
 
 Research and education from the Andrew and Peggy Cherng Department of Medical Engineering.

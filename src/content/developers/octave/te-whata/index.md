@@ -8,6 +8,8 @@ sector:
   - science and research
 site_type:
   - reports
+capability:
+  - user accounts
 ---
 
 Te Whata is an iwi-led platform for exploring census and other data about Māori communities.

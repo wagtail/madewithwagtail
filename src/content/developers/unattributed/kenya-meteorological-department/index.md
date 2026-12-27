@@ -7,6 +7,10 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - collections
+  - events
+  - open source
 ---
 
 Weather forecasts, warnings, and climate information for Kenya.

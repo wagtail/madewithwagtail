@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - multisite
 ---
 
 Caltech’s brain imaging facility, with information on research infrastructure and access.

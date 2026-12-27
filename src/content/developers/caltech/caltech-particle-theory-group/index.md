@@ -9,6 +9,9 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - events
+  - multisite
 ---
 
 Research, seminars and people in theoretical particle physics at Caltech.

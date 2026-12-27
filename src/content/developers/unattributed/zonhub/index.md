@@ -13,6 +13,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 A Dutch platform for financing renewable energy projects.

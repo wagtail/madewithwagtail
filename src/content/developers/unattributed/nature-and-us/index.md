@@ -9,6 +9,8 @@ sector:
   - energy and environment
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 A national conversation led by Natural Resources Wales about the future of the Welsh natural environment.

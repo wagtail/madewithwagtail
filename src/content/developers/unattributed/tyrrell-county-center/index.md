@@ -10,6 +10,8 @@ technologies:
 sector:
   - education
   - food and agriculture
+capability:
+  - donations
 ---
 
 N.C. Cooperative Extension’s Tyrrell County Center offers local programs and agricultural resources.

@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - retail
+capability:
+  - user accounts
 ---
 
 The website of a Dutch jeweller.

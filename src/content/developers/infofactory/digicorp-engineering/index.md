@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Civil engineering software and services from Digicorp.

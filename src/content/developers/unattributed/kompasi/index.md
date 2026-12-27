@@ -10,6 +10,8 @@ technologies:
   - React
 sector:
   - non-profit
+capability:
+  - user accounts
 ---
 
 A public directory of support services for refugees, asylum seekers and migrants in the United Kingdom.

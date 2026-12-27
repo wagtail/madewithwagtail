@@ -10,6 +10,9 @@ sector:
   - education
 site_type:
   - documentation
+capability:
+  - headless
+  - content workflows
 ---
 
 Curriculum, professional learning and resources for educators from the nonprofit EL Education.

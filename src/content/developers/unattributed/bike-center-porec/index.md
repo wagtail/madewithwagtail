@@ -8,6 +8,9 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
+  - multilingual
 ---
 
 Cycle hire and visitor information in Poreč, Croatia.

@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - documentation
+capability:
+  - headless
 ---
 
 Dutch technical knowledge and guidance for the built environment.

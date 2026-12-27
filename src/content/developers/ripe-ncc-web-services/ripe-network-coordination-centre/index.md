@@ -9,6 +9,10 @@ sector:
   - technology
 site_type:
   - resource hub
+capability:
+  - events
+  - user accounts
+  - single sign-on
 ---
 
 Internet number registry services, technical resources and community information for the RIPE region.

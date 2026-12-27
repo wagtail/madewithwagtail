@@ -10,6 +10,8 @@ technologies:
 sector:
   - science and research
   - education
+capability:
+  - multisite
 ---
 
 Research and teaching information from Caltech economist Kota Saito.

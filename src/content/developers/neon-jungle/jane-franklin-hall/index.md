@@ -12,6 +12,8 @@ site_type:
   - documentation
 capability:
   - booking
+  - donations
+  - user accounts
 ---
 
 Jane Franklin Hall is a residential college for students studying at the University of Tasmania. They are the premier college experience in Hobart, and produce the future leaders, innovators and thinkers of society.

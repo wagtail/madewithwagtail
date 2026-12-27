@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - news
+capability:
+  - multilingual
 ---
 
 The online edition of a Christian magazine.

@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 The City of Helsinki tracks the progress of its environmental plans, including city biodiversity and litter prevention.

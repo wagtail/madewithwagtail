@@ -10,6 +10,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 The online shop of Dutch supplier Tripa, offering materials and equipment for signage and large-format printing.

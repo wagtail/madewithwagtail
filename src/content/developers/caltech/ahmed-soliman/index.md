@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The researcher’s Caltech profile covers observational cosmology, instrumentation and his work on the BICEP Array telescope.

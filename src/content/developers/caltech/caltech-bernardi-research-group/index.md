@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Research, publications and team information from Marco Bernardi’s group at Caltech, which studies how quantum interactions shape material properties.

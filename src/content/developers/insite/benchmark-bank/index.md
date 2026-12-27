@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - news
+capability:
+  - user accounts
 ---
 
 Benchmark Bank’s site presents personal and business banking services, local branches and community news for customers in Texas.

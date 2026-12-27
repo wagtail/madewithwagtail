@@ -9,6 +9,8 @@ site_type:
   - product
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 The product website for LightWave 3D modelling, animation and rendering software.

@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - education
+capability:
+  - events
 ---
 
 The official website of Queen Margaret College in Wellington, New Zealand.

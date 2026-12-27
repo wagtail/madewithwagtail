@@ -6,6 +6,8 @@ site_url: https://wanzeller.com/
 sector:
   - finance
   - technology
+capability:
+  - multilingual
 ---
 
 A Portuguese group of services and projects in finance and technology.

@@ -11,6 +11,8 @@ technologies:
   - Vue.js
 sector:
   - professional services
+capability:
+  - headless
 ---
 
 Custom Software Agency from Switzerland.

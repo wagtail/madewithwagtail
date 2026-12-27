@@ -9,6 +9,10 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
+  - user accounts
+  - multisite
 ---
 
 The public website for Putoline.

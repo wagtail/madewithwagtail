@@ -10,6 +10,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - events
 ---
 
 RoboJob’s US site introduces CNC automation systems and services for North American manufacturers.

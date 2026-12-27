@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 Programmes and resources recognising local governance initiatives in the Philippines.

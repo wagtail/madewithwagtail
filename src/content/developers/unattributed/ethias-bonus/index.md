@@ -8,6 +8,8 @@ technologies:
 - Tailwind CSS
 sector:
   - finance
+capability:
+  - user accounts
 ---
 
 An offers and benefits programme for Ethias customers in Belgium.

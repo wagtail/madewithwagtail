@@ -9,6 +9,9 @@ technologies:
 sector:
   - professional services
   - technology
+capability:
+  - headless
+  - events
 ---
 
 A data and analytics consultancy.

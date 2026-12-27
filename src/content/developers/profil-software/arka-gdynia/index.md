@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 The official website of the Polish football club, with club news, fixtures and team information.

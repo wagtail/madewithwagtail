@@ -10,6 +10,9 @@ technologies:
 - React
 sector:
   - travel and hospitality
+capability:
+  - headless
+  - multilingual
 ---
 
 A shuttle service serving cruise passengers in Zeebrugge.

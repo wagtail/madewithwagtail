@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - travel and hospitality
+capability:
+  - user accounts
 ---
 
 Ein Portal für Monteurzimmer und andere Unterkünfte auf Zeit in Deutschland.

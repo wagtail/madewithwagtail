@@ -7,6 +7,8 @@ sector:
   - professional services
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 The website presents a residential development in Limassol and describes its properties and shared amenities.

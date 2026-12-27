@@ -8,6 +8,8 @@ sector:
   - science and research
 site_type:
   - events
+capability:
+  - collections
 ---
 
 CVAR in Nicosia presents the Costas and Rita Severis collections, research library and cultural events.

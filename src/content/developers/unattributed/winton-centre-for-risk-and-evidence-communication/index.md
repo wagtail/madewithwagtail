@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 Research and resources about communicating risk and quantitative evidence.

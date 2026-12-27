@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 A sustainability strategy and communications agency.

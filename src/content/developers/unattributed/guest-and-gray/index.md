@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - arts and culture
+capability:
+  - collections
 ---
 
 A specialist dealer in Chinese porcelain and Asian art.

@@ -11,6 +11,8 @@ sector:
 site_type:
   - news
   - blog
+capability:
+  - events
 ---
 
 Eucrim is an online platform that serves as a Europe-wide forum for European criminal law and intends to encourage discussion among both practitioners and academics.

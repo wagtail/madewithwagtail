@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Resources, programmes and events from Extension Gardening, part of NC State Extension.

@@ -10,6 +10,8 @@ technologies:
   - React
 sector:
   - retail
+capability:
+  - headless
 ---
 
 Orami is the only parenting platform in Indonesia that enables the combination of Commerce, Content, and Community in one consolidated ecosystem.

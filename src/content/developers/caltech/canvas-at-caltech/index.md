@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - documentation
+capability:
+  - multisite
 ---
 
 Caltech’s public guides and resources for using the Canvas learning management system.

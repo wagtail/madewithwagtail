@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 Conference website for the 2025 PyCon China event. The [source project](https://github.com/PyConChina/PyConChina2025/blob/main/pyproject.toml) uses Wagtail to manage the content and Wagtail Bakery to publish the site.

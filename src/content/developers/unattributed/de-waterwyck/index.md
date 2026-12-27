@@ -10,6 +10,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 Swimming and sports facilities in Steenwijk, the Netherlands.

@@ -8,6 +8,9 @@ site_url: https://www.rnib.org.uk/
 sector:
   - non-profit
   - healthcare
+capability:
+  - donations
+  - multilingual
 ---
 
 RNIB publishes advice and information for people with sight loss and explains how to access its services.

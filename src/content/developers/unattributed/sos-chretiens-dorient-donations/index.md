@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 The donation site for the French charity SOS Chrétiens d’Orient.

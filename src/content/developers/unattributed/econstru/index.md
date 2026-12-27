@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 An Indian lighting sourcing and procurement platform.

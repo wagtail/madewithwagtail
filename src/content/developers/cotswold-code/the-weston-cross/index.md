@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - travel and hospitality
+capability:
+  - events
 ---
 
 A pub and restaurant in Weston under Penyard, Herefordshire.

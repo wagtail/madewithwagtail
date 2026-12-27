@@ -7,6 +7,8 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 Health information and public healthcare services for people in Ireland.

@@ -8,6 +8,8 @@ technologies:
 - htmx
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 Nexumina presents its services for companies and nonprofit projects in Switzerland and internationally.

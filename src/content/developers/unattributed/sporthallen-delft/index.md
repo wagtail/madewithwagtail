@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - sport and leisure
+capability:
+  - headless
 ---
 
 Public information and bookings for sports halls in Delft.

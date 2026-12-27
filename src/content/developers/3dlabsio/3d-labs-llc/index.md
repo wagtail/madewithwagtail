@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - industry
+capability:
+  - user accounts
 ---
 
 Cost effective high-temperature additive manufacturing solutions for business.

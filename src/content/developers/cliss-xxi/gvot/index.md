@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - open source
 ---
 
 GvoT is an open-source online voting tool for associations, with information about features and deployment.

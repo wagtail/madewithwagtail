@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - reports
+capability:
+  - multilingual
 ---
 
 Google’s annual review of topics and moments that shaped search.

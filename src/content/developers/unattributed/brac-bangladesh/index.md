@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - non-profit
+capability:
+  - multilingual
 ---
 
 The Bangladesh site of BRAC, covering its development programmes and social enterprises.

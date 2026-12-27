@@ -9,6 +9,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Global product and husbandry information for ISA laying hens.

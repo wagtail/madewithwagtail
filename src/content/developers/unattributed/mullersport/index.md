@@ -9,6 +9,8 @@ sector:
   - healthcare
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 Een webwinkel voor chiropractische en medische benodigdheden.

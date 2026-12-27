@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - healthcare
+capability:
+  - collections
 ---
 
 A pharmacist-curated reference for finding clinical guidelines by specialty and topic.

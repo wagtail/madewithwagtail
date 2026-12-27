@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multilingual
+  - user accounts
 ---
 
 Information and resources for University of Porto staff on balancing work and personal life.

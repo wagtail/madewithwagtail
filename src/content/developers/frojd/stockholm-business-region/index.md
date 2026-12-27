@@ -9,6 +9,8 @@ sector:
 technologies:
 - Next.js
 - React
+capability:
+  - headless
 ---
 
 Stockholm Business Region introduces investors and businesses to opportunities in the Stockholm region, with information on local industries, business services and how to establish a company.

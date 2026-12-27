@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Transus presents its electronic data interchange platform for exchanging orders, invoices, and other business documents.

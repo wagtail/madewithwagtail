@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - science and research
+capability:
+  - headless
 ---
 
 The public website of a university engineering centre in Saint Petersburg.

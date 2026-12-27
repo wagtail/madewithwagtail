@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s website for the De Logi research grants, with programme information and award announcements.

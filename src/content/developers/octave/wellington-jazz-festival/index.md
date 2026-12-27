@@ -9,6 +9,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
+  - multisite
 ---
 
 Wellington’s jazz festival publishes its programme, ticket information and artist profiles.

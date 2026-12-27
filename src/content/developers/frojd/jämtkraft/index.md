@@ -11,6 +11,8 @@ sector:
   - industry
 capability:
   - multilingual
+  - headless
+  - user accounts
 ---
 
 Jämtkraft is a local power company in the north of Sweden. Jämtkraft has produced power from renewable sources since it was founded in 1889.

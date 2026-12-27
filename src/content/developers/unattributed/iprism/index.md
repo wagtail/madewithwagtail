@@ -10,6 +10,9 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - user accounts
 ---
 
 An underwriting agency and trading platform for insurance brokers.

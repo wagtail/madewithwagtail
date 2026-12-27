@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Visit day programme, videos and faculty introductions for prospective Caltech graduate students in mechanical and civil engineering.

@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 A website offering modern house designs and floor plans.

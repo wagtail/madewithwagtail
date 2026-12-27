@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - donations
 ---
 
 Resources, programmes and events from Extension Master Gardener Volunteers, part of NC State Extension.

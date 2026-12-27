@@ -9,6 +9,8 @@ site_type:
   - product
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 Information about GIR’s fuel management products and services.

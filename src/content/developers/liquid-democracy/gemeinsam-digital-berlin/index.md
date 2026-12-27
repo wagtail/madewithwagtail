@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Berlin’s digital strategy, participation resources, and information on city projects.

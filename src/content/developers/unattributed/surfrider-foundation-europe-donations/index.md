@@ -9,6 +9,8 @@ technologies:
 sector:
   - non-profit
   - energy and environment
+capability:
+  - multilingual
 ---
 
 A donation site supporting Surfrider Foundation Europe’s ocean and coastline conservation work.

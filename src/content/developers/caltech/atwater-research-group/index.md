@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - events
+  - multisite
 ---
 
 Caltech research on nanophotonics, solar energy, and related materials.

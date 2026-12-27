@@ -7,6 +7,8 @@ technologies:
   - Alpine.js
 sector:
   - sport and leisure
+capability:
+  - events
 ---
 
 The Stadiums Tasmania website serves as a home for the corporate governance and operational activities for all of the stadiums in Tasmania.

@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - travel and hospitality
+capability:
+  - events
 ---
 
 An event venue in Manhattan.

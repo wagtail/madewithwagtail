@@ -9,6 +9,8 @@ sector:
   - science and research
 site_type:
   - blog
+capability:
+  - events
 ---
 
 Years of working with the University of Tasmania across many digital assets culminated in a bold and daring redesign of their homepage. Focused on establishing the strong UTAS brand, we worked closely with the University’s marketing team to navigate the politics of such a dramatic change – producing something engaging, confident, and remarkably effective.

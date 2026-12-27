@@ -11,6 +11,8 @@ site_type:
   - events
 technologies:
 - Bootstrap
+capability:
+  - events
 ---
 
 Kickstart Kids teaches character and life skills through school-based karate programmes in Texas. The site covers programmes, events and ways to support the nonprofit.

@@ -9,6 +9,8 @@ sector:
   - science and research
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 An international research partnership using earth observation and data science to address climate and sustainability challenges.

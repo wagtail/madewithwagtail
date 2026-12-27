@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - documentation
+capability:
+  - multisite
 ---
 
 Financial policies, administrative resources, and payment information for Caltech.

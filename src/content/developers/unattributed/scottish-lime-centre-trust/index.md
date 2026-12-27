@@ -7,6 +7,8 @@ sector:
   - non-profit
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 A Scottish building conservation and traditional skills training charity.

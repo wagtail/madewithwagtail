@@ -7,6 +7,10 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - collections
+  - events
+  - donations
 ---
 
 AGSA publishes exhibitions, events and resources and lets visitors explore the gallery’s collection online.

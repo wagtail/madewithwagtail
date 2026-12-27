@@ -10,6 +10,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - collections
 ---
 
 An interactive resource documenting South Asian people, places and networks in Britain from the 1830s to the present.

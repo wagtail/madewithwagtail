@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - collections
 ---
 
 Water resources, river monitoring, and hydrological information for Burkina Faso.

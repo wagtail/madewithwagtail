@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Employment and workplace resources for Caltech staff.

@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - collections
 ---
 
 Furniture collections and product information from Stone & Leigh.

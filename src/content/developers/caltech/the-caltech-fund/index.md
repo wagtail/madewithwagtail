@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s annual giving site explains how alumni, parents, and other supporters can contribute to the institute.

@@ -9,6 +9,9 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
+  - user accounts
 ---
 
 Lightweight box bodies for commercial vehicles.

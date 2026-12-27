@@ -11,6 +11,9 @@ sector:
   - finance
 site_type:
   - reports
+capability:
+  - headless
+  - donations
 ---
 
 Venture philanthropy, impact reporting and social enterprise support across the Arab region.

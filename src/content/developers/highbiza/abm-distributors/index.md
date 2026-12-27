@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 The public website for ABM Distributors.

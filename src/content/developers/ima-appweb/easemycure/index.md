@@ -10,6 +10,8 @@ technologies:
 - React
 sector:
   - healthcare
+capability:
+  - headless
 ---
 
 A healthcare directory and patient coordination service for people seeking treatment abroad.

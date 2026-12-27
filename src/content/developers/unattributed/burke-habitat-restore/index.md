@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 A Habitat for Humanity affiliate providing housing programmes and operating a ReStore in Burke County, North Carolina.

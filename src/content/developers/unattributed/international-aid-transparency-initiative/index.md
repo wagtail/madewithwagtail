@@ -7,6 +7,8 @@ sector:
   - non-profit
 site_type:
   - documentation
+capability:
+  - open source
 ---
 
 Guidance, standards and resources for publishing international development and humanitarian data.

@@ -13,6 +13,7 @@ capability:
   - headless
   - multilingual
   - multisite
+  - events
 technologies:
   - Bootstrap
 ---

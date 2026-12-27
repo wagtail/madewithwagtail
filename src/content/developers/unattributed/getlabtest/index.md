@@ -10,6 +10,8 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 A platform for finding and booking laboratory tests.

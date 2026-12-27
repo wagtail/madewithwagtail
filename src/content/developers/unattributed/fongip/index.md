@@ -9,6 +9,8 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 Senegal’s priority investment guarantee fund and its financing programmes.

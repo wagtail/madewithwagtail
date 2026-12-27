@@ -10,6 +10,9 @@ sector:
 site_type:
   - portfolio
   - events
+capability:
+  - multisite
+  - design system
 ---
 
 Producing organisation for a portfolio of arts festivals and events in Wellington.

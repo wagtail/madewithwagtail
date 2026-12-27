@@ -9,6 +9,9 @@ technologies:
   - Bootstrap
 sector:
   - non-profit
+capability:
+  - collections
+  - events
 ---
 
 Trade Association Membership Management Platform. Two way integration to Microsoft Dynamics for Memberships, Events, SSO, List Management which then enables custom Newsletter functionality via AWS.

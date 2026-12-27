@@ -8,6 +8,8 @@ technologies:
   - Tailwind CSS
 sector:
   - professional services
+capability:
+  - events
 ---
 
 An Australian service connecting businesses with marketing professionals.

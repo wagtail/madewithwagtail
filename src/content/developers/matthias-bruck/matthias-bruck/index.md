@@ -10,6 +10,8 @@ site_type:
   - portfolio
 technologies:
 - Bootstrap
+capability:
+  - multilingual
 ---
 
 Matthias Brück presents his freelance Django and Wagtail development services and portfolio.

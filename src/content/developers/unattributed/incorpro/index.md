@@ -8,6 +8,8 @@ sector:
 technologies:
   - Bootstrap
   - htmx
+capability:
+  - user accounts
 ---
 
 The public site of an Irish accounting and company formation firm.

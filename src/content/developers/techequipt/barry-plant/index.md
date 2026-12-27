@@ -10,6 +10,10 @@ sector:
 technologies:
 - Next.js
 - React
+capability:
+  - headless
+  - user accounts
+  - collections
 ---
 
 Barry Plant’s website lists properties for sale and rent across its agency network. It also offers property appraisals and information for buyers, sellers and landlords.

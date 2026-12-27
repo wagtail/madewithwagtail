@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - collections
 ---
 
 A Corpus Christi flooring and home interiors showroom with design and installation services.

@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - travel and hospitality
+capability:
+  - headless
 ---
 
 A restaurant in Summit, New Jersey.

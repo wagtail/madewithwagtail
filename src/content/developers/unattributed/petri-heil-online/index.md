@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 Software for fishing clubs to manage members, club activities, and their public website.

@@ -11,6 +11,8 @@ technologies:
 - Tailwind CSS
 site_type:
   - blog
+capability:
+  - multilingual
 ---
 
 SoftQuantum’s studio site presents its software engineering practice and publishes articles on application development and hosting.

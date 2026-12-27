@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - user accounts
+  - multilingual
 ---
 
 The cultural programme for Timișoara as European Capital of Culture.

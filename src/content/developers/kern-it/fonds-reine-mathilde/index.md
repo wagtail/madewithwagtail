@@ -8,6 +8,9 @@ sector:
   - education
 technologies:
 - Tailwind CSS
+capability:
+  - donations
+  - multilingual
 ---
 
 Fonds Reine Mathilde supports projects for children and young people in Belgium and publishes information about its grants and calls for projects.

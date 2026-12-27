@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - multisite
 ---
 
 Research on emotion and social cognition at Caltech.

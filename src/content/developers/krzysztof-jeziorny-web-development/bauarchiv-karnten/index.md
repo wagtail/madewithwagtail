@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - arts and culture
+capability:
+  - collections
 ---
 
 Presenting the archived collections of works by architects from Carinthia, Austria.

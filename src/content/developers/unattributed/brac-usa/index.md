@@ -7,6 +7,8 @@ technologies:
 - React
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 The US affiliate of BRAC, supporting international development programmes.

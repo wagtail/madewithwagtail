@@ -10,6 +10,8 @@ sector:
   - arts and culture
 site_type:
   - portfolio
+capability:
+  - headless
 ---
 
 Uniplan presents its brand experience projects and event, design and production services.

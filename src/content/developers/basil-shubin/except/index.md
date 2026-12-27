@@ -9,6 +9,8 @@ sector:
 site_type:
   - portfolio
   - reports
+capability:
+  - multilingual
 ---
 
 Except presents its systemic strategy, design and sustainability work, including projects, publications and services.

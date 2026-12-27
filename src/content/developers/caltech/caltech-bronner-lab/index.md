@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - multisite
 ---
 
 Research on neural crest cells and vertebrate development at Caltech.

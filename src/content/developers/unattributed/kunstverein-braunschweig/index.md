@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - arts and culture
+capability:
+  - multilingual
 ---
 
 A contemporary art association and exhibition venue in Braunschweig, Germany.

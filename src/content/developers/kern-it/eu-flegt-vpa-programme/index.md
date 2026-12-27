@@ -9,6 +9,8 @@ sector:
   - government
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 European Union programme supporting legal timber trade and forest governance.

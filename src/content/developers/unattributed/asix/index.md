@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A German-language management software product website.

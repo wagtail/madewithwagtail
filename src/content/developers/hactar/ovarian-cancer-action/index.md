@@ -11,6 +11,8 @@ sector:
   - science and research
   - non-profit
   - healthcare
+capability:
+  - donations
 ---
 
 Ovarian Cancer Action had a website that had served them well for three years, but an antiquated CMS and disconnected styleguide meant they were firefighting content and an ever growing IA, when they would have preferred to be focussing on driving engagement and working on powerful content.

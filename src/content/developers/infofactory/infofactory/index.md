@@ -10,6 +10,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 InfoFactory presents its software, design and research services and case studies.

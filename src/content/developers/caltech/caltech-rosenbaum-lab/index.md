@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Low-temperature physics research from the Rosenbaum Lab at Caltech.

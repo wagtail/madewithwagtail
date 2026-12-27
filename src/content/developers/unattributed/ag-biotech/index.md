@@ -9,6 +9,8 @@ sector:
   - food and agriculture
 site_type:
   - documentation
+capability:
+  - events
 ---
 
 Information and resources from NC State Extension on ag biotech.

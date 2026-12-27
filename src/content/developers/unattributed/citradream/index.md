@@ -8,6 +8,8 @@ technologies:
   - Tailwind CSS
 sector:
   - travel and hospitality
+capability:
+  - multilingual
 ---
 
 An Indonesian hotel brand and visitor information site.

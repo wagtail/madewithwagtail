@@ -7,6 +7,8 @@ sector:
   - finance
 technologies:
   - Alpine.js
+capability:
+  - multilingual
 ---
 
 The industry association for financial technology in Azerbaijan.

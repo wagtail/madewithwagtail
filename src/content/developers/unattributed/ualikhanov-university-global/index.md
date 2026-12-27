@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - multilingual
 ---
 
 International cooperation, partnerships and academic mobility at Ualikhanov University.

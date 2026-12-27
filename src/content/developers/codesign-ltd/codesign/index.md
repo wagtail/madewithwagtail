@@ -11,6 +11,8 @@ sector:
   - technology
 site_type:
   - portfolio
+capability:
+  - headless
 ---
 
 COdesign presents its branding, digital design and web development projects.

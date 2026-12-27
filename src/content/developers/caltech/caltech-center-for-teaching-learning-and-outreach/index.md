@@ -9,6 +9,9 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - events
+  - multisite
 ---
 
 Teaching, learning, and outreach resources for the Caltech community.

@@ -8,6 +8,8 @@ technologies:
 sector:
   - non-profit
   - healthcare
+capability:
+  - donations
 ---
 
 Working Chance were looking for a an update across everything from their brand to print and website. They didn’t want to focus on being seen as a charity, but more as a business that focused on getting candidates into the right organisations.

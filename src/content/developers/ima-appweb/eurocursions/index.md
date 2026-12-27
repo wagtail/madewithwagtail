@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 Eurocursions presents educational group travel programmes in Europe.

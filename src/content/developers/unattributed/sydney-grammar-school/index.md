@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - news
+capability:
+  - collections
 ---
 
 Information and news from the independent Australian school.

@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Research and outreach on messages for interstellar communication, drawing on the Voyager Golden Record.

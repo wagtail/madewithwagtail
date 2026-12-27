@@ -10,6 +10,9 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - events
 ---
 
 Resources for travel industry professionals from Visit Sweden.

@@ -7,6 +7,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The Brown Institute publishes information about its research, programmes and Brown Investigator awards.

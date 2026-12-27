@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
 ---
 
 The official website of Leppington Anglican College, an Australian school.

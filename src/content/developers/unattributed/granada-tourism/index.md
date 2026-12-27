@@ -10,6 +10,9 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - multilingual
 ---
 
 Tourism information for the province of Granada.

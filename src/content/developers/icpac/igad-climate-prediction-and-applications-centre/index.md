@@ -10,6 +10,8 @@ technologies:
 sector:
   - science and research
   - energy and environment
+capability:
+  - events
 ---
 
 ICPAC is a Climate Center accredited by the World Meteorological Organization that provides Climate Services to 11 East African Countries. Our services aim at creating resilience in a region deeply affected by climate change and extreme weather

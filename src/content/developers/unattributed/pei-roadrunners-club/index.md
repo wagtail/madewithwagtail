@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - sport and leisure
+capability:
+  - events
+  - user accounts
 ---
 
 The public website of the Prince Edward Island Roadrunners Club.

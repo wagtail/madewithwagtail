@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 The corporate site of a Dutch event production company.

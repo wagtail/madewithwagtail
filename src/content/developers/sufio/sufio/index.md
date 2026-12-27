@@ -10,6 +10,8 @@ sector:
 site_type:
   - product
   - blog
+capability:
+  - multilingual
 ---
 
 Sufio is an invoicing app for online stores.

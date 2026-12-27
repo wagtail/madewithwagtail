@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 A Dutch video consultation and communication platform.

@@ -7,6 +7,9 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - user accounts
+  - open source
 ---
 
 Public health updates and resources for Philadelphia healthcare professionals.

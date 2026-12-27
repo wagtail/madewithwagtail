@@ -9,6 +9,8 @@ sector:
   - education
   - travel and hospitality
   - non-profit
+capability:
+  - user accounts
 ---
 
 The Tassie Tourism Ambassador Program has been created specifically for the Tasmanian Tourism industry as a way to equip tourism and hospitality staff and interested locals with the skills to offer a great visitor experience and local knowledge to tell the story of the region.

@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 Conference website for the Python Software Foundation’s 2025 PyCon US event.

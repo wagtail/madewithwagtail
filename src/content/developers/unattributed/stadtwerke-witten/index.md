@@ -9,6 +9,9 @@ technologies:
 sector:
   - energy and environment
   - government
+capability:
+  - headless
+  - events
 ---
 
 The municipal utility serving Witten, Germany.

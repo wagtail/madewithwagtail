@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Research, publications and group information from the Caltech lab studying atmospheric chemistry and the carbon cycle.

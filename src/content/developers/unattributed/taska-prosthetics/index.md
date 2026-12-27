@@ -11,6 +11,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A prosthetic hand manufacturer in Christchurch, New Zealand.

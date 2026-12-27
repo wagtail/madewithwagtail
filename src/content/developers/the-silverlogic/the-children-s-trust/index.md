@@ -11,6 +11,9 @@ technologies:
 - Tailwind CSS
 sector:
   - government
+capability:
+  - headless
+  - events
 ---
 
 Public resources, programmes and funding information for children and families in Miami-Dade County.

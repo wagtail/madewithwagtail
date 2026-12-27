@@ -11,6 +11,8 @@ sector:
 site_type:
   - news
   - events
+capability:
+  - user accounts
 ---
 
 Value Chain publishes Belgian supply-chain news, analysis, events and a digital magazine archive.

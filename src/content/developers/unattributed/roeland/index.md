@@ -10,6 +10,8 @@ sector:
   - education
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A Belgian organisation offering language camps for young people.

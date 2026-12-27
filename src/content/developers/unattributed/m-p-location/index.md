@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - professional services
+capability:
+  - collections
 ---
 
 M&P Location rents event equipment and provides beverage dispensing installation and maintenance in Belgium.

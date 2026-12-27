@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - news
+capability:
+  - multilingual
 ---
 
 Kafkai AI Media publishes articles and analysis about artificial intelligence and technology.

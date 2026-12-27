@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - collections
 ---
 
 Furniture and furnishings from Rosewood in Kenya.

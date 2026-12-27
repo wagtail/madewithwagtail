@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A Finnish digital operations software company.

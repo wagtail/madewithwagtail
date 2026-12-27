@@ -7,6 +7,8 @@ sector:
   - professional services
 technologies:
   - Tailwind CSS
+capability:
+  - multilingual
 ---
 
 We are a team of passionate and experienced technical specialists and our job is to ensure that applications and infrastructures work as well as possible. We offer consultancy and training in integrated quality assurance and supply services in the areas of performance, security and functional testing. In all our work we are driven by a limitless passion for quality.

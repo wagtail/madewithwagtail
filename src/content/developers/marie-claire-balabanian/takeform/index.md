@@ -10,6 +10,8 @@ technologies:
 - Vue.js
 sector:
   - professional services
+capability:
+  - headless
 ---
 
 Signage, environmental graphics and wayfinding services.

@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - arts and culture
+capability:
+  - events
 ---
 
 Cultural programmes, information and funding resources for Saskatchewan.

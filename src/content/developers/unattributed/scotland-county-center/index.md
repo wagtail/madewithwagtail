@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - donations
 ---
 
 The Scotland County Center of North Carolina Cooperative Extension publishes local programmes, events, and advice.

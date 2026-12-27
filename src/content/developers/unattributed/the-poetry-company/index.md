@@ -6,6 +6,8 @@ site_url: https://thepoetryco.org/
 sector:
   - arts and culture
   - education
+capability:
+  - donations
 ---
 
 An Australian poetry organisation publishing contemporary work and running creative education and community programmes.

@@ -10,6 +10,10 @@ sector:
   - non-profit
 site_type:
   - news
+capability:
+  - events
+  - donations
+  - content workflows
 ---
 
 Amnesty International UK's website publishes human rights news, resources and campaigns and helps people take action.

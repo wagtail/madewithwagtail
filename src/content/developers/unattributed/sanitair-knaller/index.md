@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 A Dutch bathroom fittings retailer.

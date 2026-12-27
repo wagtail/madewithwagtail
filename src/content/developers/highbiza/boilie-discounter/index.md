@@ -10,6 +10,8 @@ sector:
   - sport and leisure
 site_type:
   - e-commerce
+capability:
+  - multilingual
 ---
 
 The public website for Boilie Discounter.

@@ -10,6 +10,8 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 An interactive tool for designing geometric tiles.

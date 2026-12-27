@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - documentation
+capability:
+  - multilingual
 ---
 
 National safeguarding procedures and practice guidance for Wales.

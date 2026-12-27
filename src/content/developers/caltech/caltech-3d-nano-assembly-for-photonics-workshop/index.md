@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The published programme from Caltech’s workshop on nanoscale assembly and photonics.

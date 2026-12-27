@@ -10,6 +10,8 @@ sector:
   - sport and leisure
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 Motorcycle parts, maintenance and paddock support in the Netherlands.

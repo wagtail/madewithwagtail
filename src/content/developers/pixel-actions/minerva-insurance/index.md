@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 The Cyprus insurer presents general insurance products and services for individuals and businesses.

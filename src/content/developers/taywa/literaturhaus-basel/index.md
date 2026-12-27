@@ -9,6 +9,9 @@ site_type:
 - events
 technologies:
 - htmx
+capability:
+  - events
+  - multilingual
 ---
 
 Literaturhaus Basel is a cultural meeting place for literature, hosting readings, conversations, and encounters with writers from around the world.

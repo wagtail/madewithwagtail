@@ -10,6 +10,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - collections
+  - donations
 ---
 
 Information on university awards and their recipients.

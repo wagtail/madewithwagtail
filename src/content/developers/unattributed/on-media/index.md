@@ -8,6 +8,8 @@ technologies:
   - React
 sector:
   - arts and culture
+capability:
+  - headless
 ---
 
 A media company’s public website.

@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 An international courier and parcel delivery service based in Almaty.

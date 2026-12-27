@@ -9,6 +9,9 @@ sector:
   - technology
 site_type:
   - news
+capability:
+  - user accounts
+  - single sign-on
 ---
 
 A publication for the internet technical community covering research, network operations and internet infrastructure.

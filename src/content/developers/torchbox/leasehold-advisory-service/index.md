@@ -9,7 +9,7 @@ sector:
 - government
 capability:
 - multisite
-- chatbot
+- AI
 technologies:
 - Tailwind CSS
 ---

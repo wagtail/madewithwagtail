@@ -9,6 +9,8 @@ sector:
   - healthcare
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 A running and walking event in Italy supporting dementia awareness.

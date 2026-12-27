@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 A Dutch jewellery workshop and online shop, with information about its services.

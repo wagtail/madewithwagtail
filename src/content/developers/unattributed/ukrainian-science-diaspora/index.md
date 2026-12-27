@@ -10,6 +10,9 @@ technologies:
   - Tailwind CSS
 sector:
   - science and research
+capability:
+  - multilingual
+  - user accounts
 ---
 
 A public platform for the Ukrainian scientific diaspora.

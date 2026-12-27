@@ -8,6 +8,8 @@ technologies:
 sector:
   - education
   - science and research
+capability:
+  - multisite
 ---
 
 Research and education in computing and mathematical sciences.

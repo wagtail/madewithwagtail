@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - technology
+capability:
+  - multilingual
 ---
 
 A digital transformation and technology services group.

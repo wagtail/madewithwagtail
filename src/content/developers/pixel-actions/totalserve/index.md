@@ -8,6 +8,8 @@ sector:
   - finance
 site_type:
   - news
+capability:
+  - events
 ---
 
 A Cyprus-based professional services firm offering tax, legal, corporate and trust services. Its site explains its services and publishes company updates.

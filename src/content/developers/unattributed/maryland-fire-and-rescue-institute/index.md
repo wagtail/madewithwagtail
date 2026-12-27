@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Training and education for fire, rescue and emergency services personnel.

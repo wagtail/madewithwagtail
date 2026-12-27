@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 A Caltech-hosted site for a workshop about dynamical systems and the brain.

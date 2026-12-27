@@ -9,6 +9,10 @@ sector:
   - non-profit
 site_type:
   - resource hub
+capability:
+  - donations
+  - multilingual
+  - collections
 ---
 
 Courses and resources from Christianity Explored Ministries.

@@ -11,6 +11,8 @@ sector:
 technologies:
 - Next.js
 - React
+capability:
+  - headless
 ---
 
 The Swedish Breast Cancer Association shares information, practical support and local association contacts for people affected by breast cancer. The site also provides ways to donate and support research.

@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 The institutional website of Lorestan University in Khorramabad, Iran.

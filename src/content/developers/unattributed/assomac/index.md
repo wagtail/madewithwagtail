@@ -7,6 +7,8 @@ sector:
   - industry
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 The Italian association of footwear, leather goods and tanning machinery manufacturers.

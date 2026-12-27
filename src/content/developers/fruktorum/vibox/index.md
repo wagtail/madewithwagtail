@@ -10,6 +10,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - headless
 ---
 
 A multilingual gaming PC store with a custom computer configurator.

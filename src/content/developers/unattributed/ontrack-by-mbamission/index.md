@@ -10,6 +10,9 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - user accounts
 ---
 
 A self-paced course and toolkit for MBA applicants.

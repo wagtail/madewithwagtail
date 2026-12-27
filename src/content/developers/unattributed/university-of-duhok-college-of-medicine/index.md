@@ -8,6 +8,9 @@ technologies:
 sector:
   - education
   - healthcare
+capability:
+  - multilingual
+  - events
 ---
 
 The website of the College of Medicine at the University of Duhok.

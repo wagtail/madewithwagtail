@@ -7,6 +7,8 @@ sector:
   - non-profit
 technologies:
   - Bootstrap
+capability:
+  - donations
 ---
 
 A Habitat for Humanity affiliate providing affordable housing services in the Fredericksburg area.

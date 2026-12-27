@@ -8,6 +8,8 @@ site_url: https://www.viktor-rolf.com/
 sector:
   - retail
   - arts and culture
+capability:
+  - multilingual
 ---
 
 Magazine style website for haute couture fashion artists Viktor & Rolf.

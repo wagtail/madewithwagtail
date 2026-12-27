@@ -9,6 +9,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - user accounts
 ---
 
 Cursussen, exposities en activiteiten op het gebied van beeldende kunst in Laren.

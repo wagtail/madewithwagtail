@@ -7,6 +7,8 @@ sector:
   - energy and environment
 technologies:
   - Bootstrap
+capability:
+  - donations
 ---
 
 The public website of the Scientist Rebellion network.

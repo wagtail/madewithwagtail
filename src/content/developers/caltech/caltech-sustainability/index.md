@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - multisite
 ---
 
 Caltech’s sustainability site brings together campus initiatives, education and research.

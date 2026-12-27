@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 An independent Christian school in Greater Sydney.

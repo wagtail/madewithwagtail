@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 Research, data and analysis on the Gauteng city-region in South Africa.

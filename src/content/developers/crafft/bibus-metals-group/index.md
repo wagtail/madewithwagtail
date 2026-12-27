@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 The group website presents specialty metals, products and its international distribution network.

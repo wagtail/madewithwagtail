@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Student programmes and advising resources for Caltech’s Division of Physics, Mathematics and Astronomy.

@@ -10,6 +10,7 @@ site_type:
 capability:
 - headless
 - multilingual
+- events
 technologies:
 - Nuxt
 - Tailwind CSS

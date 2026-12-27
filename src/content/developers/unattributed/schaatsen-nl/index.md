@@ -8,6 +8,8 @@ sector:
 site_type:
   - news
   - events
+capability:
+  - events
 ---
 
 Dutch speed skating and inline skating news, results, and events from the Royal Dutch Skating Association.

@@ -9,6 +9,8 @@ site_type:
   - product
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 A Portuguese fleet management and GPS services company.

@@ -7,6 +7,8 @@ technologies:
 - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 The United States office of a charity supporting learning and wellbeing through play.

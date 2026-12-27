@@ -10,6 +10,9 @@ sector:
   - finance
 site_type:
   - resource hub
+capability:
+  - events
+  - user accounts
 ---
 
 Holley Nethercote’s compliance platform for financial services, with training, resources and document tools.

@@ -9,6 +9,9 @@ sector:
   - industry
 site_type:
   - e-commerce
+capability:
+  - user accounts
+  - multilingual
 ---
 
 An Austrian supplier’s online shop for adhesives, sealants and related workshop products.

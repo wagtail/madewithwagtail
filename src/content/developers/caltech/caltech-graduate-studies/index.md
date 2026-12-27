@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multisite
 ---
 
 Resources and academic information for Caltech graduate students.

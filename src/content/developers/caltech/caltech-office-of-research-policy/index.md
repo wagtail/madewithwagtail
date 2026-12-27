@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - documentation
+capability:
+  - multisite
 ---
 
 Research policies, guidance and resources for the Caltech community.

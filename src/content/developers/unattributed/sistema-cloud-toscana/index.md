@@ -10,6 +10,8 @@ sector:
   - technology
 site_type:
   - documentation
+capability:
+  - user accounts
 ---
 
 The public information and documentation portal for Tuscany’s regional cloud services.

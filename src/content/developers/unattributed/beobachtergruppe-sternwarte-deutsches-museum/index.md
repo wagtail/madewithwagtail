@@ -7,6 +7,8 @@ sector:
   - science and research
 site_type:
   - events
+capability:
+  - events
 ---
 
 An astronomy group offering public observatory tours at the Deutsches Museum.

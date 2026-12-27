@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
 ---
 
 Research and academic programs in geology and planetary science at Caltech.

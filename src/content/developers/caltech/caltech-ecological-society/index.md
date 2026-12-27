@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 A campus organization for people interested in ecology, conservation and the natural world.

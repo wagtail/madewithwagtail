@@ -10,6 +10,10 @@ sector:
   - non-profit
 site_type:
   - blog
+capability:
+  - collections
+  - donations
+  - open source
 ---
 
 The U.S. Press Freedom Tracker is a database of press freedom incidents in the United States — everything from arrests of journalists and the seizure of their equipment to interrogations at the U.S. border and physical attacks.

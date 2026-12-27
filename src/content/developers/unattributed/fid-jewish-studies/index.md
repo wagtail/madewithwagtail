@@ -9,6 +9,8 @@ sector:
   - arts and culture
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 A specialist information portal for Jewish studies from Frankfurt University Library.

@@ -12,6 +12,8 @@ sector:
   - food and agriculture
 site_type:
   - news
+capability:
+  - user accounts
 ---
 
 The Fédération de l’épicerie et du commerce de proximité represents France’s neighbourhood food retailers. Its website highlights member businesses and publishes federation news and resources.

@@ -8,6 +8,8 @@ technologies:
   - React
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 The European affiliate of the international development organisation BRAC.

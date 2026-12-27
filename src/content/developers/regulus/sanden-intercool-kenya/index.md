@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 Commercial refrigeration products and services in Kenya.

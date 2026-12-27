@@ -9,6 +9,9 @@ technologies:
   - React
 sector:
   - arts and culture
+capability:
+  - collections
+  - headless
 ---
 
 The foundation’s archive, exhibitions and publications on the work of Josef and Anni Albers.

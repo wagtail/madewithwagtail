@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - collections
 ---
 
 The official website of Penrith Anglican College, an Australian school.

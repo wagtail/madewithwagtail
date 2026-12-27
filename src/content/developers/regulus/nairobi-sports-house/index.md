@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 A Kenyan retailer of sports equipment and apparel.

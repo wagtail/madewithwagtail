@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Information and resources from EPB’s quantum networking initiative in Chattanooga.

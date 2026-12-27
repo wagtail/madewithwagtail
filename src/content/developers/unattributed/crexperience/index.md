@@ -9,6 +9,8 @@ sector:
   - sport and leisure
 site_type:
   - events
+capability:
+  - user accounts
 ---
 
 The CRExperience company website.

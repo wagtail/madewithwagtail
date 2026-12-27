@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - arts and culture
+capability:
+  - collections
 ---
 
 A searchable archive of socialist and radical journals and publications.

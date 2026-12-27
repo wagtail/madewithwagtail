@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - multisite
 ---
 
 Research in behavioral economics and decision neuroscience at Caltech.

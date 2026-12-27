@@ -8,6 +8,8 @@ technologies:
   - Tailwind CSS
 sector:
   - travel and hospitality
+capability:
+  - multilingual
 ---
 
 A restaurant and cocktail bar in Bergen, Norway.

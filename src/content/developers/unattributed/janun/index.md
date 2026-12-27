@@ -9,6 +9,9 @@ technologies:
   - Tailwind CSS
 sector:
   - energy and environment
+capability:
+  - multilingual
+  - events
 ---
 
 An environmental youth organisation and network in Lower Saxony.

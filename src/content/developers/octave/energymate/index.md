@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 EnergyMate helps New Zealand households understand their electricity bills and find support with energy costs.

@@ -9,6 +9,8 @@ technologies:
   - React
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 Nesta is a global innovation foundation. They back new ideas to tackle the big challenges of our time, from the pressures of an ageing population to stretched public services and a fast changing jobs market.

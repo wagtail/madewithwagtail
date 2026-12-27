@@ -9,6 +9,9 @@ sector:
   - government
 site_type:
   - events
+capability:
+  - events
+  - collections
 ---
 
 Wellington City Libraries provides access to library collections, programmes and services across the city. Its website helps readers find branch details, explore the collections and discover events.

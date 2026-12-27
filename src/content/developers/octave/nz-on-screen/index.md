@@ -10,6 +10,10 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - user accounts
+  - collections
 ---
 
 An online showcase of New Zealand film, television and music video.

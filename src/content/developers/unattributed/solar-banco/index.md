@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 The website of Paraguayan bank Solar Banco, with product and service information.

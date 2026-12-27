@@ -10,6 +10,9 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - events
+  - multilingual
 ---
 
 Industriële verpakkingsmaterialen, machines en technische dienstverlening.

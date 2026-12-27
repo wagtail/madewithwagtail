@@ -7,6 +7,10 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - collections
+  - events
+  - multisite
 ---
 
 Research and academic programs in physics, mathematics, and astronomy at Caltech.

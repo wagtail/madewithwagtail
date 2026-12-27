@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s guide to online learning and its publicly available courses.

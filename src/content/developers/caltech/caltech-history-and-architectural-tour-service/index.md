@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Guided campus tours covering Caltech’s history and architecture.

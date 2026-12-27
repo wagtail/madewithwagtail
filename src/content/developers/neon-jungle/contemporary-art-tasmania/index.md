@@ -11,6 +11,10 @@ technologies:
 sector:
   - arts and culture
   - non-profit
+capability:
+  - events
+  - donations
+  - collections
 ---
 
 Contemporary Art Tasmania (CAT) is a leading Tasmanian art space dedicated to contemporary and experimental art. CAT invited us to refresh their existing branding to realign with their values and connect with new audiences.

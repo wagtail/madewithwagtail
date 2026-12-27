@@ -10,6 +10,8 @@ technologies:
 - React
 sector:
   - sport and leisure
+capability:
+  - headless
 ---
 
 Public information for visitors to a swimming pool in the Netherlands.

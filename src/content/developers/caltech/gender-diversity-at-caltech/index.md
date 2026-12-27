@@ -9,6 +9,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 A Caltech student group supporting gender diversity and connecting its campus community.

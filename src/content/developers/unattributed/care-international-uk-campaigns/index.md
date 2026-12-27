@@ -7,6 +7,8 @@ technologies:
 - Vue.js
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 CARE International UK’s campaigning and supporter action site, shown here through its campaign on period poverty.

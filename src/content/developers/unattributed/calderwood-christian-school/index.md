@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 The official website of Calderwood Christian School, an Australian school.

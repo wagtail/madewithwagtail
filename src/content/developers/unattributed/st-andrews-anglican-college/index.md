@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 A school on the Sunshine Coast, Australia.

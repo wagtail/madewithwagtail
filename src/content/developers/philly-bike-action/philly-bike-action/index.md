@@ -9,6 +9,10 @@ technologies:
   - htmx
 sector:
   - non-profit
+capability:
+  - donations
+  - user accounts
+  - events
 ---
 
 Volunteer-led advocacy for safer cycling infrastructure in Philadelphia.

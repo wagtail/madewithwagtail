@@ -9,6 +9,8 @@ technologies:
 sector:
   - professional services
   - finance
+capability:
+  - headless
 ---
 
 Magnify Partners advises clients on establishing a base in Portugal and navigating residency and investment options.

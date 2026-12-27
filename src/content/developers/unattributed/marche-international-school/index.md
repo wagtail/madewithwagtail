@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 An international school in Civitanova Marche, Italy.

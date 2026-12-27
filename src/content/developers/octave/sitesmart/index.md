@@ -6,6 +6,7 @@ site_url: https://about.sitesmartapp.com/
 capability:
 - headless
 - multisite
+- events
 technologies:
 - Next.js
 - React

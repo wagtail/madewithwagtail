@@ -9,6 +9,9 @@ sector:
   - energy and environment
 technologies:
   - Bootstrap
+capability:
+  - multilingual
+  - collections
 ---
 
 A digital archive exploring how technologies are transforming forests.

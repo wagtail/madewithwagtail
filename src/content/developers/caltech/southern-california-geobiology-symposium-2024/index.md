@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Programme and presenter resources for the 20th Southern California Geobiology Symposium at Caltech.

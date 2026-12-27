@@ -10,6 +10,9 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - events
 ---
 
 Vehicle information and services for VOYAH’s electric car range in the United Arab Emirates.

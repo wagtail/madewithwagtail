@@ -11,7 +11,7 @@ site_type:
   - documentation
   - blog
 capability:
-  - chatbot
+  - AI
 ---
 
 Takeflight are a bunch of highly skilled developers and designers who create innovative and engaging websites and apps.

@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 The Bulgarian Development Bank group’s business leasing service.

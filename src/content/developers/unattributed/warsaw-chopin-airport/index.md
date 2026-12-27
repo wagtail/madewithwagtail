@@ -9,6 +9,8 @@ sector:
   - travel and hospitality
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 Flight information, passenger services and transport for Warsaw Chopin Airport.

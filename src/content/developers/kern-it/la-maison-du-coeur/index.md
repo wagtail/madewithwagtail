@@ -7,6 +7,8 @@ sector:
   - non-profit
 technologies:
 - Tailwind CSS
+capability:
+  - donations
 ---
 
 La Maison du Cœur publishes information about its community support services and ways to volunteer or donate.

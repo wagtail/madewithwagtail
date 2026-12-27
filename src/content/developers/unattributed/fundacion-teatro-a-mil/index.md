@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 Programme and resources from the Chilean performing arts foundation and its international theatre festival.

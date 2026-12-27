@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 An English-learning site with a dictionary, vocabulary practice, and themed conversation lessons.

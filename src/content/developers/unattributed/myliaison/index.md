@@ -9,6 +9,8 @@ sector:
   - education
 technologies:
   - Tailwind CSS
+capability:
+  - user accounts
 ---
 
 A platform for exploring education and career paths and finding programmes to apply to.

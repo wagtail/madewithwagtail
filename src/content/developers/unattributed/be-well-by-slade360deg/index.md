@@ -10,6 +10,9 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - multilingual
 ---
 
 A Kenyan website for the Be.Well health insurance service from Savannah Informatics.

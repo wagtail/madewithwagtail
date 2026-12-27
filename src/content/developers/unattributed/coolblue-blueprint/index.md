@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - documentation
+capability:
+  - user accounts
 ---
 
 Coolblue’s brand guide for writing and communicating with customers.

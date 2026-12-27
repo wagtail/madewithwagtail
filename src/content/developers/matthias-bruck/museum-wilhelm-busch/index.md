@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - donations
+  - events
 ---
 
 The German Museum of Caricature and Drawing publishes exhibitions, events and visitor information.

@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - retail
+capability:
+  - user accounts
 ---
 
 A jewellery and watch shop in Houten, Netherlands.

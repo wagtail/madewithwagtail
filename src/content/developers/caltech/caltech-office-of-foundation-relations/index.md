@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s Office of Foundation Relations connects faculty and research initiatives with private foundations.

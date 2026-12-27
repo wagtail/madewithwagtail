@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A Bulgarian Development Bank group company providing microfinance for businesses.

@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - donations
+  - events
 ---
 
 Information and resources from the NC State Extension New Crops & Organics programme.

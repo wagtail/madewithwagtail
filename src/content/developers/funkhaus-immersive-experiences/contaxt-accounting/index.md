@@ -9,6 +9,8 @@ technologies:
   - Vue.js
 sector:
   - finance
+capability:
+  - headless
 ---
 
 A simple one pager that uses the headless functionality of wagtail and it's API. We spend a good amount of time to create a beautiful and simple UX Design to increase conversion.

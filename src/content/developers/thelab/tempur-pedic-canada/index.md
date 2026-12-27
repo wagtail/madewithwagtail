@@ -7,6 +7,9 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - multilingual
+  - collections
 ---
 
 Canadian store for Tempur-Pedic mattresses and sleep products.

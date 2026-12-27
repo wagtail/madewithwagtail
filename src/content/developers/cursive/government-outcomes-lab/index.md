@@ -11,6 +11,9 @@ sector:
   - science and research
 site_type:
   - reports
+capability:
+  - collections
+  - events
 ---
 
 Oxford's Government Outcomes Lab publishes research, tools and guidance on partnerships for public services.

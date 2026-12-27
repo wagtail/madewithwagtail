@@ -9,6 +9,8 @@ sector:
   - science and research
   - technology
   - professional services
+capability:
+  - multilingual
 ---
 
 IGA Technology Services presents its genomics, sequencing and bioinformatics services.

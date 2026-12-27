@@ -9,6 +9,9 @@ sector:
   - arts and culture
 technologies:
   - Bootstrap
+capability:
+  - collections
+  - personalization
 ---
 
 A Ukrainian project offering illustrated and audio stories for children.

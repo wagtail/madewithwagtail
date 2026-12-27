@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - government
+capability:
+  - events
 ---
 
 The public defender’s office for Harris County, Texas.

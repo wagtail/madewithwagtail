@@ -7,6 +7,9 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multilingual
+  - single sign-on
 ---
 
 Lorestan University’s portal for engagement with industry.

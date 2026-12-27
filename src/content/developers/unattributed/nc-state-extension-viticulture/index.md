@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 NC State Extension publishes viticulture research, technical advice, and resources for North Carolina grape growers.

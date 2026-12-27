@@ -9,6 +9,8 @@ sector:
   - arts and culture
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 A community orchestra based in Melbourne.

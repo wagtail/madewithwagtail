@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - blog
+capability:
+  - collections
 ---
 
 Interviews, demonstrations and stories from electronic instrument maker Erica Synths.

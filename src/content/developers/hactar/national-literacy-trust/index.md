@@ -10,6 +10,10 @@ technologies:
   - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - donations
+  - events
+  - user accounts
 ---
 
 Given the sheer quantity of content and the number of members and stakeholder users we decided to build the CMS with Wagtail, and integrate with their existing ThankQ CRM.

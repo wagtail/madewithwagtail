@@ -11,6 +11,8 @@ sector:
   - arts and culture
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 The public website for Vernis Webshop.

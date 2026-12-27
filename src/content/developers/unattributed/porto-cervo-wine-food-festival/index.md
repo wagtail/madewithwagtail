@@ -9,6 +9,8 @@ sector:
   - food and agriculture
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 A festival showcasing Sardinian and Italian food and wine in Porto Cervo.

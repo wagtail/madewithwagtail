@@ -9,6 +9,8 @@ site_type:
   - documentation
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s network construction documents, building information model guidance and Division 27 specifications.

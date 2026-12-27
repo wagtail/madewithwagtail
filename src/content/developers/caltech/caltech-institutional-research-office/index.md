@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s Institutional Research Office shares information about institutional data, reporting, and planning.

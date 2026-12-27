@@ -11,6 +11,9 @@ sector:
   - arts and culture
 site_type:
   - news
+capability:
+  - headless
+  - events
 ---
 
 Gothamist publishes local news, reporting and culture coverage for New York City.

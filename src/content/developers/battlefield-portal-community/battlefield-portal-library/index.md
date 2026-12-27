@@ -9,6 +9,10 @@ technologies:
   - Tailwind CSS
 sector:
   - sport and leisure
+capability:
+  - collections
+  - user accounts
+  - open source
 ---
 
 Community library of modes and experiences created for Battlefield Portal.

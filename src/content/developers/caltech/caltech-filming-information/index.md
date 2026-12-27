@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multisite
 ---
 
 Campus filming guidelines, location resources and permit information from Caltech.

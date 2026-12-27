@@ -9,6 +9,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Leadership, faculty resources and academic programmes from Caltech’s Office of the Provost.

@@ -8,6 +8,8 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 A vehicle rental company in Asturias, Spain.

@@ -8,6 +8,10 @@ sector:
   - travel and hospitality
 site_type:
   - e-commerce
+capability:
+  - events
+  - multilingual
+  - user accounts
 ---
 
 Website that serves several purposes; promote the pub and restaurant, the brewery and tours, Tank310, provide ecommerce (Snipcart), and a custom Finder application that works by geolocation to show locations that sell The Grizzly Paw’s beer and soda in the users locality.

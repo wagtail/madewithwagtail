@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 Shillingstone’s village hall shares information about community events, facilities, and bookings.

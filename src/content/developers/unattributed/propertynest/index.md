@@ -7,6 +7,8 @@ site_type:
   - news
 sector:
   - finance
+capability:
+  - user accounts
 ---
 
 A US consumer publication on insurance and property decisions.

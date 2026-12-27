@@ -9,6 +9,8 @@ site_type:
   - news
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Messages, news, and information from Caltech’s Office of the President.

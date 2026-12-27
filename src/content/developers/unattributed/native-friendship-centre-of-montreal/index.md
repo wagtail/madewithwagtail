@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - non-profit
+capability:
+  - multilingual
 ---
 
 A community services organisation for Indigenous people in Montréal.

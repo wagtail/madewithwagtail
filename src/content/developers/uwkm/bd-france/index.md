@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 BD France is a real estate broker that specializes in properties in France. Everybody who wants to live in France, at any budget, needs BD France.

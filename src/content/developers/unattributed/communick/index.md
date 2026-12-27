@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 Hosted services for federated social networks and messaging platforms.

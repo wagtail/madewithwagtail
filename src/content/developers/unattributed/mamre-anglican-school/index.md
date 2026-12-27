@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
 ---
 
 A co-educational school in Kemps Creek, New South Wales.

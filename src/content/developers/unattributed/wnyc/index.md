@@ -10,6 +10,8 @@ technologies:
   - Vue.js
 sector:
   - arts and culture
+capability:
+  - headless
 ---
 
 New York public radio, with live streams, programming, podcasts and news.

@@ -10,6 +10,9 @@ technologies:
 sector:
   - education
   - healthcare
+capability:
+  - multilingual
+  - user accounts
 ---
 
 A continuing education accreditation service for optometrists in Switzerland.

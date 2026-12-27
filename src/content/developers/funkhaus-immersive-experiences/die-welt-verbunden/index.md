@@ -10,6 +10,9 @@ technologies:
 sector:
   - arts and culture
   - non-profit
+capability:
+  - headless
+  - multilingual
 ---
 
 The public website for Die Welt Verbunden.

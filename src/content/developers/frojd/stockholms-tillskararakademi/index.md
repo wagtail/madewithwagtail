@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - education
+capability:
+  - headless
 ---
 
 A Stockholm school offering courses in fashion, pattern cutting and tailoring.

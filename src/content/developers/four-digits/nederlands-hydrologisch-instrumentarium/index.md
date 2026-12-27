@@ -9,6 +9,8 @@ sector:
   - science and research
 site_type:
   - documentation
+capability:
+  - multilingual
 ---
 
 Documentation and resources for the Dutch national hydrological modelling toolkit.

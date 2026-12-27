@@ -9,6 +9,8 @@ site_type:
   - e-commerce
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 Computers and accessories from a Nairobi retailer.

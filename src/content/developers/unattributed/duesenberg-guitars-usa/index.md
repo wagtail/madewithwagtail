@@ -9,6 +9,8 @@ sector:
   - arts and culture
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Product information for Duesenberg guitars and basses.

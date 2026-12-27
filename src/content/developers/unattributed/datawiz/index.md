@@ -9,6 +9,9 @@ site_type:
   - product
 technologies:
   - Bootstrap
+capability:
+  - multilingual
+  - user accounts
 ---
 
 The company’s website explains its retail analytics, merchandising and reporting software.

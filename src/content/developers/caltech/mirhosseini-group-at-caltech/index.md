@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - multisite
 ---
 
 Research on physical systems for quantum information processing at Caltech.

@@ -8,6 +8,8 @@ sector:
   - science and research
 technologies:
 - Vue.js
+capability:
+  - events
 ---
 
 Syracuse University’s College of Arts and Sciences publishes information on its degree programs, research, faculty and services for students.

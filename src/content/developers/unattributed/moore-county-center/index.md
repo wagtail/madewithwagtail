@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - education
+capability:
+  - donations
 ---
 
 Local programmes, services and events from NC State Extension in Moore County.

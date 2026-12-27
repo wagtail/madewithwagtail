@@ -10,6 +10,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 A digital atlas of historical maps and local heritage.

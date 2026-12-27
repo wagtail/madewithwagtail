@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - multisite
 ---
 
 Profiles and stories from Caltech Engineering and Applied Science.

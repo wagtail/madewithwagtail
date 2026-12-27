@@ -10,6 +10,8 @@ sector:
   - non-profit
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 A fundraising shop supporting Komen Italia’s breast cancer awareness and prevention work.

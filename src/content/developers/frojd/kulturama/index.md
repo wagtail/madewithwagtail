@@ -9,6 +9,8 @@ technologies:
 sector:
   - education
   - arts and culture
+capability:
+  - headless
 ---
 
 A Stockholm school for arts, music and performing arts education.

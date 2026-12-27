@@ -8,6 +8,9 @@ technologies:
 - htmx
 sector:
   - non-profit
+capability:
+  - events
+  - donations
 ---
 
 The Reformed church community in Spiez, Switzerland.

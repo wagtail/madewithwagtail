@@ -13,6 +13,7 @@ sector:
   - government
 capability:
   - multilingual
+  - headless
 ---
 
 Sweden's official website for tourism and travel information.

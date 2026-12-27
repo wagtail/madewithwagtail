@@ -11,6 +11,9 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - headless
+  - multilingual
 ---
 
 Cover materials and design resources for books, packaging and stationery.

@@ -8,6 +8,8 @@ technologies:
 in_cooperation_with_slug: q42
 sector:
   - travel and hospitality
+capability:
+  - user accounts
 ---
 
 The website for The Cover private members’ clubs, with membership and location information.

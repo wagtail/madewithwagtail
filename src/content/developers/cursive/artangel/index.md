@@ -9,6 +9,9 @@ sector:
 site_type:
   - events
   - portfolio
+capability:
+  - events
+  - collections
 ---
 
 Artangel presents commissioned artworks, events and an archive of projects.

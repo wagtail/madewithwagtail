@@ -10,6 +10,8 @@ sector:
 site_type:
   - documentation
   - events
+capability:
+  - donations
 ---
 
 The IETF publishes information about Internet standards, working groups, meetings and participation.

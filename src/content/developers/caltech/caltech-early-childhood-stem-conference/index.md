@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 A conference about science, technology, engineering and mathematics in early childhood education.

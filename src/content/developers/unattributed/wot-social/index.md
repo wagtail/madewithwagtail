@@ -10,6 +10,8 @@ sector:
 technologies:
   - Bootstrap
   - htmx
+capability:
+  - multilingual
 ---
 
 A website for WOT’s hostel properties and bookings in Portugal.

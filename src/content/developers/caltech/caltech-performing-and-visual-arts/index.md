@@ -9,6 +9,9 @@ technologies:
 - Bootstrap
 sector:
   - arts and culture
+capability:
+  - events
+  - multisite
 ---
 
 Arts programs, performances, and opportunities for the Caltech community.

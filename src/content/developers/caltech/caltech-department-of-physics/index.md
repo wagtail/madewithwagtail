@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 Research areas, news, seminars and academic resources from Caltech’s Department of Physics.

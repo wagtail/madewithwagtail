@@ -9,6 +9,9 @@ sector:
   - travel and hospitality
 technologies:
   - Bootstrap
+capability:
+  - collections
+  - user accounts
 ---
 
 A vacation property exchange and travel membership service.

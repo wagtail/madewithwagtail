@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - user accounts
 ---
 
 Public information, news and resources for the Italian school community.

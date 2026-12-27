@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 A French shop supplying materials for artisans, with work from the workshop.

@@ -9,6 +9,9 @@ technologies:
   - Tailwind CSS
 sector:
   - education
+capability:
+  - donations
+  - events
 ---
 
 Local programmes, services and events from NC State Extension in Lincoln County.

@@ -9,6 +9,8 @@ technologies:
 sector:
   - technology
   - food and agriculture
+capability:
+  - multilingual
 ---
 
 AgriConnect is a Vietnamese startup who provides solution and transfers process based on automation (IoT - Internet of Things) technology for agricultural manufacturing (mushroom, vegetable etc).

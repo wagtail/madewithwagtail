@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - collections
 ---
 
 A flooring showroom in Brighton with a product catalog, project guidance and installation services.

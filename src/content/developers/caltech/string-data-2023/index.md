@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 A Caltech-hosted workshop site for the String Data 2023 program and event information.

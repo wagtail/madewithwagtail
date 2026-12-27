@@ -7,6 +7,8 @@ site_type:
   - events
 sector:
   - arts and culture
+capability:
+  - events
 ---
 
 A site for Oxford's premier (only) cult cinema club. A monthly gathering of lovely weirdos who like to watch the stranger end of cinema, as well as a yearly horror festival Shocktober.

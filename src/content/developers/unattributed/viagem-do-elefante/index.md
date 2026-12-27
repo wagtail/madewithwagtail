@@ -8,6 +8,8 @@ site_url: https://www.rotaviagemdoelefante.pt/
 sector:
   - travel and hospitality
   - arts and culture
+capability:
+  - user accounts
 ---
 
 Rota turística literária inspirada em A Viagem do Elefante, de José Saramago.

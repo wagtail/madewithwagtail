@@ -9,6 +9,8 @@ site_type:
   - portfolio
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 A Spanish home renovation company with a project portfolio and a renovation cost calculator.

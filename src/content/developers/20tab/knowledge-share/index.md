@@ -10,6 +10,10 @@ technologies:
 - React
 sector:
   - science and research
+capability:
+  - headless
+  - collections
+  - user accounts
 ---
 
 An Italian platform linking publicly funded research and industry.

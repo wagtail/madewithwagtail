@@ -11,6 +11,9 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - headless
+  - multilingual
 ---
 
 Cross-border payments and foreign exchange services for businesses.

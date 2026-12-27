@@ -10,6 +10,8 @@ technologies:
 - React
 sector:
   - travel and hospitality
+capability:
+  - headless
 ---
 
 Corporate information and resources from Visit Sweden.

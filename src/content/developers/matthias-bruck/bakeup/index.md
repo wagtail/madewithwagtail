@@ -10,6 +10,8 @@ sector:
   - technology
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 Bakeup combines the essential elements of an online shop with sophisticated bakery management tools, providing micro bakeries with everything they need to succeed in today's digital landscape. From managing orders and planning a production day to engaging with customers, Bakeup offers a seamless platform to streamline operations and enhance the baking experience.

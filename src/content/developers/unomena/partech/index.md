@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 A venture capital firm’s site covering its investment teams, funds and portfolio.

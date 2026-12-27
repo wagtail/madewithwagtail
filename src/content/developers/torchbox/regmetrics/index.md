@@ -11,6 +11,10 @@ sector:
   - healthcare
 site_type:
   - product
+capability:
+  - user accounts
+  - AI
+  - personalization
 ---
 
 RegMetrics provides regulatory guidance for developers of medical technologies.

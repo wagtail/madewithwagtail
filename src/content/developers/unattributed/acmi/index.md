@@ -10,6 +10,10 @@ technologies:
 - Vue.js
 sector:
   - arts and culture
+capability:
+  - headless
+  - events
+  - collections
 ---
 
 Exhibitions, screenings and learning resources from Australia’s national museum of screen culture.

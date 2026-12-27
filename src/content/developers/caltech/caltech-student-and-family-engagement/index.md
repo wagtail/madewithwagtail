@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multisite
 ---
 
 Programs and resources for student life and family engagement at Caltech.

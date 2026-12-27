@@ -7,6 +7,10 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - collections
+  - donations
+  - events
 ---
 
 Bathurst Regional Art Gallery publishes exhibitions, events and public programmes and introduces works from its collection.

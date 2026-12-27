@@ -10,6 +10,8 @@ sector:
   - sport and leisure
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 A Dutch walking route guide published by regional landscape organisations.

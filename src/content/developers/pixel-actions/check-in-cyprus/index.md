@@ -9,6 +9,8 @@ sector:
 site_type:
   - news
   - events
+capability:
+  - events
 ---
 
 A Greek-language guide to going out in Cyprus, with restaurant recommendations, events and local travel ideas.

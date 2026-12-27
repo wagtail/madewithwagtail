@@ -10,6 +10,8 @@ technologies:
   - React
 sector:
   - non-profit
+capability:
+  - user accounts
 ---
 
 A public resource archive for digital youth participation in Europe.

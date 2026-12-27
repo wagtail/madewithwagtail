@@ -8,6 +8,8 @@ technologies:
 sector:
   - healthcare
   - non-profit
+capability:
+  - donations
 ---
 
 The hospice provides palliative and end-of-life care in Greenwich and Bexley.

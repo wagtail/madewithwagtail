@@ -9,6 +9,10 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - donations
+  - multisite
+  - events
 ---
 
 Wellington arts festival programme covering live performances and exhibitions.

@@ -7,6 +7,9 @@ technologies:
   - Bootstrap
 sector:
   - science and research
+capability:
+  - user accounts
+  - multilingual
 ---
 
 A European research project supporting collaboration and innovation across rural and urban communities.

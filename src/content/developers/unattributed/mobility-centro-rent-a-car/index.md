@@ -8,6 +8,8 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 A Spanish Mercedes-Benz vehicle rental and subscription service.

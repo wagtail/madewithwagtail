@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - headless
 ---
 
 An equipment manufacturer for the wire and cable industry.

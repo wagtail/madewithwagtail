@@ -10,6 +10,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - headless
+  - events
 ---
 
 Exhibitions, events, and resources for contemporary craft and makers in Victoria, Australia.

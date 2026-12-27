@@ -10,6 +10,8 @@ technologies:
 - Vue.js
 sector:
   - travel and hospitality
+capability:
+  - user accounts
 ---
 
 A restaurant guide and food publication based in Guatemala.

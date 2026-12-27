@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A Dutch manufacturer of composite storage silos and tanks.

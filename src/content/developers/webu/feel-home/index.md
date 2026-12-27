@@ -9,6 +9,7 @@ sector:
 - education
 capability:
 - multilingual
+- user accounts
 ---
 
 A platform for welcoming international students to their universities, with missions covering admin, practical, social and academic steps of settling in France.

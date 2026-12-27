@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - headless
 ---
 
 A distributor of forklifts and warehouse equipment.

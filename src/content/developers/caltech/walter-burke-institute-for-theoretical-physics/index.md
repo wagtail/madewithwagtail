@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 Theoretical physics research, programs, and events at Caltech.

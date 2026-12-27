@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - sport and leisure
+capability:
+  - user accounts
 ---
 
 An Italian club for Moto Guzzi motorcycle enthusiasts.

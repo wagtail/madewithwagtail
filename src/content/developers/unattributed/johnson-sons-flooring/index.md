@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - collections
 ---
 
 Flooring products and installation services from Johnson & Sons Flooring in Tennessee.

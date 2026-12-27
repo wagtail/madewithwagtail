@@ -7,6 +7,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 Software development consultancy with case studies and service information.

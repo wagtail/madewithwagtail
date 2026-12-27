@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - user accounts
 ---
 
 Programme and registration information for the International Conference on Childhood and Adolescence.

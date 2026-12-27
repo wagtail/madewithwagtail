@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - industry
+capability:
+  - multilingual
 ---
 
 An Italian supplier of industrial automation services.

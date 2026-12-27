@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
 ---
 
 The Eurosonic Noorderslag music festival and conference in Groningen.

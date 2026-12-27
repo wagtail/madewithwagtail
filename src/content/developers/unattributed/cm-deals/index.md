@@ -8,6 +8,8 @@ technologies:
 - Tailwind CSS
 sector:
   - finance
+capability:
+  - user accounts
 ---
 
 Offers and benefits for members of Belgian health insurer CM.

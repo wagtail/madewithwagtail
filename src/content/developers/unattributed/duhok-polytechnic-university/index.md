@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - education
+capability:
+  - multilingual
 ---
 
 An Iraqi Kurdistan university’s official information site.

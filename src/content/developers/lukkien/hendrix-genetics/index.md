@@ -11,6 +11,7 @@ sector:
 capability:
 - multisite
 - multilingual
+- events
 ---
 
 Hendrix Genetics is passionate about animal breeding. Hendrix Genetics has breeding programs in turkeys, layers, guinea fowl, swine, salmon and trout.

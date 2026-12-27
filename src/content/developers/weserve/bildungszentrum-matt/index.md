@@ -12,6 +12,8 @@ sector:
   - travel and hospitality
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 A conference and education venue in Schwarzenberg, Switzerland.

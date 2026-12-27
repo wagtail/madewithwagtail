@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 The project website for an open-source e-commerce framework built on Django.

@@ -9,7 +9,7 @@ sector:
   - industry
   - sport and leisure
 capability:
-  - 3D
+  - multilingual
 ---
 
 Lukkien and Royal Dutch Gazelle are true partners in innovation. Following the introduction of Gazelle’s e-bike of the future, the concept Nº1, Lukkien built and launched a matching website.

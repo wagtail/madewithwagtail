@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - documentation
+capability:
+  - collections
 ---
 
 Academic regulations and programme information for King Fahd University of Petroleum and Minerals.

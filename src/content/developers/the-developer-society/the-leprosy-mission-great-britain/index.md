@@ -9,6 +9,8 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - donations
 ---
 
 Information on leprosy, support for affected communities, and ways to help.

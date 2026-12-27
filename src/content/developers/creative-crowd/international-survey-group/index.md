@@ -9,6 +9,8 @@ sector:
 technologies:
 - Next.js
 - React
+capability:
+  - headless
 ---
 
 International Survey Group presents its marine cargo inspection and surveying services, including loading supervision, sampling and damage surveys.

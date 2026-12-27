@@ -15,6 +15,7 @@ site_type:
   - product
 capability:
 - headless
+- collections
 ---
 
 SLBdiensten helps Dutch schools and educational institutions buy software and manage licences. Its platform combines a searchable catalogue and customer services with guidance and product content.

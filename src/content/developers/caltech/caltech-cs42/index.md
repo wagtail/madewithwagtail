@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Scratch programming lessons and activities from a Caltech undergraduate outreach programme for schoolchildren.

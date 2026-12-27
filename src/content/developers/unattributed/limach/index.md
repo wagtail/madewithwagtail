@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Dutch manufacturer of electric construction machinery.

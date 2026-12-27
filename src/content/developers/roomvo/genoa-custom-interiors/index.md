@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - collections
 ---
 
 A flooring and interiors retailer with product information and design and installation services.

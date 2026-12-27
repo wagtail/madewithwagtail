@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
 ---
 
 A music and events venue in Graz, Austria.

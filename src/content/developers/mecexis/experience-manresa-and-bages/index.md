@@ -12,6 +12,7 @@ site_type:
 capability:
 - booking
 - multilingual
+- events
 technologies:
 - Alpine.js
 - Tailwind CSS

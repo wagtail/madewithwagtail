@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
 ---
 
 Institutional information, campus news and services from the Federal Institute of Rio Grande do Norte.

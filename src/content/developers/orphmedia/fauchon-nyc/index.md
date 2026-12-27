@@ -14,6 +14,8 @@ technologies:
 - Tailwind CSS
 site_type:
   - events
+capability:
+  - headless
 ---
 
 The New York location of the French gourmet brand publishes menus and information about dining and private events.

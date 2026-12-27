@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Svelte
+capability:
+  - multilingual
 ---
 
 A guide to LGBTQI+ travel and culture in Berlin.

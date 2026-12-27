@@ -5,6 +5,7 @@ latest_revision_created_at: '2026-12-24T17:44:32.661121+00:00'
 site_url: https://bep-zuerich.ch/
 capability:
 - headless
+- personalization
 technologies:
 - Next.js
 - React

@@ -10,6 +10,9 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
+  - user accounts
 ---
 
 Catalogue and services for used forklifts and other material handling equipment.

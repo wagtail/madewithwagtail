@@ -10,6 +10,8 @@ site_type:
 - e-commerce
 technologies:
 - Alpine.js
+capability:
+  - multilingual
 ---
 
 Online shop and customer area of Tal Com Pinta, a pastry supplies distributor near Barcelona. Professionals and home bakers can browse and buy raw materials, chocolate, decoration and tools. Built with Wagtail and Carticious, the Django e-commerce engine developed by Mecexis.

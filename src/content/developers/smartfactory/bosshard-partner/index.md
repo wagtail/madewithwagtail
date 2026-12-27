@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 Bosshard & Partner connects top IT professionals with leading companies, delivering tailored project solutions and expert staffing. With over 27 years of experience, the company combines deep industry knowledge with a strong commitment to quality, innovation, and partnership.

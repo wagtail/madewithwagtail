@@ -7,6 +7,9 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - events
+  - multisite
 ---
 
 Graduate aerospace programs and research at Caltech.

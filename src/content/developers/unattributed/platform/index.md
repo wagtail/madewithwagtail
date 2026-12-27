@@ -10,6 +10,8 @@ sector:
   - arts and culture
 site_type:
   - e-commerce
+capability:
+  - headless
 ---
 
 An online marketplace for contemporary art.

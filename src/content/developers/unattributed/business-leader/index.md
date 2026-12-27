@@ -10,6 +10,8 @@ sector:
   - professional services
 site_type:
   - news
+capability:
+  - events
 ---
 
 A UK business publication and community for founders and leaders of growing companies.

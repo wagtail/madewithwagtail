@@ -11,6 +11,8 @@ sector:
   - sport and leisure
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 Horse racing schedules, race information and related services from the New York Racing Association.

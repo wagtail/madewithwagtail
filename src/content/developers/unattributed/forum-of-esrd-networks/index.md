@@ -9,6 +9,9 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - collections
+  - user accounts
 ---
 
 Resources from the national forum for organisations monitoring dialysis and kidney transplant care in the United States.

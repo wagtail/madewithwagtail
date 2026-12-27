@@ -9,6 +9,8 @@ sector:
 technologies:
   - Bootstrap
   - htmx
+capability:
+  - multilingual
 ---
 
 A hospitality and surf accommodation brand in Portugal.

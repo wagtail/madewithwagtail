@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - energy and environment
+capability:
+  - multilingual
 ---
 
 A German certification body for electricity generation systems and grid integration.

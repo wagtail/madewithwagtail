@@ -9,6 +9,8 @@ sector:
   - arts and culture
 site_type:
   - reports
+capability:
+  - events
 ---
 
 Current and historical music charts for the Netherlands.

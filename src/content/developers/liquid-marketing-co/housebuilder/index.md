@@ -10,6 +10,9 @@ sector:
 site_type:
   - news
   - events
+capability:
+  - user accounts
+  - events
 ---
 
 News, analysis and events for the UK housebuilding industry.

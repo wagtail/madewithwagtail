@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multisite
 ---
 
 Campus services and student support at Caltech.

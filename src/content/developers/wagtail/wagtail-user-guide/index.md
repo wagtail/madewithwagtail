@@ -9,6 +9,8 @@ site_type:
   - documentation
 capability:
   - multilingual
+  - events
+  - open source
 ---
 
 Welcome to the Wagtail user guide! The guide is here to help content editors, moderators, administrators, and other users learn how to use the Wagtail content management system (CMS).

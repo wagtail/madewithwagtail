@@ -9,6 +9,8 @@ site_type:
   - blog
   - news
   - events
+capability:
+  - events
 ---
 
 Website of the Peace & Justice Project, a left-wing British organisation founded by the former leader of the Labour Party, Jeremy Corbyn. Website contains news and blog pages, complex events' scheduler.

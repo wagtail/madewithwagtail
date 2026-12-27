@@ -10,6 +10,9 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - events
 ---
 
 Education and university admissions guidance for international students.

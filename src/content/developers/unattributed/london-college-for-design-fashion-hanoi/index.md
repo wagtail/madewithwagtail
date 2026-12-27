@@ -9,6 +9,9 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
+  - multilingual
 ---
 
 Design and fashion courses, admissions and student work in Hanoi.

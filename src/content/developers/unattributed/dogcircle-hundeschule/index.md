@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - user accounts
 ---
 
 A dog training school website in Germany.

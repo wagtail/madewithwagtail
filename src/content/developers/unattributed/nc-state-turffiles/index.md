@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Turfgrass information and extension resources from NC State.

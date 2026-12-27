@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - donations
+  - multisite
 ---
 
 Fundraising priorities and information for supporters of Caltech.

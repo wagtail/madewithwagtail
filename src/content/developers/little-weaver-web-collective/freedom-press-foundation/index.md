@@ -8,6 +8,8 @@ sector:
   - technology
 site_type:
   - blog
+capability:
+  - donations
 ---
 
 Freedom of the Press Foundation protects and defends adversarial journalism in the 21st century. We use crowdfunding, digital security, and internet advocacy to support journalists and whistleblowers worldwide.

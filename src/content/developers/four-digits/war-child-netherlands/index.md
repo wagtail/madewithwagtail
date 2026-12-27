@@ -9,6 +9,7 @@ sector:
   - non-profit
 capability:
 - multisite
+- donations
 ---
 
 War Child Netherlands shares the charity's work supporting children affected by conflict and makes it possible to donate online.

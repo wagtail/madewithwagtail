@@ -10,6 +10,8 @@ technologies:
 - Bootstrap
 site_type:
   - news
+capability:
+  - multilingual
 ---
 
 The University of Duhok IT Directorate’s website introduces its teams and services and publishes IT news and resources for the university community.

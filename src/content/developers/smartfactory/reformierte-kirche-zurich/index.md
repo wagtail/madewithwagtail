@@ -10,6 +10,8 @@ site_type:
   - news
 capability:
 - headless
+- events
+- content workflows
 technologies:
 - Nuxt
 - Vue.js

@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 Information about summer camp programmes and accommodation in Croatia.

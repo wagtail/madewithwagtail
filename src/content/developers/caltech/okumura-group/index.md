@@ -7,6 +7,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The Caltech research group shares its work and members in chemical physics and atmospheric chemistry.

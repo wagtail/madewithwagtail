@@ -9,6 +9,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Poultry breeding products and regional programmes for Europe.

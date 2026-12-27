@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - collections
 ---
 
 NSF NCAR’s searchable archive of weather, climate, and other geoscience datasets.

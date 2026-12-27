@@ -10,6 +10,9 @@ sector:
 technologies:
 - Next.js
 - React
+capability:
+  - headless
+  - collections
 ---
 
 Chisholm & Gamon Commercial lists properties for sale and lease in Melbourne. The site offers agency information and property search.

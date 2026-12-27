@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - events
 ---
 
 An event about computing and AI infrastructure.

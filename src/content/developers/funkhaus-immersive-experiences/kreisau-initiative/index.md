@@ -8,6 +8,8 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 A Berlin-based association supporting democratic participation, education and international exchange.

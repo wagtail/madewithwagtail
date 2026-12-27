@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Cooperative Extension news, events, and resources for Warren County, North Carolina.

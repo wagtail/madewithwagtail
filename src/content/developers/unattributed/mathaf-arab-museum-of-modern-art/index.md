@@ -7,6 +7,8 @@ technologies:
 - React
 sector:
   - arts and culture
+capability:
+  - events
 ---
 
 A museum in Doha dedicated to modern and contemporary art from the Arab world.

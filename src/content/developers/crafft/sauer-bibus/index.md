@@ -10,6 +10,9 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - headless
+  - multilingual
 ---
 
 Mobile and industrial hydraulics products and engineering services.

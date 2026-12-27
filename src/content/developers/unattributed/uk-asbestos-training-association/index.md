@@ -8,6 +8,9 @@ site_url: https://www.ukata.org.uk/
 sector:
   - education
   - industry
+capability:
+  - collections
+  - user accounts
 ---
 
 Information about the association, training providers and courses.

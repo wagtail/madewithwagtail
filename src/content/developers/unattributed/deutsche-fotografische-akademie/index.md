@@ -10,6 +10,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - headless
+  - multilingual
 ---
 
 A German photography academy with events and resources.

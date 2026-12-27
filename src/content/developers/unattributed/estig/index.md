@@ -8,6 +8,8 @@ technologies:
 - Tailwind CSS
 sector:
   - education
+capability:
+  - events
 ---
 
 The School of Technology and Management at the Polytechnic Institute of Bragança in Portugal.

@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - collections
 ---
 
 A Caltech research platform for distributed acoustic sensing, seismic monitoring and public data.

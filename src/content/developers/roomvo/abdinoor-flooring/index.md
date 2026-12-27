@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - collections
 ---
 
 A Dracut, Massachusetts, flooring retailer and installer offering products, showroom information and installation guidance.

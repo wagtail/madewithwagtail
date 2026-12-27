@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - retail
+capability:
+  - events
 ---
 
 A pharmacy in Porto Mantovano, Italy.

@@ -9,6 +9,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 An Italian producer of cured meats.

@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - non-profit
+capability:
+  - collections
 ---
 
 A directory of independent digital news organisations.

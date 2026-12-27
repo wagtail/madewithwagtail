@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - multisite
 ---
 
 Campus planning, design, construction, and project information at Caltech.

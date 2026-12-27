@@ -10,6 +10,8 @@ technologies:
   - Tailwind CSS
 sector:
   - energy and environment
+capability:
+  - user accounts
 ---
 
 WOCAT is a global network on Sustainable Land Management (SLM) that promotes the documentation, sharing and use of knowledge to support adaptation, innovation and decision-making in SLM.

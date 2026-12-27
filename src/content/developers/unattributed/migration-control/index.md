@@ -9,6 +9,9 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - donations
+  - multilingual
 ---
 
 Research and documentation on the externalization of European migration policy.

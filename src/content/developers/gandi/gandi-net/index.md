@@ -10,6 +10,7 @@ site_type:
   - product
 capability:
   - multilingual
+  - user accounts
 ---
 
 Gandi helps people register domain names and set up email and web hosting. Its team moved the public website from Pyramid to Wagtail to present those services in multiple languages.

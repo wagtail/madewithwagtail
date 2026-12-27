@@ -7,6 +7,10 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - collections
+  - design system
+  - single sign-on
 ---
 
 Court information, forms, opinions and guidance for people with tax disputes.

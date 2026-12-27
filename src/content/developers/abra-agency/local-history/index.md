@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - news
+capability:
+  - collections
 ---
 
 Ukrainian history magazine and multimedia archive.

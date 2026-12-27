@@ -8,6 +8,9 @@ site_url: https://zmd.gov.zm/
 sector:
   - government
   - energy and environment
+capability:
+  - events
+  - open source
 ---
 
 Weather forecasts, warnings, and climate information for Zambia.

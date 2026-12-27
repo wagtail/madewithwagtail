@@ -10,6 +10,9 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - multilingual
 ---
 
 Sauter Metall supplies aluminium, stainless steel, and other metal products and services in Switzerland.

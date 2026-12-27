@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - headless
 ---
 
 A supplier of industrial handling equipment in Kazakhstan.

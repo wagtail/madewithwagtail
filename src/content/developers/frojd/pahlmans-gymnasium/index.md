@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - education
+capability:
+  - headless
 ---
 
 Upper secondary school in Stockholm, Sweden.

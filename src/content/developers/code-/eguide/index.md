@@ -11,6 +11,8 @@ sector:
   - travel and hospitality
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Eguide helps tour operators manage bookings, guide schedules, payments and communications.

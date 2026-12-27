@@ -9,6 +9,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 A community organization offering events and activities for members of the Caltech community.

@@ -9,6 +9,9 @@ sector:
   - healthcare
 site_type:
   - events
+capability:
+  - events
+  - user accounts
 ---
 
 Conference programmes and resources from the Global Forum on Nicotine.

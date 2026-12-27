@@ -10,6 +10,8 @@ sector:
   - sport and leisure
 site_type:
   - events
+capability:
+  - headless
 ---
 
 Information about the course, facilities and events at Skolkovo Golf Club.

@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Opera’s browser product page presents its features and download options.

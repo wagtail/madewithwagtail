@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - professional services
+capability:
+  - events
 ---
 
 A UK consultancy providing noise and vibration engineering, assessments and training.

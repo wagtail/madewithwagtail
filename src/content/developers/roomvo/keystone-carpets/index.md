@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - collections
 ---
 
 A Spokane flooring retailer with an online catalogue for carpet, hardwood, laminate, vinyl and tile, plus installation and in-home estimates.

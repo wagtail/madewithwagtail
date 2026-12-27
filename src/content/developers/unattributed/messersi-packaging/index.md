@@ -9,6 +9,8 @@ site_type:
   - product
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 Packaging machinery and end-of-line automation from an Italian manufacturer.

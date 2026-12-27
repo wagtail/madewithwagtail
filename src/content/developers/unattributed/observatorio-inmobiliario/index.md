@@ -10,6 +10,8 @@ site_type:
   - events
 sector:
   - industry
+capability:
+  - user accounts
 ---
 
 Spanish real estate news, magazines, events and market information.

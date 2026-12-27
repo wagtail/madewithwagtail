@@ -11,6 +11,9 @@ sector:
   - technology
 site_type:
   - documentation
+capability:
+  - headless
+  - multilingual
 ---
 
 eBay Export explains how sellers can list products on eBay, configure international shipping and reach buyers in other markets.

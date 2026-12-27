@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - education
+capability:
+  - user accounts
 ---
 
 Iceland Driving Instructors' Association´s website has a list of all driving instructors in the association where students can search for an instructor in their area. As well the site offers students to buy access to study materials and tests.

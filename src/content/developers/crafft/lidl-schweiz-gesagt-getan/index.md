@@ -8,6 +8,7 @@ sector:
   - energy and environment
 capability:
 - multilingual
+- headless
 technologies:
 - Next.js
 - React

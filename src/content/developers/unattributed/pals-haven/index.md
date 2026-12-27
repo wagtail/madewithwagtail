@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 An animal shelter website.

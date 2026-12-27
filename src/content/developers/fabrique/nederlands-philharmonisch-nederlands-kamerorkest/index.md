@@ -10,6 +10,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - headless
+  - events
 ---
 
 Concerts, news, and programme information for the Netherlands Philharmonic and Netherlands Chamber Orchestra.

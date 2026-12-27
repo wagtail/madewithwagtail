@@ -9,6 +9,9 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - events
+  - user accounts
 ---
 
 Project news, documentation links and resources for the open-source data management platform.

@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Conference site with programmes and selected papers on political institutions and economic policymaking.

@@ -7,6 +7,8 @@ sector:
   - energy and environment
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 A website for Corte’s metals recovery and recycling business.

@@ -8,6 +8,9 @@ technologies:
 sector:
   - science and research
   - education
+capability:
+  - donations
+  - events
 ---
 
 Research, education and community programmes for the Gulf of Maine.

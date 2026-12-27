@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 Ressources sur l’alimentation destinées aux milieux éducatifs du Québec.

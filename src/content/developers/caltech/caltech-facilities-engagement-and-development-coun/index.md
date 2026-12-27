@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The council shares employee engagement, professional development and workplace resources for Caltech Facilities.

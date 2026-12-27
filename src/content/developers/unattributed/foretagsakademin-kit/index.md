@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 A Swedish training project for employees of small businesses in Stockholm County.

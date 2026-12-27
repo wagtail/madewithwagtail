@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 Lesson plans and teaching resources for primary schools, from Oxford Brookes University.

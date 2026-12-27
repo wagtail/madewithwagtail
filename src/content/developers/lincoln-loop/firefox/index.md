@@ -7,6 +7,10 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
+  - design system
+  - content workflows
 ---
 
 The official Firefox browser website, with downloads, features and product information. Lincoln Loop built Wagtail publishing components and a frontend component library in collaboration with Mozilla’s developers.

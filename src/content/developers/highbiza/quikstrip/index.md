@@ -11,6 +11,8 @@ sector:
 site_type:
   - product
   - documentation
+capability:
+  - user accounts
 ---
 
 The public website for Quikstrip.

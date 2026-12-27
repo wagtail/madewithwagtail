@@ -9,6 +9,8 @@ sector:
   - science and research
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 A resource from the Population Council’s GIRL Center that maps evidence and programmes on gender equality in education.

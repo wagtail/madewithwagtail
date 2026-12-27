@@ -10,6 +10,10 @@ technologies:
 sector:
   - non-profit
   - healthcare
+capability:
+  - events
+  - multilingual
+  - donations
 ---
 
 Medical Aid for Palestinians explains its programmes and emergency response work and provides ways to support the charity.

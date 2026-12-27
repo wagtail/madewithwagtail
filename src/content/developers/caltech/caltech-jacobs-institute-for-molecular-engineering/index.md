@@ -7,6 +7,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The Jacobs Institute brings molecular engineering to the development of medicines and medical devices.

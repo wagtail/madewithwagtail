@@ -9,6 +9,10 @@ sector:
   - arts and culture
 site_type:
   - news
+capability:
+  - headless
+  - personalization
+  - AI
 ---
 
 It’s Nice That publishes news, features and interviews about visual culture and the creative industries.

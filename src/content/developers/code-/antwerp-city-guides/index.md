@@ -11,6 +11,8 @@ sector:
 site_type:
   - events
   - e-commerce
+capability:
+  - multilingual
 ---
 
 The Antwerp city guides association offers walks and sells tickets for tours and events.

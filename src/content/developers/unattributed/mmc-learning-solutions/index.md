@@ -8,6 +8,8 @@ technologies:
   - Tailwind CSS
 sector:
   - education
+capability:
+  - events
 ---
 
 A provider of digital learning and education services.

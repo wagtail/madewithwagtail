@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - collections
 ---
 
 A Vietnamese maker of handmade cement, terrazzo and ceramic tiles.

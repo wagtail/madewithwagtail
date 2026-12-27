@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multisite
 ---
 
 Local programmes, events and advice from the Dare County Center of North Carolina Cooperative Extension.

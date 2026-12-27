@@ -10,6 +10,8 @@ sector:
   - energy and environment
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 The public website for Aspen Benelux.

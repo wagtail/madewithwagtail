@@ -7,6 +7,8 @@ sector:
   - science and research
 site_type:
   - reports
+capability:
+  - events
 ---
 
 The V-Dem Institute publishes data and research on democracy around the world.

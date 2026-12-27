@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - documentation
+capability:
+  - events
 ---
 
 Technology support and website guidance for North Carolina Cooperative Extension staff.

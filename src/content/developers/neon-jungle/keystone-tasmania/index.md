@@ -8,6 +8,8 @@ technologies:
   - htmx
 sector:
   - education
+capability:
+  - user accounts
 ---
 
 Keystone is the go-to organisation for facilitating building and construction industry workforce development in Tasmania. Their work is funded by a levy on building and construction projects, which then funds workforce development projects via a training subsidy across all sectors of the industry.

@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - donations
 ---
 
 Information and resources from NC State Extension on community gardens.

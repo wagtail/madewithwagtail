@@ -7,6 +7,9 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - personalization
+  - AI
 ---
 
 The US online store and product information site for Tempur-Pedic mattresses and bedding.

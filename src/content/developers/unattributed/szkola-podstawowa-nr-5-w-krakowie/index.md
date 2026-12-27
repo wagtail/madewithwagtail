@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - news
+capability:
+  - multilingual
 ---
 
 School news and information for Primary School No. 5 in Kraków.

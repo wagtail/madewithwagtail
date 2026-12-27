@@ -11,6 +11,10 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - headless
+  - multisite
+  - collections
 ---
 
 Hydraulic engineering, equipment and support in Portugal.

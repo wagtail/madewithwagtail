@@ -10,6 +10,9 @@ sector:
   - sport and leisure
 site_type:
   - events
+capability:
+  - user accounts
+  - events
 ---
 
 Event and visitor information for the UK Games Expo tabletop games convention.

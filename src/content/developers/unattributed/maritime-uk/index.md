@@ -7,6 +7,9 @@ technologies:
   - Bootstrap
 sector:
   - industry
+capability:
+  - events
+  - user accounts
 ---
 
 The umbrella body for the UK’s maritime industries.

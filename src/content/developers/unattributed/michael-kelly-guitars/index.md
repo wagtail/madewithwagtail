@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 A guitar brand’s product catalogue, artist profiles and support information.

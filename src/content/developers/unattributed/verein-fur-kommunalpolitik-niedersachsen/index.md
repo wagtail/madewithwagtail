@@ -10,6 +10,8 @@ technologies:
 sector:
   - government
   - education
+capability:
+  - events
 ---
 
 A Lower Saxony association offering training and resources on local government.

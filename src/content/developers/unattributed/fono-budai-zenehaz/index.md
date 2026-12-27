@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 The programme and publications of Budapest’s folk, jazz and world music venue.

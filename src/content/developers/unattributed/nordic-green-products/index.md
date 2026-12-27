@@ -7,6 +7,8 @@ technologies:
 - React
 sector:
   - industry
+capability:
+  - multilingual
 ---
 
 A Norwegian supplier of industrial surface treatment services.

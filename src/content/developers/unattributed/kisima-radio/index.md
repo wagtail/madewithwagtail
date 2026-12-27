@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - arts and culture
+capability:
+  - events
 ---
 
 The Kisima Radio station website.

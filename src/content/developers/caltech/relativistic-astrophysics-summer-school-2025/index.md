@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Programme and lecture schedule for Caltech’s 2025 graduate summer school on relativistic astrophysics.

@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 Fundraising campaigns and donations for UNICEF France.

@@ -9,6 +9,10 @@ sector:
   - science and research
 site_type:
   - resource hub
+capability:
+  - collections
+  - events
+  - open source
 ---
 
 National Cancer Institute research resources for early cancer detection and biomarkers.

@@ -11,6 +11,9 @@ sector:
   - technology
 site_type:
   - portfolio
+capability:
+  - headless
+  - multilingual
 ---
 
 A Chilean technology and digital marketing consultancy offering web development, automation, and multilingual publishing services.

@@ -9,4 +9,6 @@ technologies:
   - Alpine.js
 sector:
   - education
+capability:
+  - events
 ---

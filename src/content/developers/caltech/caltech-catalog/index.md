@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - documentation
+capability:
+  - collections
 ---
 
 The official Caltech catalog of courses and academic requirements.

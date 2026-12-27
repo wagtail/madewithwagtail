@@ -10,6 +10,8 @@ site_type:
 technologies:
 - Bootstrap
 - htmx
+capability:
+  - user accounts
 ---
 
 TrackHobbs is a flying club management package that helps aircraft owners, partnerships, clubs, and schools manage their aircraft.

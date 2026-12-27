@@ -9,6 +9,10 @@ sector:
   - non-profit
 site_type:
   - portfolio
+capability:
+  - donations
+  - multilingual
+  - open source
 ---
 
 Open-source civic participation projects and resources from Liquid Democracy.

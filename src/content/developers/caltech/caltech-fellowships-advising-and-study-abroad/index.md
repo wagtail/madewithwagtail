@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
+  - multisite
 ---
 
 Advising and resources for fellowships and study abroad at Caltech.

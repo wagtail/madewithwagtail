@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The public archive for Caltech’s 2024 Applied Physics and Materials Science symposium.

@@ -10,6 +10,8 @@ sector:
   - finance
 site_type:
   - news
+capability:
+  - headless
 ---
 
 An Arabic-language website covering investment, trading, and financial services.

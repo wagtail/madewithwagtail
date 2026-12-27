@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - blog
+capability:
+  - events
 ---
 
 An NC State Extension programme sharing youth perspectives, stories, and resources.

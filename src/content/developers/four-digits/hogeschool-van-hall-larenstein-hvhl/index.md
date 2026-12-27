@@ -7,6 +7,7 @@ sector:
   - education
 capability:
   - multilingual
+  - events
 ---
 
 Van Hall Larenstein University of Applied Sciences (HVHL) is a renowned educational institution focused on offering practice-oriented courses in the field of sustainability, nature and the environment. The new website, developed by Four Digits, is designed to support the college's international ambitions and provides comprehensive information on the various courses and services offered by HVHL. An important aspect of this website is its multilingualism. HVHL targets a broad, international audience, which is why the site is available in Dutch, German and English. This makes it easier for international students and stakeholders to find and understand information, contributing to the attractiveness of the college to a global audience.

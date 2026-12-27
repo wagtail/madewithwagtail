@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 NC State Extension publishes research, event information, and guidance for organic producers.

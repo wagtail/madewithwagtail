@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - news
+capability:
+  - multilingual
 ---
 
 Kyrgyzstan’s national news agency, with coverage in multiple languages.

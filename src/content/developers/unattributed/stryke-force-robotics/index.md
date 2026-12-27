@@ -11,6 +11,8 @@ technologies:
 sector:
   - education
   - technology
+capability:
+  - events
 ---
 
 The website of a student robotics team in Kalamazoo, Michigan.

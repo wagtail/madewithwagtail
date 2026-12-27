@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - energy and environment
+capability:
+  - events
 ---
 
 Provides information to patrons of Red Butte Botanic Garden & Arboretum in Salt Lake City, Utah.

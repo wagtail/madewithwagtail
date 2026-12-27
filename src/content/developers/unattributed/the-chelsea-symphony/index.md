@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - donations
+  - events
 ---
 
 A New York City orchestra and its public programme site.

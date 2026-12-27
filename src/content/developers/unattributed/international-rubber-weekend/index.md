@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - events
+capability:
+  - collections
 ---
 
 The website of the International Rubber Weekend event.

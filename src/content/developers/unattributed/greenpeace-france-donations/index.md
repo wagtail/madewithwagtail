@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - energy and environment
+capability:
+  - donations
 ---
 
 Fundraising campaigns and donations for Greenpeace France.

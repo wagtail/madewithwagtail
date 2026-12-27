@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - travel and hospitality
+capability:
+  - events
 ---
 
 A French restaurant in Costa Mesa, California.

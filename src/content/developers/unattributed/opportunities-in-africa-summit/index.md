@@ -9,6 +9,9 @@ sector:
   - finance
 site_type:
   - events
+capability:
+  - multilingual
+  - user accounts
 ---
 
 Information and registration details for the international investment summit.

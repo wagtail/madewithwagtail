@@ -10,6 +10,9 @@ sector:
   - travel and hospitality
 site_type:
   - events
+capability:
+  - headless
+  - multilingual
 ---
 
 Conference and event information from Hotel Neptun in Warnemünde.

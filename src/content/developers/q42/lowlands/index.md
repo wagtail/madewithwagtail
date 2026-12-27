@@ -10,6 +10,10 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - headless
+  - events
+  - multilingual
 ---
 
 Programme and visitor information for the Dutch Lowlands music and arts festival.

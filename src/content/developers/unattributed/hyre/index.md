@@ -10,6 +10,8 @@ technologies:
 - React
 sector:
   - travel and hospitality
+capability:
+  - headless
 ---
 
 A Nordic car-sharing service with app-based bookings and rentals.

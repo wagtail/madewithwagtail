@@ -10,6 +10,9 @@ sector:
   - travel and hospitality
 site_type:
   - blog
+capability:
+  - headless
+  - multilingual
 ---
 
 Motorhome travel guides and ideas from Yescapa.

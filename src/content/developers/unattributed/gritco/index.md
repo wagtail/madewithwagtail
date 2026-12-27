@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A Dutch manufacturer and supplier of abrasive blasting equipment.

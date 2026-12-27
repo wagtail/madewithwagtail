@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 An ecommerce product data and feed management service.

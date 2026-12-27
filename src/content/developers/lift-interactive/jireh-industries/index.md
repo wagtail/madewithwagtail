@@ -8,6 +8,8 @@ site_url: https://www.jireh.com/
 sector:
   - technology
   - industry
+capability:
+  - user accounts
 ---
 
 JIREH INDUSTRIES designs and manufactures scanners used in testing across a variety of industries including oil & gas, power generation, and aersopace. The scope of the products are highly specialized and JIREH is a leader in their space. Each product is highly technical, functional, and beautiful in it's own right.

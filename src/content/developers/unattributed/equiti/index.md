@@ -9,6 +9,8 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Products and information from Equiti Group.

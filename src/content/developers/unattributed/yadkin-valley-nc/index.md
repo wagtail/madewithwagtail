@@ -10,6 +10,8 @@ sector:
   - food and agriculture
 site_type:
   - events
+capability:
+  - events
 ---
 
 Travel information for North Carolina’s Yadkin Valley, including wine trails, outdoor activities and events.

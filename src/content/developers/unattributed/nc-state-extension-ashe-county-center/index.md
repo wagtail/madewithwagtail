@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multisite
 ---
 
 Local agriculture, community and youth programmes in Ashe County, North Carolina.

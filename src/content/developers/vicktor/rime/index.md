@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - industry
+capability:
+  - multilingual
 ---
 
 German sheet metal and fabrication company.

@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - industry
+capability:
+  - headless
 ---
 
 A residential construction company in Saint Petersburg.

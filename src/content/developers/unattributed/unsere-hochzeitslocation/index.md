@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - travel and hospitality
+capability:
+  - user accounts
 ---
 
 A German directory of wedding venues.

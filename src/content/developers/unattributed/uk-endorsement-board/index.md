@@ -9,6 +9,8 @@ technologies:
 sector:
   - government
   - finance
+capability:
+  - events
 ---
 
 The body responsible for endorsing international accounting standards for use in the United Kingdom.

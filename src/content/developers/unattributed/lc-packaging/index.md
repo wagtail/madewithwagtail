@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 An international supplier of industrial packaging.

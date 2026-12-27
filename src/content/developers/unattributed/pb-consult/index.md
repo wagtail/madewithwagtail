@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 A transport planning and engineering consultancy based in Nuremberg.

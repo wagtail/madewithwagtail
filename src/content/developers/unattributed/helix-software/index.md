@@ -9,6 +9,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 A software consultancy showcasing its engineering services and client projects.

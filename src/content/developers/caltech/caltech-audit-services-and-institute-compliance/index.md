@@ -9,6 +9,8 @@ site_type:
   - documentation
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s Audit Services and Institute Compliance office presents guidance and resources for the campus community.

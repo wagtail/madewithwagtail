@@ -8,6 +8,8 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 Company information, news and careers from the Croatian retailer Konzum.

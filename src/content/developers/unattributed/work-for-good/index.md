@@ -7,6 +7,8 @@ technologies:
 - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - user accounts
 ---
 
 A UK fundraising platform that helps small businesses support registered charities.

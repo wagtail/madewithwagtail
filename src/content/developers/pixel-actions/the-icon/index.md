@@ -7,6 +7,8 @@ sector:
   - professional services
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 The residential tower’s site presents its apartments and amenities in Limassol.

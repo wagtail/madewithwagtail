@@ -9,6 +9,10 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
+  - collections
+  - multisite
 ---
 
 Research and academic programs in mechanical and civil engineering.

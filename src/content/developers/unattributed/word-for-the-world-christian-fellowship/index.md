@@ -8,6 +8,9 @@ technologies:
 - React
 sector:
   - non-profit
+capability:
+  - headless
+  - events
 ---
 
 A Christian church based in Makati, Philippines, with information about services and local congregations.

@@ -7,6 +7,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s Farley research group studies noble gases and shares information about its research and instrumentation.

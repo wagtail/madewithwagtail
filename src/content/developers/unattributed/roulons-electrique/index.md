@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - energy and environment
+capability:
+  - multilingual
 ---
 
 An Équiterre campaign about electric mobility in Quebec.

@@ -9,6 +9,8 @@ technologies:
 sector:
   - finance
   - travel and hospitality
+capability:
+  - multilingual
 ---
 
 Garantiefonds Reizen provides insolvency protection for travel organisers and agencies, helping protect their customers if a travel business fails.

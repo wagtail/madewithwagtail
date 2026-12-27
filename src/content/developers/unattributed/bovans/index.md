@@ -9,6 +9,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Information about Bovans commercial layer breeds and their management.

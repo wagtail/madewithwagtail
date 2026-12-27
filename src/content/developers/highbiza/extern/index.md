@@ -8,6 +8,8 @@ technologies:
 sector:
   - industry
   - professional services
+capability:
+  - user accounts
 ---
 
 The public website for Extern.

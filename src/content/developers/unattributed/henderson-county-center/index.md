@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - education
+capability:
+  - multisite
 ---
 
 Local programmes, events and advice from the Henderson County Center of North Carolina Cooperative Extension.

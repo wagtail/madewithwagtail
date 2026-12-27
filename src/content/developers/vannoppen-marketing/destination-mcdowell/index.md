@@ -9,6 +9,8 @@ sector:
   - travel and hospitality
 site_type:
   - events
+capability:
+  - events
 ---
 
 A visitor guide to McDowell County, North Carolina, with travel information, events and places to stay.

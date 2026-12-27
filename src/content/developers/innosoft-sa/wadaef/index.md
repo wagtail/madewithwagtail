@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - professional services
+capability:
+  - user accounts
 ---
 
 a site to showcase the job career event in eastern province in Saudi Arabia managed by Sharqiya Chamber

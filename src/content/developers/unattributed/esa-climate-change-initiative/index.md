@@ -10,6 +10,9 @@ sector:
   - energy and environment
 site_type:
   - resource hub
+capability:
+  - events
+  - multilingual
 ---
 
 Climate data, research and educational resources from the European Space Agency.

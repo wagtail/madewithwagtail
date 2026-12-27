@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - travel and hospitality
+capability:
+  - headless
 ---
 
 A restaurant in Dhaka, Bangladesh.

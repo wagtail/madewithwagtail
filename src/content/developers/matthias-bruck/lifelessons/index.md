@@ -9,6 +9,8 @@ site_type:
   - e-commerce
 sector:
   - healthcare
+capability:
+  - user accounts
 ---
 
 [lifelessons](https://www.lifelessons.de) is a specialized online platform designed to support and empower professionals in therapeutic fields. Tailored specifically for psychologists, counselors, social workers, and other mental health practitioners, the site offers online video courses, continuing education opportunities, and practical tools to enhance their professional practice.

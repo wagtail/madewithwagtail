@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 The center publishes events and information about its work at the intersection of pure and applied mathematics.

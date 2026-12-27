@@ -9,6 +9,7 @@ site_type:
 - e-commerce
 capability:
 - multilingual
+- headless
 technologies:
 - Nuxt
 - Vue.js

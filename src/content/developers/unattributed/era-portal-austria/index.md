@@ -9,6 +9,9 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - events
+  - user accounts
 ---
 
 News, documents and information on European research policy and its implementation in Austria.

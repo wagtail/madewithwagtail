@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A supplier of industrial pumps, filtration and mixing technology.

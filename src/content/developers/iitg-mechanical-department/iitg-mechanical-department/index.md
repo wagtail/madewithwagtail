@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - education
+capability:
+  - events
 ---
 
 The department of mechanical engineering, being one of the largest and oldest departments of the institute, caters to its students with class tutorial and state-of-the-art laboratories. The department is continuously striving to achieve excellence in education, academic and industry-oriented research as well as consultancy work with service to the society.

@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - collections
 ---
 
 The official website of St Gregory’s College, an Australian school.

@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - healthcare
+capability:
+  - multilingual
 ---
 
 The network of dialysis clinics "Nephrocenter" is already a leader in the Ukrainian dialysis market. Only this year, our company opened four modern centers - in Kiev, Lviv, Odessa and Zaporizhzhi. More than 400 patients already use the services of our centers, and our patients receive the full range of services free of charge - Nephrocenter operates under the Medical Guarantees Program.

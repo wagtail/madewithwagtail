@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - content workflows
 ---
 
 Chad’s national meteorological agency publishes forecasts, weather warnings and climate information.

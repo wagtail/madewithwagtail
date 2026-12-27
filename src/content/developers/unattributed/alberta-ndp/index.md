@@ -6,6 +6,8 @@ site_url: https://albertandp.ca/
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 The Alberta New Democratic Party’s public website for news, policies and local representatives.

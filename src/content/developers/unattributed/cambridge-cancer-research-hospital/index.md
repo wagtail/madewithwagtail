@@ -7,6 +7,8 @@ sector:
   - healthcare
 site_type:
   - news
+capability:
+  - events
 ---
 
 Project news and information about the planned Cambridge Cancer Research Hospital.

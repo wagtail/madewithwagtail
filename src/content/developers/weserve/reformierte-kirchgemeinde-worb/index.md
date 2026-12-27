@@ -8,6 +8,8 @@ technologies:
 - htmx
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 The Reformed church community in Worb, Switzerland.

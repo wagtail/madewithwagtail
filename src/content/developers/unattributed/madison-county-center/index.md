@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - education
+capability:
+  - multisite
 ---
 
 Local programmes, services and events from NC State Extension in Madison County.

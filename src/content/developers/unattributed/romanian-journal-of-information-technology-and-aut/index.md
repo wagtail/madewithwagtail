@@ -9,6 +9,8 @@ sector:
   - science and research
 site_type:
   - news
+capability:
+  - multilingual
 ---
 
 Research journal published by Romania’s National Institute for Research and Development in Informatics.

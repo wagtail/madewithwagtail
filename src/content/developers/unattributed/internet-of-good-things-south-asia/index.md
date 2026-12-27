@@ -7,6 +7,10 @@ sector:
   - non-profit
 site_type:
   - resource hub
+capability:
+  - user accounts
+  - multilingual
+  - open source
 ---
 
 A mobile-friendly public information site for communities in South Asia.

@@ -11,6 +11,8 @@ technologies:
 sector:
   - education
   - science and research
+capability:
+  - headless
 ---
 
 An online mathematics and physics education website.

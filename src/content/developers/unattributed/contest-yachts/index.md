@@ -10,6 +10,9 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - events
 ---
 
 Yacht models and services from the Dutch boatbuilder.

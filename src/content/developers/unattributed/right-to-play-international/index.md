@@ -9,6 +9,9 @@ technologies:
   - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - donations
+  - multilingual
 ---
 
 The international nonprofit’s website about learning, wellbeing and children’s rights through play.

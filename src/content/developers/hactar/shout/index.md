@@ -7,6 +7,8 @@ technologies:
 - Tailwind CSS
 sector:
   - healthcare
+capability:
+  - donations
 ---
 
 A UK text messaging support service from Mental Health Innovations.

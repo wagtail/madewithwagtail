@@ -9,6 +9,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A Czech dairy products supplier and manufacturer.

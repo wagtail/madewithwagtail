@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 An independent postgraduate school in Ljubljana, Slovenia.

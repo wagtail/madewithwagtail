@@ -9,6 +9,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 The Dutch digital agency’s services, projects and articles.

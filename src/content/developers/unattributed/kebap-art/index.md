@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - travel and hospitality
+capability:
+  - multilingual
 ---
 
 The website of a kebap restaurant in Austria.

@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 The professional association shares resources and activities for North Carolina Extension staff in family and consumer sciences.

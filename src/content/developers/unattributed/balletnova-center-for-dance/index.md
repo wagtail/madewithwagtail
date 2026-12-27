@@ -9,6 +9,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
+  - user accounts
 ---
 
 A dance school and performance organisation in Northern Virginia offering classes and community programmes.

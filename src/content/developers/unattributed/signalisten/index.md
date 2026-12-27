@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - government
+capability:
+  - headless
 ---
 
 Municipal housing and tenant services in Solna, Sweden.

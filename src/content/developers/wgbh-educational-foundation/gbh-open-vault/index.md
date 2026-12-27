@@ -10,6 +10,7 @@ sector:
   - education
 capability:
 - headless
+- collections
 technologies:
 - React
 ---

@@ -8,6 +8,8 @@ technologies:
 - htmx
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 The Reformed parish of Strättligen in Thun.

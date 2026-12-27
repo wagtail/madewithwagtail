@@ -10,6 +10,8 @@ technologies:
   - Tailwind CSS
 sector:
   - healthcare
+capability:
+  - donations
 ---
 
 **Meningitis Now** funds research, raises awareness and provides support to people facing meningitis,

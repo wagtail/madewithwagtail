@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - news
+capability:
+  - user accounts
 ---
 
 Portuguese news and technical information on urban rehabilitation and sustainable construction.

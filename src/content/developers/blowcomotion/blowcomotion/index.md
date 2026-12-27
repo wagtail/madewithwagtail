@@ -8,6 +8,8 @@ technologies:
   - htmx
 sector:
   - arts and culture
+capability:
+  - user accounts
 ---
 
 A site used to facilitate operations of the Blowcomotion band. It can sign up members, record attendance, check out instruments from the library, collect booking requests and donations.

@@ -9,6 +9,8 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 Wisconsin’s online resource center for commercial tobacco prevention and treatment.

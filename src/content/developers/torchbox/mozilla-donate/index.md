@@ -7,6 +7,7 @@ sector:
   - non-profit
 capability:
   - multilingual
+  - donations
 ---
 
 Mozilla Donate is a tangible way for supporters across the world to support Mozilla Foundation, a non-profit organisation that promotes openness, innovation and participation on the Internet. Torchbox worked in a globally dispersed blended client/agency software engineering team with Mozilla Foundation to replatform Mozilla Donate to Wagtail.

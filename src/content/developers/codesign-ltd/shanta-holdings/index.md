@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - portfolio
+capability:
+  - headless
 ---
 
 Shanta Holdings develops residential and commercial properties in Bangladesh. Its website presents current developments, completed projects and company information.

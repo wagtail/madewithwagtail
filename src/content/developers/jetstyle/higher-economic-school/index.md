@@ -10,6 +10,9 @@ technologies:
 - React
 site_type:
   - events
+capability:
+  - headless
+  - collections
 ---
 
 The Higher Economic School offers business education for managers and companies in Yekaterinburg. Its website lists courses and seminars, introduces instructors and publishes management resources.

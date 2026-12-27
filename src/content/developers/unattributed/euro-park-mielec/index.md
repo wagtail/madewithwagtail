@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - government
+capability:
+  - multilingual
 ---
 
 Information for investors in the Polish special economic zone.

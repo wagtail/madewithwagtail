@@ -9,6 +9,9 @@ technologies:
 sector:
   - science and research
   - education
+capability:
+  - events
+  - user accounts
 ---
 
 A University of Nova Gorica-led postdoctoral programme using machine learning and high-performance computing in research.

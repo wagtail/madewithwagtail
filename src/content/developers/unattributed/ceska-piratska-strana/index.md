@@ -9,6 +9,8 @@ sector:
   - government
 site_type:
   - news
+capability:
+  - donations
 ---
 
 News, policies and information from the Czech Pirate Party.

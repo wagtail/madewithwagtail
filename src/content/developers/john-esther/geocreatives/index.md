@@ -9,6 +9,7 @@ technologies:
   - Tailwind CSS
 capability:
   - maps
+  - user accounts
 sector:
   - professional services
 ---

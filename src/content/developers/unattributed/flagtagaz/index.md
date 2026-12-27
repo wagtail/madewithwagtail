@@ -8,6 +8,8 @@ technologies:
   - Tailwind CSS
 sector:
   - sport and leisure
+capability:
+  - events
 ---
 
 An indoor entertainment venue in Flagstaff, Arizona.

@@ -10,6 +10,7 @@ sector:
   - arts and culture
 capability:
 - multilingual
+- collections
 ---
 
 Bilingual funding and information website for Aotearoa New Zealand’s Māori broadcast funding agency.

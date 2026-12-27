@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - food and agriculture
+capability:
+  - multilingual
 ---
 
 AGRINFO is a programme funded by the European Union and implemented by COLEAD (Committee Linking Entrepreneurship-Agriculture-Development).

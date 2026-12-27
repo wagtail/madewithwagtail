@@ -9,6 +9,8 @@ sector:
   - non-profit
 site_type:
   - news
+capability:
+  - donations
 ---
 
 Independent fact checks, research and resources from the UK charity Full Fact.

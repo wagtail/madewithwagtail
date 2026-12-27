@@ -9,6 +9,9 @@ technologies:
 - Bootstrap
 site_type:
   - product
+capability:
+  - multisite
+  - multilingual
 ---
 
 Dutch industrial wear protection and fabrication services.

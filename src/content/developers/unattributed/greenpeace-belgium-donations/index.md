@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - energy and environment
+capability:
+  - multilingual
 ---
 
 Greenpeace Belgium’s fundraising site for its environmental campaigns.

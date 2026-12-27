@@ -7,6 +7,8 @@ sector:
   - travel and hospitality
 capability:
 - booking
+- headless
+- multilingual
 technologies:
 - Nuxt
 - Tailwind CSS

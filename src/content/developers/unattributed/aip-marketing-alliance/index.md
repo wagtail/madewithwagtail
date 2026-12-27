@@ -9,6 +9,8 @@ sector:
   - finance
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 Insurance distribution services and resources for wholesalers, brokerages and agents.

@@ -7,6 +7,8 @@ technologies:
   - React
 sector:
   - energy and environment
+capability:
+  - multilingual
 ---
 
 The public information and customer-service site of a Dutch heat supplier.

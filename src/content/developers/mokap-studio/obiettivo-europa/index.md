@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - blog
+capability:
+  - user accounts
 ---
 
 The largest Italian directory and search engine, daily updated, for EU, national and local funding programs. The programs includes funding for projects related to: environment, social inclusion, local development, tourism, digital transformation and many more.

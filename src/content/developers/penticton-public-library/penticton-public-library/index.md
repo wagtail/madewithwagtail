@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - arts and culture
+capability:
+  - user accounts
 ---
 
 The Penticton Public Library is a municipal library located in Penticton, British Columbia, Canada, a community of 33,000 people.

@@ -12,6 +12,8 @@ technologies:
 - Tailwind CSS
 sector:
   - industry
+capability:
+  - headless
 ---
 
 A Brazilian engineering and construction company.

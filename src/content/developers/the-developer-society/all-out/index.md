@@ -7,6 +7,7 @@ sector:
   - non-profit
 capability:
 - multilingual
+- content workflows
 technologies:
 - React
 ---

@@ -7,6 +7,8 @@ sector:
   - arts and culture
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 Tattoo and piercing studio locations, services and booking information.

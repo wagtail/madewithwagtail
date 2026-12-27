@@ -9,6 +9,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
 ---
 
 A Portuguese conference on cultural heritage, tourism and social sustainability.

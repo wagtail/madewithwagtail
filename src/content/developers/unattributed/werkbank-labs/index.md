@@ -11,6 +11,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 Articles on design, technology and digital products from Werkbank.

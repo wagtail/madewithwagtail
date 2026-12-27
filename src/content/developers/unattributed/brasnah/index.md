@@ -7,6 +7,8 @@ sector:
   - energy and environment
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 Brasnah presents its environmental measurement and data analysis services for agriculture, forestry, and land management.

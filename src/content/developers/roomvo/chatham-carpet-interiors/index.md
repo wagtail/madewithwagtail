@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - collections
 ---
 
 A Siler City, North Carolina, flooring showroom with products, installation services and an online room visualizer.

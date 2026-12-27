@@ -8,6 +8,8 @@ technologies:
 sector:
   - education
   - non-profit
+capability:
+  - donations
 ---
 
 A UK based charity founded by Dr. Ramla Jarrar in 2008. Their main objective is to sponsor the advancement of education in Tunisia through running different programs aimed to promote education.

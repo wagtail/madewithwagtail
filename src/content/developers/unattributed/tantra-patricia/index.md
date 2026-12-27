@@ -7,6 +7,8 @@ sector:
   - sport and leisure
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 The website of a massage studio in Prague.

@@ -10,6 +10,8 @@ technologies:
 sector:
   - sport and leisure
   - travel and hospitality
+capability:
+  - multilingual
 ---
 
 Information on ski resorts, lessons and mountain holidays in France.

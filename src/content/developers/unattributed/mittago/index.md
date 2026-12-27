@@ -8,6 +8,9 @@ technologies:
 - React
 sector:
   - travel and hospitality
+capability:
+  - headless
+  - multilingual
 ---
 
 A car rental and mobility service in Chile.

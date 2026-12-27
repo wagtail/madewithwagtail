@@ -9,6 +9,9 @@ technologies:
 - Bootstrap
 sector:
   - technology
+capability:
+  - user accounts
+  - open source
 ---
 
 Internship opportunities and resources for contributors to free and open-source software.

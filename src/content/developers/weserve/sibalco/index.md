@@ -10,6 +10,8 @@ site_type:
   - product
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 Swiss supplier of industrial sensors, controls, signalling and connector products.

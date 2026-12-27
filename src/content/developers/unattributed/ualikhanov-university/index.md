@@ -6,6 +6,8 @@ site_url: https://shokan.edu.kz/kk/
 sector:
   - education
   - science and research
+capability:
+  - events
 ---
 
 Academic programmes, research and campus information from Ualikhanov University in Kazakhstan.

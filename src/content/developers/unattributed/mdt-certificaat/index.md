@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - government
+capability:
+  - user accounts
 ---
 
 A certificate tool for organisations involved in the Dutch youth service programme.

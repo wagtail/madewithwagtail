@@ -8,6 +8,9 @@ technologies:
 sector:
   - education
   - science and research
+capability:
+  - events
+  - multisite
 ---
 
 Research, education, and programs in economics and management at Caltech.

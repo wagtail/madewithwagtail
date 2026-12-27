@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 The website of the Reformed parish in Grosshöchstetten, Switzerland, with news and service information.

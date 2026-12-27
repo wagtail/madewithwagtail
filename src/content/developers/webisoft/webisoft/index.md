@@ -7,6 +7,8 @@ site_type:
   - product
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 Webisoft develops web and mobile applications B2C and B2B, in order to make commerce and management more efficient using the tools of the web.

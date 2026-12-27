@@ -7,6 +7,10 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - user accounts
+  - events
+  - personalization
 ---
 
 Official UK guidance and resources for starting, growing and exporting a business.

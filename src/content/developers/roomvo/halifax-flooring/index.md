@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - collections
 ---
 
 An Orem, Utah, flooring retailer with an online product catalogue, installation services and showroom and warehouse information.

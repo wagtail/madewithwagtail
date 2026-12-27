@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - healthcare
+capability:
+  - multilingual
 ---
 
 A medical imaging provider in Switzerland.

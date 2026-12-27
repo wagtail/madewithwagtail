@@ -7,6 +7,9 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - events
+  - multisite
 ---
 
 Nanoscience research and shared facilities at Caltech.

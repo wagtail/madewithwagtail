@@ -8,6 +8,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - events
 ---
 
 The design studio presents its interior architecture and design projects.

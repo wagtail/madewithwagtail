@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - travel and hospitality
+capability:
+  - multilingual
 ---
 
 Houm Hotels is a family business. We have been managing holiday resorts for 50 years and this year we have combined our experience in tourism management and our knowledge in technology and marketing (the best of each generation) in order to create the firm Houm Hotels.

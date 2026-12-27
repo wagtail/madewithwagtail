@@ -11,6 +11,8 @@ technologies:
 - Tailwind CSS
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Capital Venture is software for managing private equity and other alternative investments. The website introduces its tools for fund operations, reporting and investor relations.

@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 A bridal magazine featuring wedding planning ideas, real weddings and vendor resources.

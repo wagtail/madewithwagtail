@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - non-profit
+capability:
+  - multilingual
 ---
 
 A Leipzig foundation supporting media freedom and journalism.

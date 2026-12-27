@@ -11,6 +11,8 @@ sector:
   - healthcare
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 The public website of a clinical imaging training and assessment platform.

@@ -7,6 +7,9 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - multilingual
+  - user accounts
 ---
 
 Conference information for the Python Software Foundation’s 2027 PyCon US event.

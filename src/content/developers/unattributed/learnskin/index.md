@@ -10,6 +10,8 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 A public website offering dermatology education for health professionals.

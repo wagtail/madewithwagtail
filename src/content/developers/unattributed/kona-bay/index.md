@@ -9,6 +9,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Shrimp genetics, broodstock and aquaculture resources from Kona Bay.

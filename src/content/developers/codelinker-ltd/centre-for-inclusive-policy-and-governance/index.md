@@ -10,6 +10,8 @@ site_type:
   - events
 technologies:
   - Svelte
+capability:
+  - events
 ---
 
 The Centre for Inclusive Policy and Governance shares research, publications and events on public policy in Bangladesh.

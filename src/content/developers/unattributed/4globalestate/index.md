@@ -11,6 +11,9 @@ technologies:
   - Tailwind CSS
 sector:
   - professional services
+capability:
+  - multilingual
+  - user accounts
 ---
 
 An international property portal with listings and location information.

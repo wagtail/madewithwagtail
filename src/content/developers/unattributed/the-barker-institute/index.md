@@ -10,6 +10,8 @@ technologies:
 sector:
   - education
   - science and research
+capability:
+  - events
 ---
 
 The research and professional learning centre of Barker College in Sydney.

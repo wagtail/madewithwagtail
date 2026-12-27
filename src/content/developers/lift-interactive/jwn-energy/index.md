@@ -9,6 +9,8 @@ sector:
 site_type:
   - events
   - news
+capability:
+  - events
 ---
 
 A source for oil & gas news, data, research reports and event information—updated daily. The JWN Energy team are energy professionals who provide the information, insight and analysis people need to stay informed and understand what’s happening in the oil and gas industry.

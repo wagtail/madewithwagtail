@@ -8,6 +8,9 @@ sector:
 technologies:
   - Bootstrap
 in_cooperation_with_slug: dilan-m-rostam
+capability:
+  - multilingual
+  - events
 ---
 
 The University of Duhok (UoD) is a fast-growing institution in the Duhok. It is situated on the international highway between Iraq and Turkey.

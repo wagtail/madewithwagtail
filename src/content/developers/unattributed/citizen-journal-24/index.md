@@ -8,6 +8,8 @@ technologies:
 - React
 site_type:
   - news
+capability:
+  - headless
 ---
 
 A Bengali-language news publication.

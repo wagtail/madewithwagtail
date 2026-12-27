@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - energy and environment
+capability:
+  - multilingual
 ---
 
 Waste collection and environmental services in the Province of Gorizia, Italy.

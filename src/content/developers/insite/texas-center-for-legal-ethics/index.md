@@ -8,6 +8,9 @@ site_url: https://www.legalethicstexas.com/
 sector:
   - education
   - professional services
+capability:
+  - donations
+  - user accounts
 ---
 
 The Texas Center for Legal Ethics provides continuing education courses and resources on professional responsibility for Texas attorneys.

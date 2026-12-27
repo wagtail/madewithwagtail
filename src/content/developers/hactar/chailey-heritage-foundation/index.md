@@ -7,6 +7,9 @@ sector:
   - education
   - healthcare
   - non-profit
+capability:
+  - donations
+  - events
 ---
 
 Chailey Heritage Foundation provides education and care for children and young people with complex disabilities.

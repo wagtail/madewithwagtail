@@ -9,6 +9,10 @@ technologies:
 - Bootstrap
 sector:
   - healthcare
+capability:
+  - events
+  - collections
+  - user accounts
 ---
 
 A Korean medical society website with member information, events, and educational resources.

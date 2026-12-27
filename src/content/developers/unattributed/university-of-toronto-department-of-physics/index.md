@@ -12,6 +12,8 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - events
 ---
 
 Research, academic programs, events, and resources from the University of Toronto’s Department of Physics.

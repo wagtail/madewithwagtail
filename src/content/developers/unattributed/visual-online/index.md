@@ -7,6 +7,8 @@ technologies:
   - htmx
 sector:
   - technology
+capability:
+  - multilingual
 ---
 
 An internet and hosting provider in Luxembourg.

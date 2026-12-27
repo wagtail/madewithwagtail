@@ -7,6 +7,9 @@ site_type:
   - news
 sector:
   - non-profit
+capability:
+  - donations
+  - user accounts
 ---
 
 News, features and commentary from the UK Christian publication Evangelicals Now.

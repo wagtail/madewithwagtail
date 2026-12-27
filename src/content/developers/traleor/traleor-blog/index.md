@@ -10,6 +10,7 @@ site_type:
   - blog
 capability:
 - headless
+- multilingual
 technologies:
 - Next.js
 - React

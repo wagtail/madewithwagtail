@@ -10,6 +10,8 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 A physical activity programme and resources from Central Queensland University.

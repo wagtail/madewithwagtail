@@ -12,6 +12,8 @@ site_type:
   - events
 capability:
   - multilingual
+  - headless
+  - events
 ---
 
 An open city for different perspectives and new ideas. A vibrant destination where innovations in music, design, fashion and technology are born. A place for you.

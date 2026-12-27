@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 The website of a Panama-based studio specialising in Python, Django and data engineering.

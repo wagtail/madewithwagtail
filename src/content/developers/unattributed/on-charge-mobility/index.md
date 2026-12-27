@@ -10,6 +10,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 Information and services for electric vehicle charging in Italy.

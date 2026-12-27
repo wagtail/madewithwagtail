@@ -7,6 +7,8 @@ sector:
   - sport and leisure
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 The public site for the online role-playing game.

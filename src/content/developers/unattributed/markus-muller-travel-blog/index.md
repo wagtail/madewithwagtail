@@ -7,6 +7,8 @@ sector:
   - travel and hospitality
 site_type:
   - blog
+capability:
+  - multilingual
 ---
 
 A travel blog by Markus Müller.

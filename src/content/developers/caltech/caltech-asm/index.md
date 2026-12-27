@@ -9,6 +9,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The Caltech student chapter of the American Society for Microbiology shares its events and activities.

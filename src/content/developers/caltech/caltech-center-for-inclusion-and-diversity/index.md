@@ -9,6 +9,9 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
+  - multisite
 ---
 
 Programs and resources supporting inclusion and community at Caltech.

@@ -11,6 +11,8 @@ site_type:
 technologies:
 - Alpine.js
 - Tailwind CSS
+capability:
+  - user accounts
 ---
 
 Velocity Volleyball Club is a nonprofit youth volleyball club in BC's Fraser Valley, serving athletes aged 8 to 18 with indoor teams, beach programs and private lessons. The site lists programs, tryouts and schedules, and registration runs through TeamSnap.

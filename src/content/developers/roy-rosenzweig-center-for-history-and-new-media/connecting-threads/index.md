@@ -11,6 +11,8 @@ technologies:
   - Alpine.js
   - htmx
   - Tailwind CSS
+capability:
+  - collections
 ---
 
 Arts and cultural projects rooted in the landscapes and communities of the River Tweed.

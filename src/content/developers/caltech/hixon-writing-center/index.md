@@ -9,6 +9,9 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - events
+  - multisite
 ---
 
 Caltech’s writing center presents consultations, programs and resources for writers.

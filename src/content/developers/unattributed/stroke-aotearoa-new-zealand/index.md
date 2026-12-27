@@ -7,6 +7,8 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Stroke prevention, support and recovery resources.

@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - portfolio
+capability:
+  - collections
 ---
 
 UK construction company delivering public and private sector projects.

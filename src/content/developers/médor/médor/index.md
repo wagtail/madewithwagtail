@@ -7,6 +7,9 @@ latest_revision_created_at: '2020-05-13T18:15:18.761515+12:00'
 site_url: https://medor.coop
 sector:
   - professional services
+capability:
+  - collections
+  - events
 ---
 
 Investigative and storytelling magazine

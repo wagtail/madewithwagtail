@@ -9,6 +9,7 @@ sector:
   - government
 capability:
   - multilingual
+  - collections
 ---
 
 Ireland’s international portal helps people find Irish embassies and consulates around the world. Visitors can look up passport and visa services or explore opportunities to study and work in Ireland.

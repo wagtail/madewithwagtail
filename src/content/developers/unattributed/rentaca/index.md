@@ -8,6 +8,9 @@ technologies:
 - Vue.js
 sector:
   - travel and hospitality
+capability:
+  - headless
+  - multilingual
 ---
 
 The website of a car rental service in Subotica, Serbia.

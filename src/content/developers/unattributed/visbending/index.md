@@ -9,6 +9,8 @@ sector:
   - finance
 site_type:
   - news
+capability:
+  - user accounts
 ---
 
 An Icelandic weekly publication covering business, economics and innovation.

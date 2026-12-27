@@ -8,6 +8,8 @@ sector:
   - sport and leisure
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 The public studio website for WePlay’s media and esports productions.

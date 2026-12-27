@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - travel and hospitality
+capability:
+  - multilingual
 ---
 
 A Ukrainian travel company organising mountain hikes.

@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - user accounts
 ---
 
 A French platform for finding teaching resources.

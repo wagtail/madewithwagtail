@@ -10,6 +10,8 @@ technologies:
 sector:
   - non-profit
   - healthcare
+capability:
+  - user accounts
 ---
 
 An online peer-support community run by Mind.

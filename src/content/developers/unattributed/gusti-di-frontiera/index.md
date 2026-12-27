@@ -7,6 +7,8 @@ sector:
   - food and agriculture
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 A food and drink festival in Gorizia, Italy.

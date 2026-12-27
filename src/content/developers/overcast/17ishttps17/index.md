@@ -10,6 +10,8 @@ technologies:
   - React
 sector:
   - education
+capability:
+  - headless
 ---
 
 At the [17.is online driving school](https://17.is/), students can buy access to study materials and take their driving tests.

@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - events
 ---
 
 High-frequency ceramic components and product documentation.

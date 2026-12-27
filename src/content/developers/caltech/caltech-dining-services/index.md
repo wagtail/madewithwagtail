@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - multisite
 ---
 
 Campus dining locations, plans, menus, and services.

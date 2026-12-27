@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - sport and leisure
+capability:
+  - headless
 ---
 
 Swimming and recreation facilities in Maassluis, the Netherlands.

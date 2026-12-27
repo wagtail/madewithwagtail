@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - donations
 ---
 
 Local programmes, services and events from NC State Extension in Surry County.

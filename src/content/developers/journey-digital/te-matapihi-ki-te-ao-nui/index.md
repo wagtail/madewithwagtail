@@ -10,6 +10,8 @@ technologies:
 - React
 sector:
   - arts and culture
+capability:
+  - headless
 ---
 
 The public website for Wellington’s Central Library and cultural hub.

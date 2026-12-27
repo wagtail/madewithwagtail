@@ -14,6 +14,7 @@ site_type:
   - events
 capability:
   - booking
+  - events
 ---
 
 Festival of Bright Ideas is a community based educational festival that engages children in hands-on science based activities and promotes careers in scientific careers as important, achievable and locally relevant.

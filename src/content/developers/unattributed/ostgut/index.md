@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - arts and culture
+capability:
+  - multilingual
 ---
 
 A Berlin record label and its release catalogue.

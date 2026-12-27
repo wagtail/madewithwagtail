@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 Products and services from Zana in Kenya.

@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - headless
 ---
 
 Komatsu Comercial presents equipment, parts and services for construction, mining and industry in Peru. Visitors can browse machinery and find service locations.

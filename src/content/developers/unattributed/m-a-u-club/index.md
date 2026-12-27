@@ -9,6 +9,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
 ---
 
 Concert listings and venue information for the M.A.U. Club in Rostock.

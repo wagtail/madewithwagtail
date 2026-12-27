@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - events
+  - multisite
 ---
 
 Research on interactions between the microbiome and its host.

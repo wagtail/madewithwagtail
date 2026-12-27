@@ -10,6 +10,9 @@ sector:
   - food and agriculture
 site_type:
   - e-commerce
+capability:
+  - headless
+  - multilingual
 ---
 
 A Swiss online butcher shop offering meat, seafood, and other delicacies.

@@ -10,6 +10,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - headless
 ---
 
 A white-label platform for launching branded mobile services, including domestic SIM plans and travel eSIMs.

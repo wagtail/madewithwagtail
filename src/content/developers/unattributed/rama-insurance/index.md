@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - finance
+capability:
+  - headless
 ---
 
 The public site of Rama Insurance.

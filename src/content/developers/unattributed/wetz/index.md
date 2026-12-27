@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 A manufacturer of aftermarket parts for mining and construction equipment.

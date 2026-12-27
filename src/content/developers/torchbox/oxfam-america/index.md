@@ -7,6 +7,9 @@ sector:
   - non-profit
 site_type:
   - news
+capability:
+  - donations
+  - multilingual
 ---
 
 Oxfam America publishes advocacy campaigns and information about its work on poverty and inequality.

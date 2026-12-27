@@ -7,6 +7,8 @@ technologies:
 - Vue.js
 sector:
   - finance
+capability:
+  - multilingual
 ---
 
 A Swiss provider of rental guarantee services.

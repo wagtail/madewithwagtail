@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - user accounts
+  - multilingual
 ---
 
 An event information website for Porto ICRE 2026.

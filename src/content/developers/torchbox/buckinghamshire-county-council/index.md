@@ -9,6 +9,10 @@ sector:
   - non-profit
 site_type:
   - news
+capability:
+  - events
+  - AI
+  - personalization
 ---
 
 As part of a major digital transformation programme, Torchbox worked in a consortium with [Unboxed](https://unboxed.co/) and [Scroll](https://www.scroll.co.uk/) to design, build and launch a Wagtail-powered digital platform for Buckinghamshire Council - the new unitary authority formed from five former councils.

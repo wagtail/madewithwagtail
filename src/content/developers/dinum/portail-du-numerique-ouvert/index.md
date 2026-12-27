@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 A French government portal for open-source software, open data and digital commons.

@@ -6,6 +6,8 @@ site_url: https://www.spoonfoundation.org/
 sector:
   - non-profit
   - healthcare
+capability:
+  - donations
 ---
 
 A nonprofit supporting children’s nutrition and feeding programmes.

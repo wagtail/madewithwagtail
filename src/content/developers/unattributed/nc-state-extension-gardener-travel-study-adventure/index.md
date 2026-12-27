@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - events
 ---
 
 NC State Extension’s programme introduces gardeners to horticulture through educational travel.

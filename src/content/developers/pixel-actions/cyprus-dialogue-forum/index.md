@@ -10,6 +10,8 @@ sector:
 technologies:
 - Alpine.js
 - Tailwind CSS
+capability:
+  - multilingual
 ---
 
 A platform for dialogue between Greek Cypriot and Turkish Cypriot communities publishes its work and resources.

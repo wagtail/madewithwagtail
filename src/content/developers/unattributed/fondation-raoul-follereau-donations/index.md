@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - healthcare
+capability:
+  - donations
 ---
 
 The donation site for the French Fondation Raoul Follereau.

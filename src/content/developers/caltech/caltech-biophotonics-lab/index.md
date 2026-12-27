@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Research and publications on optical and microfluidic techniques from the Biophotonics Lab’s Caltech site.

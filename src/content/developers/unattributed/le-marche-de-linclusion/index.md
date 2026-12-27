@@ -10,6 +10,8 @@ technologies:
 - htmx
 sector:
   - government
+capability:
+  - user accounts
 ---
 
 A French marketplace connecting buyers with suppliers that support employment inclusion.

@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 The conference website publishes the programme, speakers and registration information for the Slovak Python community.

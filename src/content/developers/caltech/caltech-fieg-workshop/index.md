@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Agenda and selected papers for Caltech’s workshop on financial institutions and economic growth.

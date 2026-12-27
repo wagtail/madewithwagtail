@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - arts and culture
+capability:
+  - user accounts
 ---
 
 An online collection of interactive stories.

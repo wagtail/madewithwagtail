@@ -7,6 +7,8 @@ latest_revision_created_at: '2019-12-11T15:39:09.111624+13:00'
 site_url: https://bfz.hu/en/
 sector:
   - arts and culture
+capability:
+  - donations
 ---
 
 Home of the Ivan Fischer-led Budapest Festival Orchestra.

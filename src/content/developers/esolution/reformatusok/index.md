@@ -11,6 +11,8 @@ site_type:
 technologies:
 - Next.js
 - React
+capability:
+  - headless
 ---
 
 The Hungarian Reformed Church publishes news, events and information about church life and its institutions.

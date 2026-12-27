@@ -11,6 +11,8 @@ sector:
   - energy and environment
 site_type:
   - product
+capability:
+  - headless
 ---
 
 Connected sensors and software for monitoring water, energy and home conditions.

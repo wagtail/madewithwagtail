@@ -11,6 +11,8 @@ technologies:
 - Tailwind CSS
 sector:
   - professional services
+capability:
+  - headless
 ---
 
 Victorian real estate network offering property listings, rentals and local agency services.

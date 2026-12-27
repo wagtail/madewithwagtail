@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - events
 ---
 
 The Cypriot technology community publishes its projects and events for developers.

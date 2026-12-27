@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 A Portuguese cultural route through Templar heritage sites.

@@ -9,6 +9,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - collections
 ---
 
 A directory of Caltech researchers available to comment on their fields.

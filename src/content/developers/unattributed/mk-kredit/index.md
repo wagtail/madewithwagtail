@@ -8,6 +8,8 @@ technologies:
   - Tailwind CSS
 sector:
   - finance
+capability:
+  - multilingual
 ---
 
 The public corporate and service-information website of MK Kredit in Moldova.

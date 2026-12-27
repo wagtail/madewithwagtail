@@ -7,6 +7,8 @@ technologies:
   - React
 sector:
   - non-profit
+capability:
+  - user accounts
 ---
 
 Citizens UK is a community organising charity made up of local chapters and campaigns across the country, so the website needed to support a wide range of groups while still feeling like one organisation. This project mattered because many of these groups are volunteer-led, and they needed to be able to manage their own content easily.

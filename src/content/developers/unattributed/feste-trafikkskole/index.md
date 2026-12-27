@@ -7,6 +7,8 @@ technologies:
   - Alpine.js
 sector:
   - education
+capability:
+  - multilingual
 ---
 
 A driving school in Åsane and Knarvik, Norway.

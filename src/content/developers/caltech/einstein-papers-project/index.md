@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - multisite
 ---
 
 Research and publications from the project collecting and editing Albert Einstein’s papers.

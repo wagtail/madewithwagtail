@@ -9,6 +9,10 @@ sector:
   - travel and hospitality
 technologies:
   - Tailwind CSS
+capability:
+  - collections
+  - user accounts
+  - events
 ---
 
 A community tourism guide for Red Feather Lakes, Colorado.

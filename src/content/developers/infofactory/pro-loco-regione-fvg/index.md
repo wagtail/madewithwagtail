@@ -14,6 +14,8 @@ sector:
 site_type:
   - news
   - events
+capability:
+  - events
 ---
 
 The regional Pro Loco association publishes news and resources for local associations in Friuli Venezia Giulia.

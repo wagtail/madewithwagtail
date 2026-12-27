@@ -8,6 +8,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 Employment and training services from the City of Essen’s municipal employment company.

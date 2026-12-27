@@ -9,6 +9,9 @@ technologies:
 - Bootstrap
 sector:
   - sport and leisure
+capability:
+  - events
+  - user accounts
 ---
 
 A sailing club in Deltaville, Virginia, with racing, cruising and junior sailing programmes.

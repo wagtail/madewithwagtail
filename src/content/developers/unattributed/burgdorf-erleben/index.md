@@ -9,6 +9,9 @@ technologies:
   - Tailwind CSS
 sector:
   - travel and hospitality
+capability:
+  - user accounts
+  - events
 ---
 
 A local events and business portal for Burgdorf, Germany.

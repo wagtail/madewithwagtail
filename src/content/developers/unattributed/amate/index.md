@@ -11,6 +11,8 @@ sector:
   - food and agriculture
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 A coffee roastery and online shop in Chemnitz, Germany.

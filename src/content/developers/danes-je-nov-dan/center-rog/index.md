@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - arts and culture
+capability:
+  - open source
 ---
 
 A creative and production centre in Ljubljana with workshops, studios and public programmes.

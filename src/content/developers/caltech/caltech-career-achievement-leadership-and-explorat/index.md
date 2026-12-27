@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
+  - user accounts
 ---
 
 Career exploration, recruiting, and professional development resources for Caltech students.

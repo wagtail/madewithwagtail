@@ -10,6 +10,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - headless
 ---
 
 The German-language website of the Swiss fashion retailer Chicorée.

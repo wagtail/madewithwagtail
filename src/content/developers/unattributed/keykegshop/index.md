@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - e-commerce
+capability:
+  - multilingual
 ---
 
 The official shop for KeyKegs, dispensing equipment and accessories.

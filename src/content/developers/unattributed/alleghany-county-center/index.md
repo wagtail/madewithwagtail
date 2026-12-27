@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - education
+capability:
+  - multisite
 ---
 
 N.C. Cooperative Extension’s Alleghany County Center offers agricultural advice, community programs and local events.

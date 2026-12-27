@@ -10,6 +10,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 Bantrab’s public learning platform with courses and professional development resources.

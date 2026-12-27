@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - donations
 ---
 
 Cooperative Extension news, events, and resources for Gates County, North Carolina.

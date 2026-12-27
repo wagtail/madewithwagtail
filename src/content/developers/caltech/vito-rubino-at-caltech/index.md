@@ -10,6 +10,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 A Caltech-hosted record of Vito Rubino’s research, publications and teaching.

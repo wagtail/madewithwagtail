@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - portfolio
+capability:
+  - events
 ---
 
 MIT Technology Review’s programme profiling young innovators around the world.

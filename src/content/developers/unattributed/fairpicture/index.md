@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - professional services
+capability:
+  - user accounts
 ---
 
 A platform for ethical photography and video production.

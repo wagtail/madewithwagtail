@@ -8,7 +8,7 @@ technologies:
 sector:
   - industry
 capability:
-  - 3D
+  - multilingual
 ---
 
 We provide full and high quality services in the field of single-part and small series engineering production with focus on CNC milling.

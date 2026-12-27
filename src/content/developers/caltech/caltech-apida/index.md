@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - multisite
 ---
 
 A Caltech organization for Asian, Pacific Islander and Desi American students and postdoctoral researchers.

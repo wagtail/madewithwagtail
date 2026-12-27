@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
+  - multisite
 ---
 
 Research and academic programs in electrical engineering at Caltech.

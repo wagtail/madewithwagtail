@@ -6,6 +6,9 @@ site_url: https://teulo.co/
 sector:
   - education
   - professional services
+capability:
+  - user accounts
+  - events
 ---
 
 Continuing education and professional development for architects and building professionals.

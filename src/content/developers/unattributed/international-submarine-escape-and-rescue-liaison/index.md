@@ -9,6 +9,8 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 Public information from the international organisation coordinating submarine escape and rescue.

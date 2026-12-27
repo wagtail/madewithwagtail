@@ -11,6 +11,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - headless
+  - multilingual
 ---
 
 Vizit offers themed and culinary guided walks in Belgium.

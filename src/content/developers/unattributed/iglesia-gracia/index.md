@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 The Spanish-language Grace Church congregation in Greenville, South Carolina.

@@ -7,6 +7,9 @@ sector:
   - non-profit
 site_type:
   - resource hub
+capability:
+  - donations
+  - events
 ---
 
 Resources on the Aro gTér lineage of Vajrayana Buddhism.

@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Resources for planning, evaluating and reporting the impact of NC State Extension programmes.

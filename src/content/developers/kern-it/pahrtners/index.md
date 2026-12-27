@@ -10,6 +10,8 @@ site_type:
   - news
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 Belgian Human Ressource company website built by KERN IT

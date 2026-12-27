@@ -10,6 +10,10 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - headless
+  - multilingual
+  - user accounts
 ---
 
 A Chilean vehicle dealership and sales website.

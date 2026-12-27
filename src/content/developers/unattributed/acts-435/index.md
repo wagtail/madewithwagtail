@@ -7,6 +7,8 @@ technologies:
   - React
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 A UK charity connecting donors with people who need practical help.

@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Weather forecasts, warnings, and climate information for Ghana.

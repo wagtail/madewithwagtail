@@ -7,6 +7,8 @@ technologies:
 - Alpine.js
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 The professional website of Paolo Zelati.

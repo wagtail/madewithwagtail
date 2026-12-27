@@ -11,6 +11,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - headless
+  - events
 ---
 
 Concerts, tickets and information from the Royal Concertgebouw Orchestra.

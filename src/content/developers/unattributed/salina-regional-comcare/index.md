@@ -7,6 +7,8 @@ sector:
   - healthcare
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 A medical clinic affiliated with Salina Regional Health Center in Kansas.

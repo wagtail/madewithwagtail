@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - sport and leisure
+capability:
+  - user accounts
 ---
 
 The Bavarian youth branch of the German Alpine Club.

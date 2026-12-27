@@ -9,6 +9,8 @@ sector:
   - science and research
   - energy and environment
   - education
+capability:
+  - collections
 ---
 
 The University of Cyprus research lab site presents work on sustainable buildings and environmental design.

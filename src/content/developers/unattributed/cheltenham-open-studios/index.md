@@ -9,6 +9,10 @@ sector:
   - arts and culture
 technologies:
   - Bootstrap
+capability:
+  - collections
+  - user accounts
+  - events
 ---
 
 A directory of artists, exhibitions and events, including the biennial Cheltenham Open Studios art trail.

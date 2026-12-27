@@ -11,6 +11,8 @@ sector:
   - food and agriculture
 site_type:
   - e-commerce
+capability:
+  - headless
 ---
 
 Garri has specialized in the import and sale of quality good and food packaging to professional chefs and clients in the food preparation industry in Iceland.

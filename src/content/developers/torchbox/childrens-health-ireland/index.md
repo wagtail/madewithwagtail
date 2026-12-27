@@ -9,6 +9,10 @@ technologies:
   - Tailwind CSS
 sector:
   - healthcare
+capability:
+  - multilingual
+  - content workflows
+  - collections
 ---
 
 Children’s Health Ireland provides patient information, hospital locations and guidance for families and healthcare professionals.

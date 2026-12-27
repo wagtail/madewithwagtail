@@ -9,6 +9,8 @@ site_type:
   - e-commerce
 capability:
 - multilingual
+- user accounts
+- collections
 technologies:
 - Alpine.js
 - Bootstrap

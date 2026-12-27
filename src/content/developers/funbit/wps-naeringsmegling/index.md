@@ -9,6 +9,8 @@ technologies:
 - Alpine.js
 sector:
   - professional services
+capability:
+  - collections
 ---
 
 Commercial real estate brokerage in Bergen featuring properties for sale and lease, advisory services and market reports.

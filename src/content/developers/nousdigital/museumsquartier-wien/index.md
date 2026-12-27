@@ -9,6 +9,7 @@ site_type:
   - events
 capability:
 - multilingual
+- events
 technologies:
 - htmx
 ---

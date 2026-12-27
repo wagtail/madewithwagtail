@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 Group benefits and health spending account information for Canadian employers and members.

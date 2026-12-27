@@ -10,6 +10,8 @@ technologies:
   - htmx
 sector:
   - travel and hospitality
+capability:
+  - events
 ---
 
 A grand café and event venue in Utrecht, with restaurant information, room bookings and an events calendar.

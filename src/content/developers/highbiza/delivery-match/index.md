@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 The public website for Delivery Match.

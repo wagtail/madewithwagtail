@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - professional services
+capability:
+  - user accounts
 ---
 
 A Milan real estate agency.

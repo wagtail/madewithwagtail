@@ -9,6 +9,8 @@ sector:
   - non-profit
   - technology
   - professional services
+capability:
+  - multilingual
 ---
 
 Kern4Good helps Belgian nonprofit organisations commission and maintain public websites.

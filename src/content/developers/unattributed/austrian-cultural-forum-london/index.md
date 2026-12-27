@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
 ---
 
 A cultural programme and venue promoting Austrian arts in the United Kingdom.

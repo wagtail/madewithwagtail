@@ -11,6 +11,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 Korei offers guided walks and architectural visits in Brussels.

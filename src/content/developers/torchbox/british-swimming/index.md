@@ -8,6 +8,8 @@ sector:
 site_type:
   - news
   - events
+capability:
+  - events
 ---
 
 The British Swimming website provides the latest British Swimming news, swim events and athlete rankings for GB swimmers across all the swimming disciplines (swimming, diving, synchronised swimming, water polo, and open water swimming).

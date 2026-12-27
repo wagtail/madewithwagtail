@@ -9,6 +9,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
+  - multilingual
 ---
 
 An artist residency and creative space in Doha.

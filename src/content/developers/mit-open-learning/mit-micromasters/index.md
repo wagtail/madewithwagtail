@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Information about online MicroMasters programmes and credentials from MIT.

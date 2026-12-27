@@ -7,6 +7,9 @@ sector:
   - education
 site_type:
   - news
+capability:
+  - collections
+  - open source
 ---
 
 Independent student news and culture coverage at the University of British Columbia.

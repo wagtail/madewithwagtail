@@ -9,6 +9,8 @@ sector:
   - sport and leisure
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 A calendar of events for Moto Guzzi enthusiasts.

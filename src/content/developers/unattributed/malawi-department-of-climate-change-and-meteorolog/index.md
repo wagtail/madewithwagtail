@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Weather forecasts, alerts, and climate information for Malawi.

@@ -10,6 +10,8 @@ technologies:
 - Tailwind CSS
 sector:
   - arts and culture
+capability:
+  - collections
 ---
 
 Historical essays, documents and objects from the Oregon Historical Society’s collections.

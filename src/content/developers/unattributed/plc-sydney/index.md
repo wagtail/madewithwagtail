@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - collections
 ---
 
 Presbyterian Ladies’ College Sydney, an independent girls’ school.

@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - documentation
+capability:
+  - donations
 ---
 
 Brand resources and creative services for UC Berkeley’s University Development and Alumni Relations.

@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 LuvemHome publishes home product reviews and recommendations across furniture, appliances, lighting, and other categories.

@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The symposium site publishes the programme, posters, and participating labs for a Southern California cryo-electron microscopy meeting.

@@ -7,6 +7,8 @@ sector:
   - non-profit
 technologies:
   - htmx
+capability:
+  - user accounts
 ---
 
 A community association in Bonneuil, France.

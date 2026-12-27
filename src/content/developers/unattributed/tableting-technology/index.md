@@ -10,6 +10,8 @@ sector:
   - healthcare
 site_type:
   - documentation
+capability:
+  - user accounts
 ---
 
 Technical resources about tablet production and pharmaceutical manufacturing.

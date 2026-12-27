@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - education
+capability:
+  - events
 ---
 
 Local programmes, services and events from NC State Extension in Jackson County.

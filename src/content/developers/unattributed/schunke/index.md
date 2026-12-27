@@ -10,6 +10,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 A retailer of tiles, natural stone and stoves in Fellheim, Germany.

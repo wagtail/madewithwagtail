@@ -9,6 +9,8 @@ sector:
   - government
 site_type:
   - documentation
+capability:
+  - collections
 ---
 
 Irish government procurement guidance and resources for public construction projects.

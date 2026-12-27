@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Research, publications and opportunities from Caltech’s Complex Systems Modeling group.

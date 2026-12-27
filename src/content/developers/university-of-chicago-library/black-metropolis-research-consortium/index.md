@@ -10,6 +10,8 @@ technologies:
 sector:
   - arts and culture
   - science and research
+capability:
+  - events
 ---
 
 Research resources and archival collections documenting Black history and culture in Chicago.

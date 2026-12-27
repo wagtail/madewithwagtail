@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 A UK electrical wholesale website.

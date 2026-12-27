@@ -9,6 +9,8 @@ sector:
   - arts and culture
 site_type:
   - news
+capability:
+  - multilingual
 ---
 
 A Belarusian music publication and discovery platform.

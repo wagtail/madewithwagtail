@@ -11,6 +11,9 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - headless
+  - user accounts
 ---
 
 Talks, schedules and information for the 2026 Python Italia conference.

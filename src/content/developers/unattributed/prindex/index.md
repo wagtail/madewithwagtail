@@ -9,6 +9,8 @@ sector:
   - science and research
 site_type:
   - reports
+capability:
+  - events
 ---
 
 Global research initiative measuring how secure people feel about their rights to land and housing.

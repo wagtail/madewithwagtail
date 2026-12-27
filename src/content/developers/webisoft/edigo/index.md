@@ -9,6 +9,9 @@ sector:
 site_type:
   - product
   - e-commerce
+capability:
+  - multilingual
+  - user accounts
 ---
 
 Edigo provides tools for teachers to create and share classroom resources.

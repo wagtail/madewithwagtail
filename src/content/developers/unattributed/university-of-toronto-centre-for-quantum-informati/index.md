@@ -12,6 +12,8 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - events
 ---
 
 Quantum information research and events at the University of Toronto.

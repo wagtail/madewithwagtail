@@ -10,6 +10,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - headless
 ---
 
 Digital tools and research projects for agriculture and environmental monitoring.

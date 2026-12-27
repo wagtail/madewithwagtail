@@ -9,6 +9,9 @@ technologies:
   - Tailwind CSS
 sector:
   - government
+capability:
+  - events
+  - multilingual
 ---
 
 The [StartHub Hessen platform](https://www.starthub-hessen.de) was built to bring the Hessian start-up community together via a central contact point. The platform provides information on support- and financing-programs for start-ups, events and news from the Hessian ecosystem.

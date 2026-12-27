@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 A community and youth centre in Yishun, Singapore.

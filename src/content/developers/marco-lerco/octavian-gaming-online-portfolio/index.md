@@ -9,6 +9,8 @@ sector:
   - sport and leisure
 site_type:
   - portfolio
+capability:
+  - events
 ---
 
 Welcome to the Octavian Online Portfolio! Here you will find technical information about Octavian games.

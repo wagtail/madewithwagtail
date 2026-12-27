@@ -7,6 +7,10 @@ technologies:
 - React
 sector:
   - arts and culture
+capability:
+  - collections
+  - AI
+  - personalization
 ---
 
 A Doha museum with collections spanning Islamic art and heritage.

@@ -8,6 +8,8 @@ technologies:
 - Tailwind CSS
 sector:
   - retail
+capability:
+  - user accounts
 ---
 
 The employee benefits and rewards programme for Mandemakers Group.

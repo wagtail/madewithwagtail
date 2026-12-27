@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - multisite
 ---
 
 The Leinweber Forum brings together Caltech researchers in theoretical physics, cosmology, quantum information, and related fields.

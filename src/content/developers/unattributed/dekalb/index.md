@@ -9,6 +9,9 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - events
+  - multilingual
 ---
 
 Commercial laying hen breeds and technical resources from Dekalb.

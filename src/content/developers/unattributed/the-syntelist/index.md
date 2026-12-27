@@ -8,6 +8,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 A personal publication covering philosophy and society.

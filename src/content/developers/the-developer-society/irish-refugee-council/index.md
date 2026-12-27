@@ -7,6 +7,8 @@ technologies:
 - React
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 An independent Irish organisation supporting refugees and people seeking international protection.

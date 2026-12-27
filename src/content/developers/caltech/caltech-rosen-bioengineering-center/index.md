@@ -8,6 +8,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Research, faculty and education at Caltech’s Rosen Bioengineering Center.

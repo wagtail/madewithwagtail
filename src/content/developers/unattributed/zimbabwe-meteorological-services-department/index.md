@@ -8,6 +8,10 @@ site_url: https://www.weatherzw.org.zw/
 sector:
   - government
   - energy and environment
+capability:
+  - collections
+  - events
+  - open source
 ---
 
 Weather forecasts, warnings, and climate information for Zimbabwe.

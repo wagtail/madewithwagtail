@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - collections
 ---
 
 Training and resources for digital skills in the French public sector.

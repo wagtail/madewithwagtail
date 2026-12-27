@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 A webshop that turns sports routes and achievements into personalized map prints.

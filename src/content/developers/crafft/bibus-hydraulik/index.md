@@ -10,6 +10,10 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - multilingual
+  - multisite
 ---
 
 Hydraulics components and engineering services from BIBUS Hydraulik in Switzerland.

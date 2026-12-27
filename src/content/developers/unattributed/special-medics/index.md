@@ -8,6 +8,8 @@ technologies:
 sector:
   - education
   - healthcare
+capability:
+  - multilingual
 ---
 
 A website for a medical training organisation.

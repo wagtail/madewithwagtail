@@ -9,6 +9,8 @@ sector:
   - science and research
   - education
   - technology
+capability:
+  - events
 ---
 
 A research and development institute at Carnegie Mellon University.

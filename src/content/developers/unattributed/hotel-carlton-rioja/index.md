@@ -8,6 +8,8 @@ sector:
 technologies:
   - Bootstrap
   - htmx
+capability:
+  - multilingual
 ---
 
 A hotel in Logroño, Spain.

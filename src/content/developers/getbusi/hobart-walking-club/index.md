@@ -9,6 +9,10 @@ technologies:
 - Tailwind CSS
 sector:
   - sport and leisure
+capability:
+  - user accounts
+  - content workflows
+  - events
 ---
 
 Club news, resources, and activities for a Tasmanian community of walkers and outdoor enthusiasts.

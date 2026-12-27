@@ -8,7 +8,9 @@ sector:
 site_type:
 - product
 capability:
-- chatbot
+- AI
+- personalization
+- user accounts
 technologies:
 - Tailwind CSS
 ---

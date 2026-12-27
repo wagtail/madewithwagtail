@@ -9,6 +9,8 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - multisite
 ---
 
 Health, counseling, and wellbeing resources for Caltech students.

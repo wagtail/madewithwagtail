@@ -9,6 +9,10 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
+  - multisite
+  - design system
 ---
 
 The New Zealand singing competition publishes events, contestant information and its competition history.

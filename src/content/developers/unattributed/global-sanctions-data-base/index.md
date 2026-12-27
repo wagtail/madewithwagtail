@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - science and research
+capability:
+  - collections
 ---
 
 A research database documenting economic sanctions around the world.

@@ -9,6 +9,8 @@ sector:
   - science and research
   - technology
   - arts and culture
+capability:
+  - events
 ---
 
 An independent research and development studio working across arts, technology and science.

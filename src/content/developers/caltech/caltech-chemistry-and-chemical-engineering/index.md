@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - multisite
 ---
 
 Research and academic programs in chemistry and chemical engineering at Caltech.

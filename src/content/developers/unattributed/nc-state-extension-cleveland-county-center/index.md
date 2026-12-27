@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Cooperative Extension news, events, and resources for Cleveland County, North Carolina.

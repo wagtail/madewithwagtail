@@ -9,6 +9,8 @@ technologies:
   - React
 sector:
   - education
+capability:
+  - events
 ---
 
 The Royal Drawing School provides free or low-cost drawing tuition at the highest level to over 1000 people each week.

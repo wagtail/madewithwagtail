@@ -9,6 +9,9 @@ site_type:
   - news
 sector:
   - industry
+capability:
+  - events
+  - multilingual
 ---
 
 A Dutch publication covering urban planning, development and the built environment.

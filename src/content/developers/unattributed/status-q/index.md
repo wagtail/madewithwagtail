@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - blog
+capability:
+  - events
 ---
 
 Quentin Stafford-Fraser’s personal blog about computing, technology and everyday life.

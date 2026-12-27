@@ -10,6 +10,8 @@ site_type:
   - events
 technologies:
   - htmx
+capability:
+  - user accounts
 ---
 
 An animation competition for young creators in the UK.

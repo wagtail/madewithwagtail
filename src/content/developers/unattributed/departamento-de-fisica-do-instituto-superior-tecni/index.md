@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
 ---
 
 Ensino, investigação e notícias do Departamento de Física do Instituto Superior Técnico.

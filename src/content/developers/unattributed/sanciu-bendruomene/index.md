@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - non-profit
+capability:
+  - multilingual
 ---
 
 Community news and participatory mapping in the Šančiai neighbourhood of Kaunas.

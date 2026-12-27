@@ -9,6 +9,9 @@ sector:
 - science and research
 capability:
 - multilingual
+- collections
+- events
+- design system
 technologies:
 - Alpine.js
 - Tailwind CSS

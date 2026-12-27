@@ -7,6 +7,8 @@ sector:
   - non-profit
 technologies:
   - Bootstrap
+capability:
+  - donations
 ---
 
 The donation site for Action Education, a charity supporting access to education for children and adults.

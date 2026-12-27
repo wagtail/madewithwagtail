@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - donations
 ---
 
 Local Cooperative Extension news, events, and resources for Mitchell County, North Carolina.

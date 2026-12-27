@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 A Dutch shop for tools and equipment.

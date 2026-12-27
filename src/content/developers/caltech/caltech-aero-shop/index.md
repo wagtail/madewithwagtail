@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Machining and fabrication services for the Graduate Aerospace Laboratories at Caltech.

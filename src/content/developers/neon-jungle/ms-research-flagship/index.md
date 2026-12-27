@@ -11,6 +11,8 @@ sector:
   - healthcare
   - science and research
   - education
+capability:
+  - headless
 ---
 
 The Multiple Sclerosis Research Flagship is a Flagship program of the University of Tasmania, College of Health and Medicine and was established from a long history of multiple sclerosis (MS) research at Menzies Institute for Medical Research.

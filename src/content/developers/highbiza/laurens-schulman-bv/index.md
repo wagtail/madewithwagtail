@@ -11,6 +11,9 @@ sector:
 site_type:
   - e-commerce
   - documentation
+capability:
+  - multilingual
+  - user accounts
 ---
 
 The public website for Laurens Schulman Bv.

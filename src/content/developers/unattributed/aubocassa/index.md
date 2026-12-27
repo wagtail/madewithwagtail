@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 An olive oil producer and visitor destination in Mallorca.

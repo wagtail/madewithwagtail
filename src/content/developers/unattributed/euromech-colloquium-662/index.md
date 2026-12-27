@@ -9,6 +9,8 @@ sector:
   - science and research
 site_type:
   - events
+capability:
+  - events
 ---
 
 A colloquium on physics-enhanced machine learning and data-driven nonlinear dynamics.

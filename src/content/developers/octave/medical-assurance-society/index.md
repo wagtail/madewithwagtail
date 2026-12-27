@@ -9,6 +9,8 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - multisite
 ---
 
 New Zealand member-owned insurance and investment provider.

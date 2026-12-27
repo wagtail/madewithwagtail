@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 The Reformed church community in central Thun, Switzerland.

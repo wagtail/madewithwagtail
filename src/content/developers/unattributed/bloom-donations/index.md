@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - non-profit
+capability:
+  - multilingual
 ---
 
 A donation site for BLOOM, a nonprofit focused on marine conservation.

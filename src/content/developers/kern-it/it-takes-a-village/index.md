@@ -10,6 +10,8 @@ site_type:
   - events
 technologies:
 - Tailwind CSS
+capability:
+  - multilingual
 ---
 
 The It Takes A Village initiative shares activities and resources for residential care communities in Brussels.

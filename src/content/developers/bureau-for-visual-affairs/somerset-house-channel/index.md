@@ -7,6 +7,9 @@ technologies:
 - Tailwind CSS
 sector:
   - arts and culture
+capability:
+  - events
+  - headless
 ---
 
 Somerset House Channel publishes digital art, films, conversations and other work from its creative community.

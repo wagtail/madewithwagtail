@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - non-profit
+capability:
+  - headless
 ---
 
 A Polish foundation supporting charitable fundraising.

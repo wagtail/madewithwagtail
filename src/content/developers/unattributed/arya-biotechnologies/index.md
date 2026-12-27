@@ -7,6 +7,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Arya Biotechnologies develops microbial and botanical products for agriculture.

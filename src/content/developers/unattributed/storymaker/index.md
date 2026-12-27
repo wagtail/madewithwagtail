@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 A free video journalism and storytelling resource for educators and students from PBS News Student Reporting Labs.

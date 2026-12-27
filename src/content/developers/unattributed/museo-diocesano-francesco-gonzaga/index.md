@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - arts and culture
+capability:
+  - events
 ---
 
 A museum of religious art and local history in Mantua, Italy.

@@ -9,6 +9,9 @@ sector:
   - arts and culture
 site_type:
   - portfolio
+capability:
+  - collections
+  - events
 ---
 
 An Austrian contemporary art collection and research foundation.

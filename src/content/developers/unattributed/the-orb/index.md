@@ -11,6 +11,8 @@ sector:
   - arts and culture
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 Learning resources about Tasmanian Aboriginal histories and cultures, produced with the Tasmanian Aboriginal community.

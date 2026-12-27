@@ -7,6 +7,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The Caltech Noble Gas Lab shares information about its geochemistry research and facilities.

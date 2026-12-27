@@ -9,6 +9,9 @@ technologies:
   - React
 sector:
   - non-profit
+capability:
+  - events
+  - donations
 ---
 
 Beat is the UK’s eating disorder charity, providing information, support and services to people across the country. They needed to rebuild their website so that people could find the right information and support more easily, particularly as demand for their services had increased. The website is often the first place someone turns when they are looking for help, so clarity, accessibility and ease of use were critical.

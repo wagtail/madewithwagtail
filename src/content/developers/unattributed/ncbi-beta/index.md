@@ -10,6 +10,8 @@ sector:
   - science and research
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 The public beta website of the National Center for Biotechnology Information.

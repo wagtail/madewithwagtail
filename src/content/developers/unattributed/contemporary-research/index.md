@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - events
 ---
 
 Product information and resources for a commercial audiovisual equipment manufacturer.

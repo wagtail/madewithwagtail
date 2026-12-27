@@ -8,6 +8,9 @@ sector:
 site_type:
   - news
   - events
+capability:
+  - multilingual
+  - events
 ---
 
 Biodiversity news, resources and events from the Wales Biodiversity Partnership.

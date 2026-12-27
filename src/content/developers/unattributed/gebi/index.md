@@ -7,6 +7,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A Serbian producer presenting its food, agriculture and animal nutrition products.

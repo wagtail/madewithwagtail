@@ -10,6 +10,9 @@ technologies:
 - React
 sector:
   - travel and hospitality
+capability:
+  - headless
+  - multilingual
 ---
 
 An English-language visitor guide to Moscow, including places, events and itineraries.

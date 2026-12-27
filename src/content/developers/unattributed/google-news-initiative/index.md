@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 Training and resources for journalists and news organisations from Google.

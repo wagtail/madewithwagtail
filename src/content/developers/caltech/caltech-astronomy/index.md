@@ -10,6 +10,9 @@ technologies:
 sector:
   - education
   - science and research
+capability:
+  - events
+  - multisite
 ---
 
 Research, education, and public outreach from the Caltech astronomy department.

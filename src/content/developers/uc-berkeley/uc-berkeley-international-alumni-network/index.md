@@ -10,6 +10,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Resources, events and local networks for UC Berkeley alumni around the world.

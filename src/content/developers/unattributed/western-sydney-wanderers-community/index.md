@@ -9,6 +9,8 @@ sector:
   - sport and leisure
 site_type:
   - events
+capability:
+  - events
 ---
 
 Community football programmes and events from Western Sydney Wanderers FC.

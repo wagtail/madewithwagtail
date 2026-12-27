@@ -10,6 +10,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A Finnish supplier of design software, training and implementation services.

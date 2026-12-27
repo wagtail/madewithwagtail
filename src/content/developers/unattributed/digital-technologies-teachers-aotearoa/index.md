@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - user accounts
+  - events
 ---
 
 Resources, events and professional support for digital technologies teachers in Aotearoa New Zealand.

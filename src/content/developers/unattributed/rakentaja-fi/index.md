@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 Finnish guidance and articles about building, renovating and maintaining homes.

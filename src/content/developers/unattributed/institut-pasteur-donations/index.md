@@ -7,6 +7,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 The Institut Pasteur donation site supporting research and public health.

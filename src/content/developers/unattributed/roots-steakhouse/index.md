@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - travel and hospitality
+capability:
+  - headless
 ---
 
 A classic steakhouse with locations in New Jersey.

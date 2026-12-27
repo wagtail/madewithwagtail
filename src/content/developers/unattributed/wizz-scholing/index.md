@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - education
+capability:
+  - user accounts
 ---
 
 Professional development and training for primary-school educators in the Netherlands.

@@ -9,6 +9,8 @@ sector:
   - science and research
   - healthcare
   - non-profit
+capability:
+  - user accounts
 ---
 
 OvaNet is a global consortium dedicated to advancing ovarian tissue cryopreservation (OTC) and transplantation (OTT) for fertility preservation in girls and women at risk of premature ovarian insufficiency or treatment-related fertility loss. Recently founded by Stine Gry Kristensen and Christiani Andrade Amorim, the consortium aims to promote best practices and coordinate clinical and research efforts, recognising that only through collaboration is it possible to establish robust, consensus-driven directives.

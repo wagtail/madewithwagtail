@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - user accounts
 ---
 
 Competition information and resources from the University of Melbourne’s School of Mathematics and Statistics.

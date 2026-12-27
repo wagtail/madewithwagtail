@@ -9,6 +9,8 @@ sector:
   - finance
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 An independent financial research organisation.

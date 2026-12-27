@@ -11,6 +11,8 @@ sector:
   - retail
 site_type:
   - reports
+capability:
+  - headless
 ---
 
 The outdoor equipment company’s sustainability reporting and progress data.

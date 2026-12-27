@@ -11,6 +11,9 @@ technologies:
   - Vue.js
 sector:
   - industry
+capability:
+  - headless
+  - multilingual
 ---
 
 A smooth animation leads you through the world of the new Electric range opf products by Aebi Schmidt. This teaserwebsite will grow and grow, so keep comming back!

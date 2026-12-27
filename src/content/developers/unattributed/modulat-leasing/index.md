@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - finance
+capability:
+  - headless
 ---
 
 The website of a German leasing company.

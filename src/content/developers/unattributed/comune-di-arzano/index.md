@@ -9,6 +9,8 @@ sector:
   - government
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 Municipal information, notices and services from Arzano, Italy.

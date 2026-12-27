@@ -8,6 +8,10 @@ site_url: https://www.kunsthaus.ch
 sector:
   - arts and culture
   - travel and hospitality
+capability:
+  - collections
+  - events
+  - multilingual
 ---
 
 The Kunsthaus offers attractive exhibitions of international scope and one of the largest art collections in Switzerland, with works from the 13th century to the present day, with around 4,000 paintings and sculptures as well as 95,000 prints and drawings

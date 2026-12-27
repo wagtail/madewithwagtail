@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 A Caltech project site for computing dark matter scattering rates, with the interactive tool, source code and related papers.

@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - sport and leisure
+capability:
+  - user accounts
+  - events
 ---
 
 A golf club in Nairobi with course, membership and visitor information.

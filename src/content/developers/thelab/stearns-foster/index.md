@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 Mattresses and sleep products from Stearns & Foster.

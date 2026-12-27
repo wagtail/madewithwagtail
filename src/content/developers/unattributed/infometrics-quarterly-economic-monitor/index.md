@@ -10,6 +10,9 @@ sector:
   - finance
 site_type:
   - reports
+capability:
+  - headless
+  - events
 ---
 
 Regional economic monitoring reports from New Zealand’s Infometrics.

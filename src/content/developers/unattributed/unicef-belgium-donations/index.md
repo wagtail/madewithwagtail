@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - non-profit
+capability:
+  - multilingual
 ---
 
 Fundraising campaigns and donations for UNICEF Belgium.

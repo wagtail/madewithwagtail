@@ -12,6 +12,8 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+capability:
+  - headless
 ---
 
 Horisont’s shopping centre website lists stores, opening hours and activities and publishes articles for visitors.

@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A Japanese spectral imaging technology company.

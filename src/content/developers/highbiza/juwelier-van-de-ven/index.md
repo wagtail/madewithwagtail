@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - retail
+capability:
+  - user accounts
 ---
 
 Jewellery and watches from Dutch retailer Juwelier Van de Ven.

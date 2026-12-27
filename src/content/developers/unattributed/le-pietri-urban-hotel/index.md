@@ -8,6 +8,8 @@ technologies:
 - Tailwind CSS
 sector:
   - travel and hospitality
+capability:
+  - multilingual
 ---
 
 An independently operated hotel and bistro in central Rabat, Morocco.

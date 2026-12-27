@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - collections
+  - donations
 ---
 
 Local programmes, events and advice from the Catawba County Center of North Carolina Cooperative Extension.

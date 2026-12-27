@@ -10,6 +10,9 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - headless
+  - multilingual
 ---
 
 Industrial technology, engineering products and support from BIBUS Ukraine.

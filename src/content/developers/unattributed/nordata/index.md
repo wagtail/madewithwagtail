@@ -11,6 +11,8 @@ sector:
   - science and research
 site_type:
   - resource hub
+capability:
+  - collections
 ---
 
 Climate data and research resources for northern Canada.

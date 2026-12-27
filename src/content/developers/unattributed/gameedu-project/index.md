@@ -10,6 +10,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 An open educational knowledge platform for exploring fictional worlds, games, and their source material.

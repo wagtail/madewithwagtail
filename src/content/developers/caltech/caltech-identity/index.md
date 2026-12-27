@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - documentation
+capability:
+  - multisite
 ---
 
 Brand standards and visual identity resources for the Caltech community.

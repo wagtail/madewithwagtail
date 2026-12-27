@@ -8,6 +8,8 @@ sector:
   - professional services
 capability:
 - headless
+- multilingual
+- design system
 technologies:
 - Next.js
 - React

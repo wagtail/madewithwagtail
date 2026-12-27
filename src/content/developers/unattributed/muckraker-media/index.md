@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - portfolio
+capability:
+  - donations
+  - design system
 ---
 
 A documentary and media production company.

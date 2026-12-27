@@ -9,6 +9,9 @@ technologies:
 - Bootstrap
 sector:
   - non-profit
+capability:
+  - events
+  - user accounts
 ---
 
 An animal welfare and adoption organization in Hartwell, Georgia.

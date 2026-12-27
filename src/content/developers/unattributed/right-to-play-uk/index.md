@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 The UK office of a charity supporting learning and wellbeing through play.

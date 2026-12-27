@@ -10,6 +10,8 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 Mental health guidance and services for young people in Gloucestershire.

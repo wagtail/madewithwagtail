@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Venn Telecom presents connectivity services for businesses, with information about its network, products and applications.

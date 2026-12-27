@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - professional services
+capability:
+  - headless
 ---
 
 An executive search and leadership advisory firm.

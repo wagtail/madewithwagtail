@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - events
 ---
 
 HackConf is one of the largest tech and motivational conferences in Sofia, Bulgaria.

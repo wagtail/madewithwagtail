@@ -12,6 +12,7 @@ sector:
   - arts and culture
 capability:
 - maps
+- collections
 ---
 
 Methodist Heritage helps visitors explore historic places associated with Methodism in Britain. Its website brings together an interactive map, stories and resources for local heritage groups.

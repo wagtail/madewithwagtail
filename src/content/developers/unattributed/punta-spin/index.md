@@ -7,6 +7,8 @@ technologies:
 - Tailwind CSS
 sector:
   - travel and hospitality
+capability:
+  - multilingual
 ---
 
 A holiday village and campsite on the coast near Grado, Italy.

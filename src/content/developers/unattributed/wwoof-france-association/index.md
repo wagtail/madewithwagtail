@@ -12,6 +12,8 @@ technologies:
 sector:
   - food and agriculture
   - non-profit
+capability:
+  - headless
 ---
 
 Information about the French WWOOF association and its organic farming volunteer network.

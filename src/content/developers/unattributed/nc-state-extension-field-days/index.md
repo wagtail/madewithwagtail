@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - events
 ---
 
 A North Carolina Cooperative Extension calendar and resource for agricultural field days.

@@ -7,6 +7,8 @@ technologies:
 - React
 sector:
   - sport and leisure
+capability:
+  - multilingual
 ---
 
 A waterfront public swimming facility in Bergen, Norway, with a heated pool and sea bathing.

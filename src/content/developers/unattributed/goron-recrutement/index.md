@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - professional services
+capability:
+  - user accounts
 ---
 
 The recruitment site of French security services company Goron.

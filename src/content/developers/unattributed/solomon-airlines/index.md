@@ -8,6 +8,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 The official website of Solomon Airlines, with flight and destination information.

@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - events
 ---
 
 An Indian manufacturer of electrofusion and compression fittings.

@@ -10,6 +10,9 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - headless
+  - multilingual
 ---
 
 A supplier of titanium, nickel alloys and other high-performance metals.

@@ -10,6 +10,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - headless
 ---
 
 An online shop for niche fragrances, home scents and cosmetics, with boutiques in Saint Petersburg and Moscow.

@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - sport and leisure
+capability:
+  - events
 ---
 
 An indoor climbing gym in Morganton, North Carolina.

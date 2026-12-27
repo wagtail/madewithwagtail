@@ -11,6 +11,8 @@ sector:
   - travel and hospitality
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 Bruges Guides describes city walks, private tours and themed visits around Bruges.

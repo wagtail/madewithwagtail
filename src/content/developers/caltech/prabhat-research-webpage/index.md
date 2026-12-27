@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Research images and publications on materials and energy storage from Dr. Prabhat’s Caltech site.

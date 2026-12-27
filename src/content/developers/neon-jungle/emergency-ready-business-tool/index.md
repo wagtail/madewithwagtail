@@ -9,6 +9,8 @@ technologies:
   - Alpine.js
 sector:
   - government
+capability:
+  - user accounts
 ---
 
 Emergency Ready Business helps Tasmanian businesses assess their exposure to emergencies and create a personalised action plan.

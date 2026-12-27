@@ -10,6 +10,8 @@ technologies:
 - Bootstrap
 sector:
   - technology
+capability:
+  - user accounts
 ---
 
 Shaun Kruger’s personal site introduces his software projects and publishes his writing.

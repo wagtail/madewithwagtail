@@ -7,6 +7,9 @@ technologies:
 - React
 sector:
   - arts and culture
+capability:
+  - events
+  - multilingual
 ---
 
 A design, fashion and entrepreneurship centre in Doha.

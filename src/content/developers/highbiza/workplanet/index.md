@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - retail
+capability:
+  - user accounts
 ---
 
 Workwear and safety equipment for professionals.

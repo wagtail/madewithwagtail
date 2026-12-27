@@ -10,6 +10,8 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+capability:
+  - headless
 ---
 
 Boundless Minds provides mentorship for employment, entrepreneurship and leadership.

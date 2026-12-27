@@ -10,6 +10,8 @@ sector:
   - energy and environment
 site_type:
   - reports
+capability:
+  - events
 ---
 
 A California initiative supporting adoption of heat pumps, with programme information and public reporting.

@@ -10,6 +10,8 @@ sector:
   - professional services
 technologies:
 - Tailwind CSS
+capability:
+  - multilingual
 ---
 
 KernWeb presents web design and development services for organisations in Belgium and nearby countries.

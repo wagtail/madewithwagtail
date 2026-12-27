@@ -7,6 +7,9 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - collections
+  - content workflows
 ---
 
 Weather forecasts, alerts, and climate information for Mali.

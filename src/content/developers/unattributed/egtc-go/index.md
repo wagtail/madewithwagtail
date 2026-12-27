@@ -8,6 +8,8 @@ technologies:
   - Tailwind CSS
 sector:
   - government
+capability:
+  - multilingual
 ---
 
 Cross-border projects and information for Gorizia, Nova Gorica, and Šempeter-Vrtojba.

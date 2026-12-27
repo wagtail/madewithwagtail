@@ -8,6 +8,8 @@ technologies:
 sector:
   - education
   - science and research
+capability:
+  - multilingual
 ---
 
 Degree programmes, research and admissions at Universidad Europea.

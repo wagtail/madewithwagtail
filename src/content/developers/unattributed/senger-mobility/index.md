@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - travel and hospitality
+capability:
+  - user accounts
 ---
 
 Vehicles, dealerships and workshop services from the Senger group.

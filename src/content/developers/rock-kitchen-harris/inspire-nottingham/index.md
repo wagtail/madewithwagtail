@@ -8,6 +8,8 @@ technologies:
 sector:
   - government
   - arts and culture
+capability:
+  - events
 ---
 
 An independent charitable organisation, delivering great cultural services in Nottinghamshire

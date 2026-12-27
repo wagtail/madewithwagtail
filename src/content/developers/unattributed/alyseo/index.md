@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Alyseo presents its WireBOS operating system and solutions for connected buildings.

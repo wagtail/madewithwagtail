@@ -7,6 +7,9 @@ sector:
   - sport and leisure
 site_type:
   - news
+capability:
+  - events
+  - headless
 ---
 
 The official site of the Ukrainian football club, with club news, fixtures, and team information.

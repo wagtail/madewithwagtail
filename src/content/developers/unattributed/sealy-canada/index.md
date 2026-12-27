@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 The Canadian mattress brand’s website for products, buying guidance, and store information.

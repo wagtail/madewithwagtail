@@ -10,6 +10,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - headless
 ---
 
 Dessomville presents coffee, food and drink products, and equipment for businesses.

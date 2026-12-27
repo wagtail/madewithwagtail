@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Teaching tools, resources and support for faculty at Louisiana State University.

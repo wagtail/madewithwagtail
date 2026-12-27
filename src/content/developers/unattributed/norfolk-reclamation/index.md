@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 An antiques and architectural salvage business in Norfolk.

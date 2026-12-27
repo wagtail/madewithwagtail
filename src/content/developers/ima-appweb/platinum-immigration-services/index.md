@@ -8,6 +8,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 A Canadian immigration consultancy presenting its services for individuals and businesses.

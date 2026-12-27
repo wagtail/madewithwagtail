@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 Short-let property management information and services.

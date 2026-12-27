@@ -11,6 +11,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - headless
 ---
 
 The Uzbek public product and retail website for AUX appliances.

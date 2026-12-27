@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - professional services
+capability:
+  - user accounts
 ---
 
 Online legal help and information for people and businesses in the Netherlands.

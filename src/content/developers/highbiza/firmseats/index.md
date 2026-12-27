@@ -11,6 +11,8 @@ sector:
 site_type:
   - e-commerce
   - product
+capability:
+  - user accounts
 ---
 
 The public website for Firmseats.

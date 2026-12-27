@@ -11,7 +11,6 @@ site_type:
   - product
 capability:
 - booking
-- 3D
 - headless
 technologies:
 - React

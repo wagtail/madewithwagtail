@@ -10,6 +10,8 @@ technologies:
 - Tailwind CSS
 sector:
   - professional services
+capability:
+  - events
 ---
 
 A European architecture platform connecting emerging practitioners with organisations and events.

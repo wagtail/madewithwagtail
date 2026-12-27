@@ -7,6 +7,8 @@ technologies:
 - Tailwind CSS
 sector:
   - education
+capability:
+  - events
 ---
 
 Hiring and human resources information for NC State Extension.

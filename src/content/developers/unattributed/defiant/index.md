@@ -10,6 +10,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 The website of an early-stage venture capital firm investing in business software and financial technology.

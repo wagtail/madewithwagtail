@@ -8,6 +8,8 @@ site_url: https://www.wsiassn.org/
 sector:
   - finance
   - professional services
+capability:
+  - events
 ---
 
 Resources for employers and workers’ compensation professionals.

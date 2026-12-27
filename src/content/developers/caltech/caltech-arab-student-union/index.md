@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - multisite
 ---
 
 The Caltech Arab Student Union’s public information, mission and events.

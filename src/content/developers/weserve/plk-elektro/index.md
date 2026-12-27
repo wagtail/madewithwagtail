@@ -10,6 +10,8 @@ sector:
   - education
 site_type:
   - documentation
+capability:
+  - multilingual
 ---
 
 The Swiss electrical industry’s joint commission publishes collective agreement information, training resources and guidance.

@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
 ---
 
 International partnerships and exchange programmes at King Fahd University of Petroleum and Minerals.

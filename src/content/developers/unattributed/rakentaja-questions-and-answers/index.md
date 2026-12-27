@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 A Finnish question and answer service for people building and renovating homes.

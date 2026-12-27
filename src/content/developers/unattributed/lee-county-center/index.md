@@ -9,6 +9,9 @@ technologies:
 - Tailwind CSS
 sector:
   - education
+capability:
+  - events
+  - multisite
 ---
 
 Local programmes, events and advice from the Lee County Center of North Carolina Cooperative Extension.

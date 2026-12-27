@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - portfolio
+capability:
+  - open source
 ---
 
 Felipe Villegas presents his software projects and writes about the systems he builds.

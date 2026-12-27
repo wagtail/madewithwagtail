@@ -7,6 +7,9 @@ technologies:
   - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - events
+  - multilingual
 ---
 
 The Canadian office of a charity supporting learning and wellbeing through play.

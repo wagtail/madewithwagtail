@@ -8,6 +8,7 @@ sector:
   - arts and culture
 capability:
   - multilingual
+  - events
 ---
 
 Website for the Royal Palace on the Dam Square in Amsterdam. Provides visitor information and some historical background information. Allows you to book tickets and tours.

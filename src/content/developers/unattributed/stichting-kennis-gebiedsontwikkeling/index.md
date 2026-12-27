@@ -11,6 +11,8 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 A Dutch foundation supporting knowledge and collaboration in area development.

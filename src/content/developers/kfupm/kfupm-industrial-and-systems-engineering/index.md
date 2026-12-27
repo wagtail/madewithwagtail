@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
 ---
 
 Programmes, people and research from KFUPM’s Industrial and Systems Engineering Department.

@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A supplier of mineral processing equipment and services.

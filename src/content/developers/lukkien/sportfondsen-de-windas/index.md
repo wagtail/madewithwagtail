@@ -8,6 +8,9 @@ technologies:
 - React
 sector:
   - sport and leisure
+capability:
+  - headless
+  - multisite
 ---
 
 Visitor information, opening hours and activities for Sportfondsen De Windas.

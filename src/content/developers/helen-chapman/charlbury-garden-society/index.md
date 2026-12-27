@@ -8,6 +8,8 @@ sector:
 site_type:
 - news
 - events
+capability:
+  - events
 ---
 
 A community garden society site with news and events for members, and some lovely photography.

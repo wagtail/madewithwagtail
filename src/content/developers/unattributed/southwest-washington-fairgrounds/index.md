@@ -10,6 +10,8 @@ sector:
   - government
 site_type:
   - events
+capability:
+  - events
 ---
 
 Public information about the Southwest Washington Fairgrounds and events.

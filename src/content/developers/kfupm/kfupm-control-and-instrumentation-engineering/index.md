@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
 ---
 
 Academic programmes and research from the Control and Instrumentation Engineering Department at KFUPM.

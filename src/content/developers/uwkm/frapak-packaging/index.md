@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - industry
+capability:
+  - multilingual
 ---
 
 Frapak is a leading company in producing Pet and HDPE bottles and jars. According to the heighest quality standards the Frapak products are produced. Just as their website; a high performance Wagtail site, the productinformation is deducted from AFAS ERP software.

@@ -9,6 +9,8 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 A public resource on the concept of ambiguous loss.

@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
+  - user accounts
 ---
 
 An independent girls’ school in Sydney, Australia.

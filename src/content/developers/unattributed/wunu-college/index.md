@@ -8,6 +8,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 A college affiliated with West Ukrainian National University.

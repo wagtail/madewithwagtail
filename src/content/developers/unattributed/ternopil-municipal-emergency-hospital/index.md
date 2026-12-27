@@ -9,6 +9,8 @@ technologies:
 sector:
   - healthcare
   - government
+capability:
+  - headless
 ---
 
 The official site of the municipal emergency hospital in Ternopil, Ukraine.

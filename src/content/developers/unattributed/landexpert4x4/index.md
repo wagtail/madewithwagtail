@@ -9,6 +9,8 @@ site_type:
   - e-commerce
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 A Portuguese retailer of parts and accessories for four-wheel-drive vehicles.

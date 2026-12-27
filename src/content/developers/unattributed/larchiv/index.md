@@ -9,6 +9,8 @@ sector:
   - arts and culture
 technologies:
   - Bootstrap
+capability:
+  - collections
 ---
 
 The Archive of Austrian Landscape Architecture at BOKU University.

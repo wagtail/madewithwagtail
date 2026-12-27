@@ -7,6 +7,9 @@ sector:
   - energy and environment
 site_type:
   - resource hub
+capability:
+  - collections
+  - open source
 ---
 
 French public guidance on repairing, reusing, recycling and disposing of everyday objects.

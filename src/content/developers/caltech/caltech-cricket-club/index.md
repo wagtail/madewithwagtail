@@ -7,6 +7,8 @@ sector:
   - sport and leisure
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Club information and activities for members of the Caltech community interested in cricket.

@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
+  - multilingual
 ---
 
 The Edgecliff campus of Sydney Grammar School.

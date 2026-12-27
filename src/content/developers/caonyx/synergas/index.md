@@ -9,6 +9,8 @@ sector:
   - energy and environment
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 The company publishes information about LPG products, installation and related services in Cyprus.

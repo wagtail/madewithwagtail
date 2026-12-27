@@ -7,6 +7,9 @@ technologies:
   - Bootstrap
 sector:
   - non-profit
+capability:
+  - multilingual
+  - events
 ---
 
 With ten million Girl Guides and Girl Scouts from 145 countries across the world, the World Association of Girl Guides and Girl Scouts (WAGGGS) is the largest voluntary movement dedicated to girls and young women in the world.

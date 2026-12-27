@@ -10,6 +10,8 @@ sector:
   - non-profit
 site_type:
   - blog
+capability:
+  - multilingual
 ---
 
 A Spanish-language podcast project sharing perspectives on digital platforms and work.

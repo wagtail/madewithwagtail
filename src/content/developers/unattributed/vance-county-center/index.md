@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - events
 ---
 
 Local programmes, services and events from NC State Extension in Vance County.

@@ -7,6 +7,8 @@ technologies:
   - Alpine.js
 sector:
   - sport and leisure
+capability:
+  - multilingual
 ---
 
 A golf club in Costa Smeralda, Sardinia.

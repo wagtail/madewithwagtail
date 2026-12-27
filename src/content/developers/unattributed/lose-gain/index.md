@@ -7,6 +7,8 @@ sector:
   - sport and leisure
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 The public website of a fitness business.

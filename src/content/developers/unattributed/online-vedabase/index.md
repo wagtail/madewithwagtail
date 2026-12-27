@@ -11,6 +11,10 @@ technologies:
 - Tailwind CSS
 sector:
   - arts and culture
+capability:
+  - headless
+  - donations
+  - multilingual
 ---
 
 A multilingual online library of the Bhaktivedanta Vedabase.

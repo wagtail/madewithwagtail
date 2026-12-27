@@ -9,6 +9,10 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
+  - multilingual
+  - collections
 ---
 
 WE CREATE THE CONDITIONS, EXPLORE THE IDEAS AND TRIGGER BOLD DISCUSSIONS THAT SHAPE AND SHAKE SOCIETY

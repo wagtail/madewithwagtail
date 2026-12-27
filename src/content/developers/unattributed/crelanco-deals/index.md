@@ -8,6 +8,8 @@ technologies:
 - Tailwind CSS
 sector:
   - finance
+capability:
+  - user accounts
 ---
 
 An offers platform for members of the Belgian Crelan cooperative.

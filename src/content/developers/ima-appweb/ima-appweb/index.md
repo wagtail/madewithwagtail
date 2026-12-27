@@ -11,6 +11,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - headless
 ---
 
 Ima Appweb’s website presents its software development and digital consulting services, products and case studies.

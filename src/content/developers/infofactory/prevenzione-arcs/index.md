@@ -10,6 +10,8 @@ sector:
   - government
 site_type:
   - news
+capability:
+  - multilingual
 ---
 
 The Friuli Venezia Giulia health portal publishes prevention information and services.

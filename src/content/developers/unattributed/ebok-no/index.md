@@ -9,6 +9,8 @@ site_type:
   - e-commerce
 sector:
   - retail
+capability:
+  - user accounts
 ---
 
 A Norwegian ebook and audiobook store.

@@ -11,6 +11,9 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - headless
+  - user accounts
 ---
 
 Explore and customize architectural door and cabinet hardware.

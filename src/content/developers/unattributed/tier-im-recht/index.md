@@ -8,6 +8,8 @@ site_url: https://www.tierimrecht.org/de/
 sector:
   - non-profit
   - professional services
+capability:
+  - donations
 ---
 
 Informationen zum Schweizer Tierschutzrecht und zur Arbeit der Stiftung für das Tier im Recht.

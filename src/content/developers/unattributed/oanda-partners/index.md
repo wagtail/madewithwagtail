@@ -9,6 +9,9 @@ technologies:
 - Vue.js
 sector:
   - finance
+capability:
+  - user accounts
+  - multilingual
 ---
 
 Information about OANDA’s affiliate and introducing broker programmes.

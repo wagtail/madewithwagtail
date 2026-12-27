@@ -9,6 +9,8 @@ technologies:
 - Tailwind CSS
 sector:
   - education
+capability:
+  - events
 ---
 
 Local programmes, events and advice from the Bertie County Center of North Carolina Cooperative Extension.

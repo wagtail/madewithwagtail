@@ -10,6 +10,9 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - headless
+  - multilingual
 ---
 
 Customer review and feedback tools for online stores.

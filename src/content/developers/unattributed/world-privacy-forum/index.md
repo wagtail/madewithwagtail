@@ -8,6 +8,9 @@ sector:
   - technology
 site_type:
   - reports
+capability:
+  - donations
+  - events
 ---
 
 Research and public education on privacy, data governance and emerging technologies.

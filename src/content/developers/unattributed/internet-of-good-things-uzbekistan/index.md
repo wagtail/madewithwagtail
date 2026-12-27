@@ -7,6 +7,9 @@ sector:
   - non-profit
 site_type:
   - resource hub
+capability:
+  - multilingual
+  - user accounts
 ---
 
 A mobile-friendly public information site for communities in Uzbekistan.

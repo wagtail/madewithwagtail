@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Speaker profiles and talks from Caltech’s campus-wide Diverse Minds seminar series.

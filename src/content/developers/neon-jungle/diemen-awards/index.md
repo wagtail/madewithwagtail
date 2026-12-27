@@ -7,6 +7,8 @@ latest_revision_created_at: '2023-09-19T17:31:04.274469+12:00'
 site_url: https://diemenawards.com.au/
 sector:
   - arts and culture
+capability:
+  - collections
 ---
 
 The Diemen Awards celebrates Tasmania's best and brightest talent in commercial creativity.

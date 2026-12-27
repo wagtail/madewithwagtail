@@ -11,6 +11,8 @@ technologies:
   - Tailwind CSS
 sector:
   - professional services
+capability:
+  - headless
 ---
 
 Crafft Kommunikation is an interdisciplinary communication agency based in Zurich, Switzerland.

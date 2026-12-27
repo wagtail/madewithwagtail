@@ -6,6 +6,10 @@ site_url: https://www.bowvalleyspca.org/
 sector:
   - non-profit
   - technology
+capability:
+  - collections
+  - donations
+  - events
 ---
 
 The Bow Valley SPCA provides the local community with an adoption centre following a no kill, no cage philosophy to shelter, care for, and rehome stray and abandoned dogs and cats.

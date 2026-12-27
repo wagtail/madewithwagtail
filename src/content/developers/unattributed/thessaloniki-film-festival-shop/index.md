@@ -11,6 +11,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - multilingual
 ---
 
 Catalogues and merchandise from the Thessaloniki Film Festival.

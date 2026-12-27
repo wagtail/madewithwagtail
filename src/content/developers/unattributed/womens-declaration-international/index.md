@@ -8,6 +8,8 @@ site_type:
   - events
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 The organization’s website with its declaration, publications, translations and event information.

@@ -7,6 +7,8 @@ site_type:
   - blog
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 AGUAYO | UX Design & Technology

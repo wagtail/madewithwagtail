@@ -8,6 +8,8 @@ sector:
   - energy and environment
 site_type:
   - e-commerce
+capability:
+  - collections
 ---
 
 Góði Hirðirinn is a nonprofit secondhand market owned by Sorpa, a waste management and recycling center.

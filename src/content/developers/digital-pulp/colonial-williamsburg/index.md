@@ -11,6 +11,7 @@ site_type:
   - events
 capability:
   - booking
+  - donations
 ---
 
 Colonial Williamsburg brings museum stories, event tickets and lodging together for visitors to the historic town. [Digital Pulp connected Wagtail and React](https://www.digitalpulp.com/work/colonial-williamsburg) to booking systems for tours, hotels and dining.

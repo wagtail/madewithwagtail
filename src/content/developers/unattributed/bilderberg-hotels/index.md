@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - travel and hospitality
+capability:
+  - multilingual
 ---
 
 Hotels and accommodation in the Netherlands.

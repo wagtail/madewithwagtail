@@ -7,6 +7,9 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - collections
+  - user accounts
 ---
 
 Furniture collections and resources from a Canadian upholstered furniture manufacturer.

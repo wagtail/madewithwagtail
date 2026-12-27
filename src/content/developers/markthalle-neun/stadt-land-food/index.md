@@ -7,6 +7,9 @@ sector:
   - food and agriculture
 site_type:
   - events
+capability:
+  - events
+  - multilingual
 ---
 
 Good Food for Everyone!

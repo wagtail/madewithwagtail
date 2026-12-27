@@ -8,6 +8,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 Public information about the swimming and sports facilities in Bergen op Zoom.

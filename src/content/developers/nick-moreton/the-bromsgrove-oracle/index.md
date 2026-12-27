@@ -9,6 +9,8 @@ site_type:
 - events
 - news
 - portfolio
+capability:
+  - collections
 ---
 
 A community website that connects Bromsgrove residents with recommended local businesses, events and news. It helps businesses gain visibility and build trust through customer reviews, while encouraging people to shop locally.

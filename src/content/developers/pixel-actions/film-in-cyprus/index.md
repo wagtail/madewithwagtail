@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - documentation
+capability:
+  - user accounts
 ---
 
 The website explains Cyprus’s film production incentives and resources for international producers.

@@ -9,6 +9,10 @@ technologies:
 - React
 sector:
   - arts and culture
+capability:
+  - AI
+  - collections
+  - events
 ---
 
 The national organisation for museums, heritage and cultural programmes in Qatar.

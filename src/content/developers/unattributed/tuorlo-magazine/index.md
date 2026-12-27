@@ -10,6 +10,9 @@ technologies:
 sector:
   - food and agriculture
   - arts and culture
+capability:
+  - multilingual
+  - user accounts
 ---
 
 An Italian publication about food and culture.

@@ -8,6 +8,8 @@ technologies:
   - htmx
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 A Belgian law firm with offices in Ninove and Bruges.

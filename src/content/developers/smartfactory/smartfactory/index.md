@@ -10,6 +10,8 @@ site_type:
   - product
 sector:
   - professional services
+capability:
+  - headless
 ---
 
 Smartfactory is an agency in Switzerland that builds apps and websites.

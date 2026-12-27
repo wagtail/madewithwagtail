@@ -11,6 +11,9 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - headless
+  - multilingual
 ---
 
 Information, decisions, and consumer guidance from Ireland’s independent energy and water regulator.

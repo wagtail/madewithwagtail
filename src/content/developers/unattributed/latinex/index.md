@@ -9,6 +9,8 @@ sector:
   - finance
 site_type:
   - reports
+capability:
+  - multilingual
 ---
 
 Market information from the Latin American Stock Exchange.

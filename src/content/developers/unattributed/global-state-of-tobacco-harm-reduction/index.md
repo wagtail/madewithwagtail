@@ -9,6 +9,8 @@ sector:
   - healthcare
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 Data and reports on tobacco harm reduction policies and products around the world.

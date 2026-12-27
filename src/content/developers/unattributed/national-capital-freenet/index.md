@@ -7,6 +7,9 @@ technologies:
   - Tailwind CSS
 sector:
   - technology
+capability:
+  - user accounts
+  - donations
 ---
 
 The public website of the Ottawa community internet service provider.

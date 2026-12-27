@@ -10,6 +10,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Slovenian manufacturer of agricultural sprayers.

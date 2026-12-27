@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 A cooperative web application studio and publisher of the open-source project management tool Tenzu.

@@ -10,6 +10,10 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - events
+  - user accounts
+  - multilingual
 ---
 
 The public website for Keykeg.

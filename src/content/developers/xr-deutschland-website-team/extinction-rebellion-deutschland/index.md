@@ -7,6 +7,9 @@ sector:
   - energy and environment
 site_type:
   - events
+capability:
+  - donations
+  - events
 ---
 
 German climate movement website with information on local groups, campaigns and events.

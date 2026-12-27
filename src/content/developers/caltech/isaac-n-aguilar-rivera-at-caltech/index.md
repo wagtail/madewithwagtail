@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Isaac N. Aguilar Rivera’s Caltech profile presents his academic research and background.

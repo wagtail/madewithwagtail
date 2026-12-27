@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Amenities, policies, contacts and practical resources for residents of Caltech’s Bechtel Residence.

@@ -9,6 +9,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 The portfolio and company website of a software development agency.

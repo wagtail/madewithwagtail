@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 A Caltech archive of the 2021 Applied Physics and Materials Science virtual visit, including its programme and research talks.

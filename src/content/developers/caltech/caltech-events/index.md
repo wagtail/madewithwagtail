@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - multisite
 ---
 
 Events and event planning resources at Caltech.

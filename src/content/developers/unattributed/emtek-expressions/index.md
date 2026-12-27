@@ -10,6 +10,9 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - headless
+  - user accounts
 ---
 
 Product collections and design inspiration from Emtek.

@@ -8,6 +8,7 @@ site_type:
   - events
 capability:
   - headless
+  - multilingual
 sector:
   - technology
 ---

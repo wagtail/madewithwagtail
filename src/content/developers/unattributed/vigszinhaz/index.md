@@ -10,6 +10,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - headless
+  - multilingual
 ---
 
 Performances and visitor information for Vígszínház in Budapest.

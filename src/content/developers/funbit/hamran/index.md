@@ -9,6 +9,8 @@ technologies:
   - Alpine.js
 sector:
   - industry
+capability:
+  - multilingual
 ---
 
 Website of bespoke kitchen creator, Hamran.

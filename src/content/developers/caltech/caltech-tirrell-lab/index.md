@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s public archive of David Tirrell’s laboratory, with publications and a history of its work in macromolecular chemistry.

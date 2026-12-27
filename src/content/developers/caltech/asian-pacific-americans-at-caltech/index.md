@@ -7,6 +7,9 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - events
+  - multisite
 ---
 
 An organization supporting the Asian Pacific American community at Caltech.

@@ -9,6 +9,8 @@ site_type:
   - portfolio
 technologies:
   - Alpine.js
+capability:
+  - multilingual
 ---
 
 Portfolio and services site for a Baku agency offering web development, mobile applications and visual design.

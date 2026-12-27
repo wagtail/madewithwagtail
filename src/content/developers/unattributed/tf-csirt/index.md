@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - technology
+capability:
+  - events
 ---
 
 A European community for computer security incident response teams.

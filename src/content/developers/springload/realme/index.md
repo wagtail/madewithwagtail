@@ -7,6 +7,10 @@ latest_revision_created_at: '2018-02-27T09:13:05.296079+13:00'
 site_url: https://www.realme.govt.nz/
 sector:
   - government
+capability:
+  - multilingual
+  - single sign-on
+  - user accounts
 ---
 
 RealMe is an initiative from the New Zealand government and New Zealand Post to make doing things online easier and more secure.

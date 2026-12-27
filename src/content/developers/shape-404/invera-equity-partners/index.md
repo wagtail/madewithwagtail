@@ -8,6 +8,10 @@ technologies:
 - Vue.js
 sector:
   - finance
+capability:
+  - headless
+  - multilingual
+  - user accounts
 ---
 
 Private equity firm investing in companies across southeastern Europe.

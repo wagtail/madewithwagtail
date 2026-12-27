@@ -8,6 +8,9 @@ technologies:
 - React
 sector:
   - government
+capability:
+  - headless
+  - multilingual
 ---
 
 A City of Stockholm company working on business development and promotion.

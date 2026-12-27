@@ -11,6 +11,9 @@ sector:
 site_type:
   - reports
   - resource hub
+capability:
+  - headless
+  - events
 ---
 
 Global resources and data about wages, work and labour rights.

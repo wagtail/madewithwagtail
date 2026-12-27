@@ -9,6 +9,8 @@ technologies:
 - Tailwind CSS
 sector:
   - education
+capability:
+  - multisite
 ---
 
 Local programmes, events and advice from the Beaufort County Center of North Carolina Cooperative Extension.

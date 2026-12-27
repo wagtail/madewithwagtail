@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - government
+capability:
+  - events
 ---
 
 Website for the municipality of San José de Maipo, Chile.

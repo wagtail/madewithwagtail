@@ -8,6 +8,9 @@ technologies:
   - Tailwind CSS
 sector:
   - technology
+capability:
+  - user accounts
+  - open source
 ---
 
 A mentorship programme that helps new contributors get involved in Django and related open-source projects.

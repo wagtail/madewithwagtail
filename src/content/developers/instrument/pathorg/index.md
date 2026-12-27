@@ -7,6 +7,10 @@ sector:
   - healthcare
   - science and research
   - non-profit
+capability:
+  - events
+  - multisite
+  - personalization
 ---
 
 At PATH, we are a global team of innovators working to accelerate health equity so all people and communities can thrive. We advise and partner with public institutions, businesses, grassroots groups, and investors to solve the world’s most pressing health challenges.

@@ -9,6 +9,9 @@ technologies:
   - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - donations
+  - multilingual
 ---
 
 Global Witness is an investigative NGO that exposes the hidden links between demand for natural resources, corruption, armed conflict and environmental destruction.

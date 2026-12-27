@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 Programme and event information for the Guarantors of Brain’s neurology conference.

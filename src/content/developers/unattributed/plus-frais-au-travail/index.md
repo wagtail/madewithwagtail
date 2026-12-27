@@ -9,6 +9,9 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - open source
+  - headless
 ---
 
 A French public service offering practical guidance on protecting health and safety at work during hot weather.

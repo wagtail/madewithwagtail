@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - portfolio
+capability:
+  - open source
 ---
 
 Résumé and portfolio of Troy Thompson, a platform engineer who documents projects in cloud infrastructure, deployment automation and reliability.

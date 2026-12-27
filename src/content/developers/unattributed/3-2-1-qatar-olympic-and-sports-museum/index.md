@@ -7,6 +7,9 @@ technologies:
 - React
 sector:
   - arts and culture
+capability:
+  - events
+  - multilingual
 ---
 
 Qatar’s museum of Olympic and sporting history.

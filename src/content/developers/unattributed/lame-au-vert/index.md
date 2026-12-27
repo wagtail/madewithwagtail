@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - travel and hospitality
+capability:
+  - headless
 ---
 
 A restaurant website in Avelin, France.

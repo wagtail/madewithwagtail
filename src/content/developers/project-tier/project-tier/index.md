@@ -9,6 +9,9 @@ sector:
   - science and research
   - technology
   - education
+capability:
+  - events
+  - open source
 ---
 
 Website for Project TIER, an open-source (AGPL-licensed) Wagtail site.

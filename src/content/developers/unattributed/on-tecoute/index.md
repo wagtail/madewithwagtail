@@ -9,6 +9,8 @@ technologies:
 - Tailwind CSS
 sector:
   - healthcare
+capability:
+  - user accounts
 ---
 
 Swiss French-language information and confidential advice for young adults.

@@ -11,6 +11,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - headless
 ---
 
 New Zealand supplier of exhibition stands, event displays, signage and portable display systems.

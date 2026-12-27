@@ -7,6 +7,9 @@ sector:
   - healthcare
 site_type:
   - news
+capability:
+  - events
+  - user accounts
 ---
 
 Dutch oncology news and professional education.

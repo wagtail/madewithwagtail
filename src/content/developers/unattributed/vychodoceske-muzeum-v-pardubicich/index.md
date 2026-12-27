@@ -9,6 +9,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 Výstavy, sbírky a návštěvnické informace Východočeského muzea na zámku v Pardubicích.

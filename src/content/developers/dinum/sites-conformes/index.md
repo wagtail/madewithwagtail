@@ -7,6 +7,10 @@ sector:
   - government
 site_type:
   - product
+capability:
+  - design system
+  - events
+  - collections
 ---
 
 A French government service for creating public websites with the national design system.

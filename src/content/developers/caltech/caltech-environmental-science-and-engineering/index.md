@@ -8,6 +8,8 @@ technologies:
 sector:
   - education
   - science and research
+capability:
+  - events
 ---
 
 Research and graduate education in environmental science and engineering.

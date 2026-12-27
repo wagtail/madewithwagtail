@@ -7,6 +7,9 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - collections
+  - user accounts
 ---
 
 The Dutch Porsche merchandise shop.

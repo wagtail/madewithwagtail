@@ -7,6 +7,8 @@ latest_revision_created_at: '2025-09-10T05:01:14.789778+12:00'
 site_url: https://fultonhistory.org
 sector:
   - arts and culture
+capability:
+  - user accounts
 ---
 
 The official historical society for Fulton County, Pennsylvania.

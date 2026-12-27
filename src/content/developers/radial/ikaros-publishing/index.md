@@ -11,6 +11,10 @@ site_type:
   - events
 technologies:
 - Tailwind CSS
+capability:
+  - user accounts
+  - events
+  - multilingual
 ---
 
 The Ikaros Publishing bookstore presents its catalogue of poetry, fiction, essays and children’s books. Readers can discover authors, browse upcoming events and buy books online.

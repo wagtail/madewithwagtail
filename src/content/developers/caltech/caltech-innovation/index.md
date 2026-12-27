@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - multisite
 ---
 
 Technology transfer, industry partnerships and support for research commercialization at Caltech.

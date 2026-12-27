@@ -8,6 +8,8 @@ technologies:
 sector:
   - travel and hospitality
   - food and agriculture
+capability:
+  - multilingual
 ---
 
 A seafood restaurant in Bergen, Norway.

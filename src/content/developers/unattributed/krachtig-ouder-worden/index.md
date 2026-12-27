@@ -9,6 +9,8 @@ sector:
   - healthcare
 site_type:
   - events
+capability:
+  - events
 ---
 
 A Dutch programme offering events and information for older adults.

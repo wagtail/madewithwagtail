@@ -7,6 +7,8 @@ technologies:
 - htmx
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 A Unitarian Universalist congregation in Bloomington, Indiana.

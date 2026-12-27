@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 A jewellery studio in Vicenza, Italy.

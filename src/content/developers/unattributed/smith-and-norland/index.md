@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - industry
+capability:
+  - headless
 ---
 
 The public website of an Icelandic electrical equipment supplier.

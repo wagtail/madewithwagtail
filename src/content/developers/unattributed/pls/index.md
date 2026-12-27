@@ -9,6 +9,9 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - user accounts
+  - events
 ---
 
 A supplier of debug and trace tools for embedded systems.

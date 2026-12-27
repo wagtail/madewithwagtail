@@ -9,6 +9,9 @@ site_type:
   - product
 technologies:
   - Alpine.js
+capability:
+  - events
+  - multilingual
 ---
 
 A compliance and sustainability reporting software provider.

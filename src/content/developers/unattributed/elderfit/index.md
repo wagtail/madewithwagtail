@@ -9,6 +9,8 @@ sector:
   - sport and leisure
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 A platform for finding personal trainers who work with older adults.

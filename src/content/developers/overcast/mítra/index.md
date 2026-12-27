@@ -10,6 +10,8 @@ technologies:
 sector:
   - industry
   - retail
+capability:
+  - collections
 ---
 
 Mítra is a wholesale company that provides customers with quality tires.

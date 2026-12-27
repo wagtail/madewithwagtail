@@ -9,6 +9,8 @@ technologies:
   - React
 sector:
   - government
+capability:
+  - events
 ---
 
 Visitor information for the country parks managed by Buckinghamshire Council.

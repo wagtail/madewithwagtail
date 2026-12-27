@@ -9,6 +9,9 @@ sector:
   - finance
 site_type:
   - events
+capability:
+  - events
+  - multilingual
 ---
 
 Finance and technology conference in Baku, Azerbaijan.

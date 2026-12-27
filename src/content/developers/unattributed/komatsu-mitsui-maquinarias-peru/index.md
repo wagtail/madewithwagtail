@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 The Peruvian equipment supplier’s website for machinery, parts and support.

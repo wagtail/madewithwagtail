@@ -7,6 +7,8 @@ technologies:
   - React
 sector:
   - government
+capability:
+  - collections
 ---
 
 Buckinghamshire Council’s recruitment site lists vacancies and information for applicants.

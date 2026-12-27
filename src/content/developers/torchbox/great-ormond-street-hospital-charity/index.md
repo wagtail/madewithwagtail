@@ -8,6 +8,8 @@ technologies:
 sector:
   - non-profit
   - healthcare
+capability:
+  - events
 ---
 
 Great Ormond Street Hospital Charity raises funds to support children, families and hospital care.

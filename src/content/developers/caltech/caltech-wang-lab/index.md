@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - multisite
 ---
 
 Research, people, and publications from the Wang Lab at Caltech.

@@ -9,6 +9,8 @@ sector:
   - science and research
 site_type:
   - events
+capability:
+  - events
 ---
 
 St John’s College publishes admissions guidance, details of college life, research, events and visitor information for its Oxford campus.

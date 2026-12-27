@@ -7,6 +7,8 @@ sector:
   - professional services
 capability:
 - headless
+- collections
+- events
 technologies:
 - Nuxt
 - Tailwind CSS

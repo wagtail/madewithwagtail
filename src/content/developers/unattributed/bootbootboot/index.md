@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - travel and hospitality
+capability:
+  - multilingual
 ---
 
 A charter service for traditional sailing ships.

@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Company information and products from the Italian steel re-rolling company.

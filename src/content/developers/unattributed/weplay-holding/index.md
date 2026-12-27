@@ -6,6 +6,8 @@ site_url: https://weplayholding.com/
 sector:
   - arts and culture
   - sport and leisure
+capability:
+  - multilingual
 ---
 
 The corporate site of the WePlay media and entertainment group.

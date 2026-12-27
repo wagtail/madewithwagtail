@@ -10,6 +10,9 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - multilingual
+  - user accounts
 ---
 
 A technology festival and competition for students in Kazakhstan.

@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - non-profit
+capability:
+  - events
 ---
 
 A street advocacy organization website.

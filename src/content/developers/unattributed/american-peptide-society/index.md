@@ -9,6 +9,8 @@ sector:
   - science and research
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 Resources and news for the peptide research community.

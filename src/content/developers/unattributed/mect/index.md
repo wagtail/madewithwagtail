@@ -7,6 +7,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Sistemi e dispositivi per l’automazione industriale.

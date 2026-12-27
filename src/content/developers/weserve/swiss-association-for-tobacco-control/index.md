@@ -9,6 +9,9 @@ technologies:
 - Bootstrap
 sector:
   - healthcare
+capability:
+  - multilingual
+  - events
 ---
 
 A Swiss organisation working on tobacco prevention and control.

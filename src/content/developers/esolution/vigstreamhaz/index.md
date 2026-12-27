@@ -10,6 +10,9 @@ technologies:
 - React
 site_type:
   - e-commerce
+capability:
+  - headless
+  - multilingual
 ---
 
 Vígszínház’s video platform provides access to recorded theatre performances and information about available screenings.

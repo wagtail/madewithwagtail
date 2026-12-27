@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 Screenings and film events from the Larnaca–Famagusta Cinema Society in Cyprus.

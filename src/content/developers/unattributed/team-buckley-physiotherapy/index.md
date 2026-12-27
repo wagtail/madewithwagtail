@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - healthcare
+capability:
+  - headless
 ---
 
 A physiotherapy practice website in the United Kingdom.

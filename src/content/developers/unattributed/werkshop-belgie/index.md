@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 A Belgian store for workwear, protective clothing, and equipment.

@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - education
+capability:
+  - donations
 ---
 
 A Canadian music education charity offering instrument grants, scholarships and teaching resources.

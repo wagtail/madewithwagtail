@@ -7,6 +7,9 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - multilingual
+  - events
 ---
 
 Information about fire protection, explosion protection and pressure relief products.

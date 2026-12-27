@@ -12,6 +12,9 @@ sector:
   - non-profit
 site_type:
   - events
+capability:
+  - user accounts
+  - events
 ---
 
 A European network of independent cultural centres, with member resources, projects, and events.

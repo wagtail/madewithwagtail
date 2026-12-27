@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - news
+capability:
+  - headless
 ---
 
 A publication covering Russian industry, transport and business.

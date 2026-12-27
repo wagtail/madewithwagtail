@@ -8,6 +8,8 @@ site_url: https://measure.galleryclimatecoalition.org/
 sector:
   - energy and environment
   - arts and culture
+capability:
+  - user accounts
 ---
 
 The Gallery Climate Coalition’s calculator helps arts organisations measure carbon emissions associated with their activities.

@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - healthcare
+capability:
+  - multilingual
 ---
 
 A Dutch resource for finding a doula.

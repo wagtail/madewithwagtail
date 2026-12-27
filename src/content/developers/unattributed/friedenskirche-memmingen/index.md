@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - non-profit
+capability:
+  - donations
+  - events
 ---
 
 A church in Memmingen, Germany.

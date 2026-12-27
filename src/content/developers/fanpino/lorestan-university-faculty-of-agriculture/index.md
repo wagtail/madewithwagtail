@@ -7,6 +7,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 The Faculty of Agriculture’s Persian-language website presents its departments, announcements and academic activities.

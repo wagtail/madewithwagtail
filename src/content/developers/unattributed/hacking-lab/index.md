@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 A Czech cybersecurity education website.

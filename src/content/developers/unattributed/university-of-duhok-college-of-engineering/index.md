@@ -8,6 +8,9 @@ technologies:
 sector:
   - education
   - science and research
+capability:
+  - multilingual
+  - events
 ---
 
 Engineering programme and faculty information from the University of Duhok.

@@ -9,6 +9,8 @@ technologies:
   - Vue.js
 sector:
   - industry
+capability:
+  - headless
 ---
 
 The #1 German heating provider.

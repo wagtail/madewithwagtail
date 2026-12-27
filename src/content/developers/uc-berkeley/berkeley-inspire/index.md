@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - news
+capability:
+  - donations
 ---
 
 Berkeley Inspire shares stories about UC Berkeley students, faculty, research, and the impact of philanthropy. It also explains how alumni and donors can support the university.

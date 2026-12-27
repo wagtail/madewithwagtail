@@ -7,6 +7,9 @@ sector:
   - government
 site_type:
   - documentation
+capability:
+  - events
+  - open source
 ---
 
 A French public initiative helping local authorities publish standardized and reusable datasets.

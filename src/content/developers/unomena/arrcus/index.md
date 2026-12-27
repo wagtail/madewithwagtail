@@ -10,6 +10,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - design system
 ---
 
 Enterprise networking software for data centres, cloud networks and service providers.

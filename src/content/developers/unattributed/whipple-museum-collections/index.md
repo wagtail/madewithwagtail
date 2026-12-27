@@ -10,6 +10,9 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - collections
+  - user accounts
 ---
 
 The online collections of the University of Cambridge’s Whipple Museum of the History of Science.

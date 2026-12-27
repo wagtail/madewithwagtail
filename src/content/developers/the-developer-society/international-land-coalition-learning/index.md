@@ -7,6 +7,8 @@ sector:
   - non-profit
 site_type:
   - documentation
+capability:
+  - collections
 ---
 
 Learning resources from the International Land Coalition.

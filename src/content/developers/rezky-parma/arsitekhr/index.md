@@ -10,6 +10,8 @@ technologies:
   - Tailwind CSS
 sector:
   - education
+capability:
+  - user accounts
 ---
 
 ArsitekHR is a human resource consultant business site with the addition of course programs, including workshops, webinars, and masterclasses.

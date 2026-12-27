@@ -9,6 +9,8 @@ technologies:
 - Tailwind CSS
 sector:
   - education
+capability:
+  - donations
 ---
 
 Local programmes, events and advice from the Cabarrus County Center of North Carolina Cooperative Extension.

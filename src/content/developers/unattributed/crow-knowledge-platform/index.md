@@ -11,6 +11,8 @@ sector:
   - professional services
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 Dutch guidance and practical resources for professionals in infrastructure, mobility and public space.

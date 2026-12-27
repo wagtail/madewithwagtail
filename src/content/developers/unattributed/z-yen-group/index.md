@@ -11,6 +11,9 @@ sector:
   - finance
   - science and research
   - professional services
+capability:
+  - events
+  - user accounts
 ---
 
 Research and advisory work in finance, markets and technology.

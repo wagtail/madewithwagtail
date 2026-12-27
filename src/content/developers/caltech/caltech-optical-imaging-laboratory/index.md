@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - science and research
+capability:
+  - multisite
 ---
 
 Research, publications, and people in optical imaging technologies.

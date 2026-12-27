@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multisite
 ---
 
 Cooperative Extension news, events, and resources for Hyde County, North Carolina.

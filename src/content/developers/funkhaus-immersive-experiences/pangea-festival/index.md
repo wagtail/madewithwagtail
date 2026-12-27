@@ -11,6 +11,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - headless
 ---
 
 This website is build on top of wagtail to tackle lot's of line up content. We also feed the content from wagtail into an app thanks to wagtails integrated API.

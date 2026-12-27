@@ -10,6 +10,8 @@ technologies:
 sector:
   - science and research
   - education
+capability:
+  - multisite
 ---
 
 Research, publications and teaching in theoretical physics.

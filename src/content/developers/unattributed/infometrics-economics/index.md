@@ -10,6 +10,8 @@ sector:
   - finance
 site_type:
   - blog
+capability:
+  - headless
 ---
 
 Articles and commentary from the Infometrics economics consultancy.

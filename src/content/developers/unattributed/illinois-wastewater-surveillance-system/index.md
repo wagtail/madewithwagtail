@@ -9,6 +9,8 @@ site_type:
   - reports
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 Public data, findings and information from the Illinois Wastewater Surveillance System.

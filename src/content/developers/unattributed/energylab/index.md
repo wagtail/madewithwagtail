@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - energy and environment
+capability:
+  - events
+  - user accounts
 ---
 
 An Australian programme supporting clean energy and climate startups.

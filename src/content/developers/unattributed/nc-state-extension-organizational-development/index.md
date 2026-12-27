@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Professional development and organizational resources for North Carolina Cooperative Extension.

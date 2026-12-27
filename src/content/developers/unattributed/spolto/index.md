@@ -11,6 +11,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - headless
 ---
 
 A sports platform connecting athletes with coaches, clubs and academies.

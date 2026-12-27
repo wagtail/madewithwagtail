@@ -10,6 +10,9 @@ site_type:
 technologies:
   - Alpine.js
   - Tailwind CSS
+capability:
+  - donations
+  - user accounts
 ---
 
 Book subscriptions, events and reading lists from Left Book Club.

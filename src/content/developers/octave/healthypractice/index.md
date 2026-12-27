@@ -9,6 +9,8 @@ sector:
 site_type:
   - product
   - resource hub
+capability:
+  - user accounts
 ---
 
 HealthyPractice provides business resources and advice for health practices in New Zealand.

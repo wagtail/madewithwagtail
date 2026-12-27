@@ -8,7 +8,7 @@ sector:
 site_type:
   - portfolio
 capability:
-  - 3D
+  - headless
 technologies:
   - Next.js
   - React

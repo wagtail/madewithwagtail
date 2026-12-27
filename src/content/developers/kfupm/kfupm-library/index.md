@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - collections
 ---
 
 Collections, services and study resources for King Fahd University of Petroleum and Minerals.

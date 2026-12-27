@@ -10,6 +10,8 @@ sector:
   - energy and environment
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 Public information about natural resource management in northern Tasmania.

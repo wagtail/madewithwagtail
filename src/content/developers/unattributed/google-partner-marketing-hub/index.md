@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 Marketing resources and assets for Google partners.

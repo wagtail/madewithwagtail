@@ -8,6 +8,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
 ---
 
 The award-winning Shakespeare Birthplace Trust website celebrates William Shakespeare’s life & works through collections and educational programs. The visitor attraction site drives ticket sales for the Trust’s five main venues.

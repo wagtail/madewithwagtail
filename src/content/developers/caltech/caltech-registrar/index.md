@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
+  - multisite
 ---
 
 Academic records, registration, and scheduling resources for Caltech.

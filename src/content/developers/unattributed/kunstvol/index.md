@@ -10,6 +10,8 @@ technologies:
 sector:
   - arts and culture
   - education
+capability:
+  - multilingual
 ---
 
 A directory of arts education providers for children in Amsterdam.

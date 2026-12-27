@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - donations
+  - events
 ---
 
 Local programmes, services and events from NC State Extension in Person County.

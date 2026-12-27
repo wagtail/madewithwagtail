@@ -8,6 +8,9 @@ technologies:
 - React
 sector:
   - non-profit
+capability:
+  - headless
+  - events
 ---
 
 A Canadian foundation funding services for people with disabilities.

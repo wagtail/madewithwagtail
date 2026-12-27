@@ -7,6 +7,8 @@ sector:
   - science and research
 site_type:
   - events
+capability:
+  - events
 ---
 
 Shows, events, and visitor information from the Augsburg planetarium.

@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Programme for Caltech’s 2025 celebration of the tenth anniversary of the first gravitational-wave detection.

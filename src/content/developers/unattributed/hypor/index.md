@@ -9,6 +9,9 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - events
+  - multilingual
 ---
 
 Swine genetics products and technical information from Hypor.

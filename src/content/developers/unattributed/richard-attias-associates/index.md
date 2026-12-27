@@ -10,6 +10,8 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 An international events and strategic communications company.

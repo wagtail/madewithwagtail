@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - non-profit
+capability:
+  - multilingual
 ---
 
 Fundraising campaigns and donations for Plan International Belgium.

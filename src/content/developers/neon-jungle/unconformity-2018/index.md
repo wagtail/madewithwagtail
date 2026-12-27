@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - donations
 ---
 
 The Unconformity is an arts festival inspired by a rare geological unconformity and the remarkable cultural paradoxes of Queenstown, a small mining community in Tasmania's wild West Coast.

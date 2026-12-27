@@ -9,6 +9,8 @@ site_type:
   - product
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 Office supplies, equipment and furniture in Kenya.

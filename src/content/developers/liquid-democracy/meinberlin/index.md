@@ -9,6 +9,9 @@ technologies:
 - htmx
 sector:
   - government
+capability:
+  - user accounts
+  - open source
 ---
 
 Berlin’s public participation portal for local projects, decisions and consultations.

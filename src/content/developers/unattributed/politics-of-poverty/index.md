@@ -7,6 +7,8 @@ sector:
   - non-profit
 site_type:
   - blog
+capability:
+  - donations
 ---
 
 Commentary on poverty, inequality and public policy from Oxfam America.

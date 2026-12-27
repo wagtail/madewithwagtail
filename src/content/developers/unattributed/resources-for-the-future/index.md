@@ -9,6 +9,9 @@ technologies:
   - htmx
 sector:
   - science and research
+capability:
+  - donations
+  - events
 ---
 
 Independent research and policy analysis on environmental, energy and natural resource decisions.

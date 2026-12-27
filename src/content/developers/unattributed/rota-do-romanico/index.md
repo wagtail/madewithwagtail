@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - events
 ---
 
 A guide to Romanesque heritage sites and routes in Portugal.

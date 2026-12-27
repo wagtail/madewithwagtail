@@ -7,6 +7,7 @@ sector:
   - travel and hospitality
 capability:
   - booking
+  - multilingual
 ---
 
 We build a complex website on top of wagtail with lot's of extra API connected to it. It was an outstanding project, focusing on a lot of SEO content as well as highly automated booking processes. Thanks to wagtail this was made possible.

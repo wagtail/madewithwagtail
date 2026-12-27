@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
+  - multisite
 ---
 
 Neuroscience research, people, and academic programs at Caltech.

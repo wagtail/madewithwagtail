@@ -10,6 +10,8 @@ sector:
   - government
 site_type:
   - product
+capability:
+  - headless
 ---
 
 A public information site for a subscription reference publication.

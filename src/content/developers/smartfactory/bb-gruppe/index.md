@@ -9,6 +9,9 @@ technologies:
   - Vue.js
 sector:
   - industry
+capability:
+  - headless
+  - multilingual
 ---
 
 BB Gruppe is a leading Swiss construction company specializing in bitumen and road building. With a strong focus on sustainability, quality, and responsibility, BB Gruppe combines modern infrastructure solutions with environmental and social awareness — ensuring durable roads and a sustainable future.

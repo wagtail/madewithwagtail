@@ -8,6 +8,9 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
+  - multilingual
 ---
 
 A Croatian business group operating in energy and other sectors.

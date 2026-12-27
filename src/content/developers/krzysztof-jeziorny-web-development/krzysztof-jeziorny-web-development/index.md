@@ -10,6 +10,8 @@ sector:
   - technology
 technologies:
 - htmx
+capability:
+  - multilingual
 ---
 
 Krzysztof Jeziorny’s professional website presents his independent development practice in Vienna. He builds websites and applications with Django and Wagtail.

@@ -8,6 +8,8 @@ technologies:
 - React
 site_type:
   - news
+capability:
+  - headless
 ---
 
 বাংলা সংবাদমাধ্যম, যেখানে বাংলাদেশের রাজনীতি ও সমসাময়িক খবর প্রকাশিত হয়।

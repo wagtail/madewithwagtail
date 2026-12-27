@@ -9,6 +9,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Alex Sessions and his research group share studies of stable isotope biogeochemistry, publications and teaching resources.

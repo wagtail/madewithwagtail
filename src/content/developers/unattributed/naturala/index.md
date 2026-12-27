@@ -10,6 +10,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - headless
 ---
 
 A Croatian producer of natural mineral water.

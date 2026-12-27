@@ -10,6 +10,8 @@ technologies:
 - React
 sector:
   - food and agriculture
+capability:
+  - headless
 ---
 
 Finnish gardening articles, plant information and a community discussion forum.

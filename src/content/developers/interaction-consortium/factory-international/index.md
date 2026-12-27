@@ -9,6 +9,8 @@ site_type:
   - events
 capability:
 - booking
+- user accounts
+- events
 ---
 
 Explore the programme at Aviva Studios and Manchester International Festival. The site publishes event details, booking information and opportunities for artists and communities.

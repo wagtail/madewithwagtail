@@ -10,6 +10,10 @@ technologies:
 sector:
   - science and research
   - education
+capability:
+  - events
+  - collections
+  - multisite
 ---
 
 Earthquake research, education, and public information from Caltech.

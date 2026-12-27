@@ -10,6 +10,8 @@ site_type:
 technologies:
 - htmx
 - Tailwind CSS
+capability:
+  - user accounts
 ---
 
 Imanoglou House showcases luxury jewellery, Swiss watches and design objects. The online store brings together its collections, brands and editorial features.

@@ -9,6 +9,8 @@ site_type:
   - news
 technologies:
   - Bootstrap
+capability:
+  - donations
 ---
 
 A nonprofit journalism publication covering the Black Sea region.

@@ -9,6 +9,8 @@ sector:
 - arts and culture
 technologies:
 - htmx
+capability:
+  - events
 ---
 
 BuchBasel is Switzerland’s largest curated international literature festival, bringing together authors, thinkers, and literature enthusiasts.

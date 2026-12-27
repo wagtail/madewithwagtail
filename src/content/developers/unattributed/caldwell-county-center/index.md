@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Local programmes, events and advice from the Caldwell County Center of North Carolina Cooperative Extension.

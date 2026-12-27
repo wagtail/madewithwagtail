@@ -10,6 +10,8 @@ technologies:
 - Tailwind CSS
 site_type:
   - portfolio
+capability:
+  - multilingual
 ---
 
 KERN-IT’s website presents software development services and case studies from its work with clients in Belgium.

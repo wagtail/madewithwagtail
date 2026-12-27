@@ -10,6 +10,9 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - multilingual
 ---
 
 Avarda’s Danish site explains its checkout and payment services for merchants and shoppers.

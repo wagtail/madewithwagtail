@@ -11,6 +11,7 @@ sector:
   - science and research
 capability:
 - maps
+- headless
 ---
 
 East Africa Hazards Watch maps weather and climate risks across the region, including flooding, drought and extreme temperatures.

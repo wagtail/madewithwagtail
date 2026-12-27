@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - collections
 ---
 
 A guide to master’s degree programmes at King Fahd University of Petroleum and Minerals.

@@ -9,6 +9,9 @@ technologies:
   - Bootstrap
 sector:
   - arts and culture
+capability:
+  - collections
+  - events
 ---
 
 Archives and research on German-speaking Jewish history.

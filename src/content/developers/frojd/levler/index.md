@@ -11,6 +11,8 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - headless
 ---
 
 A Swedish savings and investment platform.

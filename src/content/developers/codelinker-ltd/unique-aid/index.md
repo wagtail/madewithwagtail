@@ -9,6 +9,8 @@ sector:
   - healthcare
 technologies:
   - Svelte
+capability:
+  - donations
 ---
 
 Unique Aid describes its humanitarian relief, education, healthcare and community projects in Bangladesh.

@@ -7,6 +7,9 @@ technologies:
   - Bootstrap
 capability:
   - multisite
+  - user accounts
+  - collections
+  - content workflows
 sector:
   - non-profit
 ---

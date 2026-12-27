@@ -9,6 +9,9 @@ sector:
   - food and agriculture
 site_type:
   - news
+capability:
+  - events
+  - collections
 ---
 
 A publication about aquaculture hatcheries and feed.

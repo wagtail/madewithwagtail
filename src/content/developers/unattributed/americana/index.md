@@ -9,6 +9,8 @@ technologies:
 - React
 sector:
   - arts and culture
+capability:
+  - collections
 ---
 
 Digitised books, maps and other materials documenting the early Americas from the John Carter Brown Library.

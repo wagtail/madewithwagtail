@@ -7,6 +7,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The center supports research with optogenetics, viral vector engineering and tissue clearing.

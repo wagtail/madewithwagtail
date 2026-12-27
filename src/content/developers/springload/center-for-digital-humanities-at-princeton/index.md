@@ -9,6 +9,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - events
+  - open source
 ---
 
 Princeton’s Center for Digital Humanities publishes research, projects, events and resources for digital scholarship.

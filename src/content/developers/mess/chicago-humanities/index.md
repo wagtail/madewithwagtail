@@ -10,6 +10,9 @@ site_type:
   - events
 capability:
 - headless
+- events
+- donations
+- collections
 technologies:
 - Nuxt
 - Vue.js

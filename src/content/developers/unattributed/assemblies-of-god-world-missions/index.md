@@ -10,6 +10,8 @@ technologies:
 - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - user accounts
 ---
 
 Information about the organisation’s global missions, programmes and resources.

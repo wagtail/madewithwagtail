@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Local programmes, services and events from NC State Extension in New Hanover County.

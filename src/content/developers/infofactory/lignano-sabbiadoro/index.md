@@ -9,6 +9,8 @@ sector:
   - travel and hospitality
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 Tourism information for Lignano Sabbiadoro, Italy.

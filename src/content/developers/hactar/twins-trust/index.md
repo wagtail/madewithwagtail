@@ -10,6 +10,10 @@ technologies:
   - htmx
 sector:
   - healthcare
+capability:
+  - user accounts
+  - events
+  - donations
 ---
 
 A membership platform packed with resources and support for parents of multiples and health professionals. Fully bespoke member onboarding, personal dashboards, courses and events booking, and donations, all with Dynamics CRM integration. Advanced search and taxonomy to surface the right content based on the stage of parenting: Fromm pregnancy to secondary school. UX and UI design all from scratch, giving Twins Trust a new look and feel following their own light rebrand.

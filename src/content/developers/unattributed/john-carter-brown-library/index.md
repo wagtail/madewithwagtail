@@ -9,6 +9,10 @@ technologies:
 - React
 sector:
   - science and research
+capability:
+  - events
+  - donations
+  - collections
 ---
 
 The research library at Brown University for early American history and its rare books, maps, and manuscripts.

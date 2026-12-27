@@ -9,6 +9,8 @@ site_type:
   - news
 technologies:
 - Vue.js
+capability:
+  - events
 ---
 
 Antenne Vorarlberg’s radio portal brings together live listening, station news and podcasts. The Wagtail platform also supports parts of the station’s editorial and listener workflows.

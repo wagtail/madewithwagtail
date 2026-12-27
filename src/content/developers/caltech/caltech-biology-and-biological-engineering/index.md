@@ -7,6 +7,9 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
+  - multisite
 ---
 
 Research and academic programs in biology and biological engineering at Caltech.

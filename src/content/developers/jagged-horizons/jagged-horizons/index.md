@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - professional services
+capability:
+  - events
 ---
 
 Jagged Horizons is an event agency that works in many fantastic locations across Europe.

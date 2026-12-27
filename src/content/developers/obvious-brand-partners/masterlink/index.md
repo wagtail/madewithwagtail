@@ -9,6 +9,8 @@ technologies:
 sector:
   - education
   - industry
+capability:
+  - design system
 ---
 
 Masterlink recruits and supports plumbing, gasfitting and drainlaying apprentices across New Zealand.

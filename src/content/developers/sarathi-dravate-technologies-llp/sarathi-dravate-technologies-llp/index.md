@@ -9,6 +9,8 @@ technologies:
 - Nuxt
 - Tailwind CSS
 - Vue.js
+capability:
+  - headless
 ---
 
 We are running company website using Wagtail. The company specialises in software development and technical trainings.

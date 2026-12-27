@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - donations
+  - events
 ---
 
 Cooperative Extension news, events, and resources for Northampton County, North Carolina.

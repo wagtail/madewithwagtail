@@ -10,6 +10,9 @@ technologies:
 - Vue.js
 sector:
   - arts and culture
+capability:
+  - headless
+  - collections
 ---
 
 An online catalogue of objects and artworks held across the Qatar Museums collections.

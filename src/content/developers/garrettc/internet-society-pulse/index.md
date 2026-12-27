@@ -10,6 +10,7 @@ site_type:
   - reports
 capability:
 - multilingual
+- user accounts
 technologies:
 - htmx
 ---

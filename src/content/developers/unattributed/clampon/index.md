@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - events
 ---
 
 A Norwegian supplier of ultrasonic sensors and monitoring equipment.

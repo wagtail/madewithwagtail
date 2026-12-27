@@ -8,6 +8,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 Marketing services and resources for businesses in Finland’s construction and renovation sector.

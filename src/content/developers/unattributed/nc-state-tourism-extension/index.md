@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 NC State Extension shares tourism research, community projects, and professional resources.

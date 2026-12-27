@@ -7,6 +7,8 @@ sector:
   - food and agriculture
 technologies:
   - Bootstrap
+capability:
+  - user accounts
 ---
 
 Florida distributor of deli provisions.

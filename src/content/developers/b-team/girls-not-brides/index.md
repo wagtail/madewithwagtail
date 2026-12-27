@@ -7,6 +7,9 @@ sector:
   - non-profit
 capability:
   - multilingual
+  - events
+  - collections
+  - content workflows
 ---
 
 A membership organisation working to end child marriage and enable girls to fulfil their potential.

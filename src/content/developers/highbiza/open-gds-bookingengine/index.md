@@ -11,6 +11,7 @@ site_type:
 - product
 capability:
 - booking
+- user accounts
 ---
 
 promotion site for the easiest booking system for hotels.

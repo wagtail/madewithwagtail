@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - technology
+capability:
+  - events
 ---
 
 The French industry association for open-source software companies.

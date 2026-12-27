@@ -10,6 +10,8 @@ sector:
   - professional services
 site_type:
   - events
+capability:
+  - user accounts
 ---
 
 The public website for Sam.

@@ -8,6 +8,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 Slovenian news and features from Slovenske novice.

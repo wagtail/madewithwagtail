@@ -10,6 +10,9 @@ site_type:
   - product
 capability:
 - headless
+- multilingual
+- AI
+- collections
 technologies:
 - React
 ---

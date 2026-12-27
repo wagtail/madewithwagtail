@@ -10,6 +10,8 @@ technologies:
 - htmx
 sector:
   - non-profit
+capability:
+  - multilingual
 ---
 
 A website for Bible study and a shared prayer wall.

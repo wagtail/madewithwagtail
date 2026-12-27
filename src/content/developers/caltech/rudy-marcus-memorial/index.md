@@ -9,6 +9,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s memorial site for chemist Rudolph A. Marcus, with information about the celebration of his life.

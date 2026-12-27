@@ -9,6 +9,8 @@ technologies:
 sector:
   - retail
   - arts and culture
+capability:
+  - headless
 ---
 
 A New Zealand independent record shop.

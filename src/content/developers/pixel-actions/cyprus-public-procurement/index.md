@@ -10,6 +10,8 @@ technologies:
 - Tailwind CSS
 site_type:
   - documentation
+capability:
+  - collections
 ---
 
 Cyprus’s Public Procurement Directorate publishes guidance, tools and updates for public procurement.

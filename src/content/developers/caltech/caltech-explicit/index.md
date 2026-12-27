@@ -9,6 +9,8 @@ sector:
   - arts and culture
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 A Caltech student theatre club that hosts performances, table reads and acting classes.

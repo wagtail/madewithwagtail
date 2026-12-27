@@ -9,6 +9,8 @@ sector:
   - professional services
 site_type:
   - events
+capability:
+  - user accounts
 ---
 
 A Danish programme and event for entrepreneurs and startup founders.

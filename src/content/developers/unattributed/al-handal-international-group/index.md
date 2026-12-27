@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 A diversified business group operating in the Middle East.

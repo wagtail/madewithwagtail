@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - design system
 ---
 
 An advanced air mobility company developing electric vertical take-off and landing aircraft.

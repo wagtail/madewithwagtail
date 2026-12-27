@@ -11,6 +11,8 @@ capability:
 - headless
 - multilingual
 - multisite
+- collections
+- design system
 technologies:
 - Next.js
 - React

@@ -12,6 +12,10 @@ sector:
   - arts and culture
 site_type:
   - news
+capability:
+  - collections
+  - AI
+  - design system
 ---
 
 Built by Torchbox on Wagtail as part of London Museum's digital transformation, the site brings 50,000+ collection objects and 1,000 London stories together with AI-powered links between them

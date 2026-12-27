@@ -10,6 +10,8 @@ technologies:
   - Tailwind CSS
 sector:
   - arts and culture
+capability:
+  - events
 ---
 
 A music workshop and performance venue for young people in Rotterdam.

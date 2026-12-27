@@ -9,6 +9,8 @@ site_type:
   - e-commerce
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 Highbiza is a migration specialist that converts Magento sites into Oscar Wagtail sites.

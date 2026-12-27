@@ -9,6 +9,8 @@ sector:
   - industry
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 A UK visitor centre offering exhibitions, workshops and advice on self-building, renovation and retrofitting.

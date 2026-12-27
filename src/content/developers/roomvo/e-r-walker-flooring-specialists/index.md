@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - collections
 ---
 
 A Fayetteville, Georgia, flooring specialist with a product catalogue and information about its showroom and services.

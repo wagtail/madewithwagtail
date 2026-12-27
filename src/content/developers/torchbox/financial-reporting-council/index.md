@@ -12,6 +12,10 @@ site_type:
   - documentation
   - news
   - reports
+capability:
+  - content workflows
+  - collections
+  - design system
 ---
 
 The UK Financial Reporting Council publishes standards, guidance and regulatory updates.

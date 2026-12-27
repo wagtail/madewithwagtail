@@ -9,6 +9,8 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - events
 ---
 
 Swine breeding and genetics from Hendrix Genetics.

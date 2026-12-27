@@ -9,6 +9,8 @@ sector:
   - arts and culture
 technologies:
   - Bootstrap
+capability:
+  - collections
 ---
 
 A public portal for exploring Dutch museum, archaeological and heritage collections.

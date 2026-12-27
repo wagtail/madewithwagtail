@@ -10,6 +10,8 @@ site_type:
   - product
 technologies:
 - Bootstrap
+capability:
+  - events
 ---
 
 PortalHQ provides a parent portal for schools, with communications, co-curricular activities and school payments in one place.

@@ -9,6 +9,8 @@ sector:
   - food and agriculture
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 An ordering platform for community food-buying groups and local producers in France.

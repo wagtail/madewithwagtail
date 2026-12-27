@@ -9,6 +9,9 @@ sector:
   - education
 site_type:
   - blog
+capability:
+  - events
+  - user accounts
 ---
 
 Train As Often As You Like, Get Real Time Feedback & Ask The Learnwpt Pros With One Click. The Fastest Way To Learn GTO Strategy. Over 1 Billion Solutions. Become An Elite Player. Ask a Pro Feature. Community Discussion. Free Strategy Videos. Hand Input Tool.

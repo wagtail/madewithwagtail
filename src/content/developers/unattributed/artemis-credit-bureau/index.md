@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 Consumer and business credit reporting services in Cyprus.

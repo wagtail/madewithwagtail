@@ -11,6 +11,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 SmartLandlord’s Spanish site offers property analysis and portfolio management tools for real estate investors.

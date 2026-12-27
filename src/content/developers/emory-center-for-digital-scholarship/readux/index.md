@@ -9,6 +9,10 @@ sector:
   - education
 site_type:
   - product
+capability:
+  - collections
+  - user accounts
+  - open source
 ---
 
 Readux is an open-source platform for reading and annotating digitized books and manuscripts.

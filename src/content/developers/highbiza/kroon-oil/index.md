@@ -12,6 +12,8 @@ site_type:
 capability:
 - multisite
 - multilingual
+- user accounts
+- content workflows
 ---
 
 presentation and orderplatform with multisite (3 instances). Multi language, multi currency.

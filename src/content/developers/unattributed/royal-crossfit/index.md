@@ -7,6 +7,9 @@ technologies:
   - htmx
 sector:
   - sport and leisure
+capability:
+  - multilingual
+  - user accounts
 ---
 
 A fitness gym and training site.

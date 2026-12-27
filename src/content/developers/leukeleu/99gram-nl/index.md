@@ -10,6 +10,8 @@ technologies:
 - Vue.js
 sector:
   - healthcare
+capability:
+  - user accounts
 ---
 
 A Dutch platform offering anonymous support to young people concerned about eating or body image.

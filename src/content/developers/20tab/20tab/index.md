@@ -10,6 +10,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - headless
 ---
 
 The website of the Italian digital product consultancy 20tab.

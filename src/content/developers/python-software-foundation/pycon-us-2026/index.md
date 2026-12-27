@@ -7,6 +7,9 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - multilingual
+  - events
 ---
 
 Conference website for the Python Software Foundation’s 2026 PyCon US event.

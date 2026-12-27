@@ -9,6 +9,9 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - events
+  - multilingual
 ---
 
 Study-abroad advice and programme listings.

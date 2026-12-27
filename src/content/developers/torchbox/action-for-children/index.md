@@ -7,6 +7,9 @@ technologies:
   - React
 sector:
   - non-profit
+capability:
+  - collections
+  - donations
 ---
 
 Action for Children explains the charity's services for children and families and shares campaigns and fundraising opportunities.

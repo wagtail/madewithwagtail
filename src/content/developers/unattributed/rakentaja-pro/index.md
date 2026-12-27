@@ -10,6 +10,8 @@ sector:
   - industry
 site_type:
   - news
+capability:
+  - headless
 ---
 
 Finnish construction industry news, products and technical information for professionals.

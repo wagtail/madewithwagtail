@@ -9,6 +9,10 @@ sector:
   - science and research
 site_type:
   - resource hub
+capability:
+  - events
+  - user accounts
+  - open source
 ---
 
 A research community and library for sharing computational models in the social and ecological sciences.

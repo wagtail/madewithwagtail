@@ -9,6 +9,8 @@ site_type:
   - news
 technologies:
   - Bootstrap
+capability:
+  - multilingual
 ---
 
 Readi publishes news and updates about its digital asset analytics platform.

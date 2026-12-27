@@ -8,6 +8,8 @@ sector:
 site_type:
   - events
   - portfolio
+capability:
+  - events
 ---
 
 Pace Gallery publishes information about artists, exhibitions and artworks across its galleries.

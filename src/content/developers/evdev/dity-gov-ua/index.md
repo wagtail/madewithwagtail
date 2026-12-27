@@ -10,6 +10,9 @@ technologies:
 - React
 sector:
   - government
+capability:
+  - headless
+  - multilingual
 ---
 
 Ukraine’s public portal for adoption, foster care, and other forms of family-based care.

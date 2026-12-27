@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - science and research
+capability:
+  - multilingual
 ---
 
 A discovery portal for African studies resources, research and news.

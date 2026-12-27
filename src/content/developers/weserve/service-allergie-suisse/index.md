@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - healthcare
+capability:
+  - multilingual
 ---
 
 Service Allergie Suisse publishes information about its allergy quality label and certification process.

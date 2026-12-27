@@ -9,6 +9,9 @@ technologies:
   - Tailwind CSS
 sector:
   - healthcare
+capability:
+  - user accounts
+  - multilingual
 ---
 
 A public website for optometry in Switzerland.

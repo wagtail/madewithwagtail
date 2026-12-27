@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - blog
+capability:
+  - multilingual
 ---
 
 A blog about Python, data science and machine learning.

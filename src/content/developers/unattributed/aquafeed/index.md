@@ -9,6 +9,8 @@ sector:
   - food and agriculture
 site_type:
   - news
+capability:
+  - multilingual
 ---
 
 Industry news and resources on aquaculture feeds and nutrition.

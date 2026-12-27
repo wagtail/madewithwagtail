@@ -8,6 +8,8 @@ sector:
 site_type:
 - documentation
 - events
+capability:
+  - donations
 ---
 
 A website commemorating the dedication and accomplishments of the men of the 3d Battalion 15th FAR.  Information and pictures from recent reunions is also shown.

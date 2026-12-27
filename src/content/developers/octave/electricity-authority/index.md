@@ -11,6 +11,9 @@ technologies:
 site_type:
   - documentation
   - reports
+capability:
+  - collections
+  - design system
 ---
 
 New Zealand’s electricity regulator publishes market rules, guidance, data and consultations.

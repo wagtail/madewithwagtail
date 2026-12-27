@@ -11,6 +11,8 @@ technologies:
 sector:
   - energy and environment
   - science and research
+capability:
+  - headless
 ---
 
 A public resource for wildfire data, tools and research collaboration.

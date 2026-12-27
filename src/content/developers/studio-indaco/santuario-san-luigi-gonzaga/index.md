@@ -8,6 +8,8 @@ technologies:
   - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - multilingual
 ---
 
 Information about the sanctuary of Saint Aloysius Gonzaga in Castiglione delle Stiviere, including its history and visiting arrangements.

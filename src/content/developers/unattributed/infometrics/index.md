@@ -10,6 +10,9 @@ sector:
   - finance
 site_type:
   - reports
+capability:
+  - headless
+  - events
 ---
 
 Economic research, forecasts and analysis for organisations in New Zealand.

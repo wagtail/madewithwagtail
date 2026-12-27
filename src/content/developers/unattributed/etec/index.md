@@ -9,6 +9,9 @@ sector:
   - industry
 site_type:
   - product
+capability:
+  - user accounts
+  - multilingual
 ---
 
 The Ukrainian electrical equipment supplier website.

@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Information and training resources for connecting North Carolina schools with local farms and food producers.

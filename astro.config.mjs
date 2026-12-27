@@ -70,6 +70,9 @@ export default defineConfig({
     // Keep links to the former standalone facet pages working.
     '/sites/tech/nuxt-js': '/sites/tech/nuxt/',
     '/sites/tech/vue': '/sites/tech/vue-js/',
+    '/sites/capability/multi-site': '/sites/capability/multisite/',
+    '/sites/capability/chatbot': '/sites/capability/ai/',
+    '/sites/capability/3d': '/sites/',
     '/sites/sector/agriculture': '/sites/sector/food-and-agriculture/',
     '/sites/sector/arts': '/sites/sector/arts-and-culture/',
     '/sites/sector/climate': '/sites/sector/energy-and-environment/',

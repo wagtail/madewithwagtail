@@ -9,6 +9,8 @@ technologies:
 - Tailwind CSS
 sector:
   - finance
+capability:
+  - headless
 ---
 
 The public website of a Paraguayan insurer.

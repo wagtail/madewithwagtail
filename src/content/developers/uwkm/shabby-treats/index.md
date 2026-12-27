@@ -10,6 +10,8 @@ sector:
 site_type:
   - e-commerce
   - blog
+capability:
+  - user accounts
 ---
 
 Shabby Treats sells decorative paints and supplies and publishes information about using them.

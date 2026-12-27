@@ -10,6 +10,9 @@ sector:
   - food and agriculture
 site_type:
   - e-commerce
+capability:
+  - multilingual
+  - user accounts
 ---
 
 The public website for Label Partners.

@@ -9,6 +9,8 @@ sector:
   - science and research
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 Recherche, équipes et actualités du Centre de biophysique moléculaire du CNRS à Orléans.

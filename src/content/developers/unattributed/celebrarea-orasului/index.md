@@ -7,6 +7,9 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - user accounts
+  - multilingual
 ---
 
 The website for Timișoara’s City Celebration programme.

@@ -7,6 +7,8 @@ latest_revision_created_at: '2022-01-11T04:42:46.011880+13:00'
 site_url: https://mellottmfg.com
 sector:
   - industry
+capability:
+  - events
 ---
 
 Mellott Manufacturing Co., Inc. produces rugged and reliable log and lumber handling equipment. Our products are manufactured in Mercersburg, Pennsylvania USA.

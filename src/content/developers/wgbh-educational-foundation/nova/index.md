@@ -12,6 +12,8 @@ sector:
   - non-profit
 site_type:
   - news
+capability:
+  - headless
 ---
 
 The offical website for NOVA. NOVA is the most-watched prime time science series on American television, reaching an average of five million viewers weekly.

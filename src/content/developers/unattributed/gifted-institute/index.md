@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 A Danish knowledge centre providing resources and support for gifted children, families and educators.

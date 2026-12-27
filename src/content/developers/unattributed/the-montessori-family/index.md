@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 A resource on Montessori learning for families.

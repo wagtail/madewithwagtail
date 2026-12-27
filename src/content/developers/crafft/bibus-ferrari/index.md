@@ -10,6 +10,8 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 The Italian BIBUS Ferrari site presents industrial automation, motion and engineering products.

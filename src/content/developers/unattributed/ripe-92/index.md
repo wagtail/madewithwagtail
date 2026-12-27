@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - user accounts
 ---
 
 The programme, presentations and proceedings for the 92nd RIPE Meeting.

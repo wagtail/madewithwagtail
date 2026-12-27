@@ -13,6 +13,7 @@ site_type:
   - news
 capability:
 - maps
+- collections
 ---
 
 The CIVICUS Monitor tracks civic freedoms around the world. Its interactive map presents country ratings, recent developments and research on freedom of association, expression and peaceful assembly.

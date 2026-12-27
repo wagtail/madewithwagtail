@@ -9,6 +9,8 @@ sector:
   - science and research
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 Portugal’s hydrographic institute, providing marine science, nautical charts and ocean data.

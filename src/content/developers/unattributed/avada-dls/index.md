@@ -9,6 +9,8 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
 ---
 
 The product site describes Avada DLS, formerly Efir Cards, a digital loyalty platform for businesses.

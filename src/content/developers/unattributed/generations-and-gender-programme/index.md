@@ -10,6 +10,8 @@ sector:
   - science and research
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 A demographic research programme providing comparative data on families and population.

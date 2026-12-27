@@ -9,6 +9,8 @@ sector:
   - retail
 site_type:
   - product
+capability:
+  - collections
 ---
 
 A Grafton, Wisconsin, flooring showroom with a product catalogue, design inspiration and shop-at-home services.

@@ -9,6 +9,9 @@ sector:
   - food and agriculture
 site_type:
   - product
+capability:
+  - events
+  - multilingual
 ---
 
 Poultry breeding products and regional programmes for Africa.

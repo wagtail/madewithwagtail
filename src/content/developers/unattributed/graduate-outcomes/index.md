@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multilingual
 ---
 
 Information for participants and institutions about the UK Graduate Outcomes survey.

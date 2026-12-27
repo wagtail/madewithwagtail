@@ -10,6 +10,8 @@ sector:
   - sport and leisure
 site_type:
   - events
+capability:
+  - events
 ---
 
 Public information for the Washington State Garlic Fest.

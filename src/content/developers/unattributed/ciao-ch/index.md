@@ -9,6 +9,8 @@ sector:
   - non-profit
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 Information and anonymous support for young people in French-speaking Switzerland.

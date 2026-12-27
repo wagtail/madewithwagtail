@@ -9,6 +9,8 @@ sector:
 technologies:
 - Next.js
 - React
+capability:
+  - headless
 ---
 
 Official page for the Education Non-profit Sensus Studieförbund.

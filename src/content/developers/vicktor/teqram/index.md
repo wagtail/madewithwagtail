@@ -11,6 +11,8 @@ sector:
 site_type:
   - product
   - portfolio
+capability:
+  - multilingual
 ---
 
 Supplier of vision-guided industrial robotics.

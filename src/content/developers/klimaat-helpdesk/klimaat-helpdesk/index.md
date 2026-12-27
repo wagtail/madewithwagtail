@@ -8,6 +8,8 @@ sector:
   - science and research
 site_type:
   - documentation
+capability:
+  - open source
 ---
 
 We bring together experts about the climate and the environment with questions arising from society. We aim at providing a platform that can generate scientifically sound answers to the questions the public may have on various topics. We follow a rigorous review process as in any scientific publication, but keeping an accessible language so that answers are relevant for everyone.

@@ -7,6 +7,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - collections
 ---
 
 Library collections, research support and digital scholarship resources from California College of the Arts.

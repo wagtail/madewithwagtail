@@ -9,6 +9,8 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
 ---
 
 A restaurant in Poreč, Croatia.

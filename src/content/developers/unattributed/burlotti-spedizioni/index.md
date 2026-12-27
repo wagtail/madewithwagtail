@@ -8,6 +8,9 @@ technologies:
 - React
 sector:
   - industry
+capability:
+  - headless
+  - multilingual
 ---
 
 An Italian freight and logistics company website.

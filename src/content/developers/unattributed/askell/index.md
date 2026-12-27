@@ -10,6 +10,10 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - user accounts
+  - multilingual
 ---
 
 An Icelandic platform for recurring payments and subscriptions.

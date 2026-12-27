@@ -9,6 +9,9 @@ sector:
   - education
   - arts and culture
   - technology
+capability:
+  - events
+  - multilingual
 ---
 
 Design, arts and technology programmes at Universidad Europea.

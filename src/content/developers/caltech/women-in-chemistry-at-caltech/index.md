@@ -9,6 +9,8 @@ sector:
   - education
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s Women in Chemistry group shares activities and resources for its chemistry community.

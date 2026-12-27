@@ -10,6 +10,9 @@ site_type:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
+  - multilingual
 ---
 
 The services and case studies of a digital analytics agency.

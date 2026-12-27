@@ -8,6 +8,9 @@ sector:
 technologies:
   - Nuxt
   - Vue.js
+capability:
+  - headless
+  - multilingual
 ---
 
 A network of European marketing and digital agencies.

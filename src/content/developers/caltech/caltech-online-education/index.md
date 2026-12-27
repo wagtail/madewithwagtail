@@ -9,6 +9,8 @@ site_type:
   - resource hub
 technologies:
   - Bootstrap
+capability:
+  - collections
 ---
 
 Caltech’s Online Education site introduces its online courses and learning initiatives.

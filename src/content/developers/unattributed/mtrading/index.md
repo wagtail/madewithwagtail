@@ -10,6 +10,9 @@ technologies:
 - Tailwind CSS
 sector:
   - finance
+capability:
+  - user accounts
+  - multilingual
 ---
 
 The public website of the MTrading brokerage brand.

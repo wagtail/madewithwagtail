@@ -7,6 +7,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - user accounts
 ---
 
 The orchestra’s website shares concert information, news and membership details.

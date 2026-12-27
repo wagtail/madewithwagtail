@@ -7,6 +7,8 @@ sector:
   - technology
 site_type:
   - events
+capability:
+  - donations
 ---
 
 Conference website for the Python Software Foundation’s 2023 PyCon US event.

@@ -9,6 +9,8 @@ sector:
   - non-profit
   - technology
   - science and research
+capability:
+  - multilingual
 ---
 
 An Italian nonprofit promoting women’s participation in technology and science.

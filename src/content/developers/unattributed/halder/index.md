@@ -8,6 +8,8 @@ technologies:
 - React
 sector:
   - finance
+capability:
+  - headless
 ---
 
 Information from the German private equity firm.

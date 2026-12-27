@@ -10,6 +10,8 @@ technologies:
 - Vue.js
 sector:
   - science and research
+capability:
+  - headless
 ---
 
 A platform for discovering research projects and careers in the Netherlands.

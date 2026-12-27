@@ -7,6 +7,8 @@ site_type:
   - product
 sector:
   - industry
+capability:
+  - multilingual
 ---
 
 Streetbox offers modular commercial spaces for rent or sale in Switzerland. The website presents sites and available units.

@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - user accounts
 ---
 
 The University of Udine Career Portal connects students and graduates with employers.

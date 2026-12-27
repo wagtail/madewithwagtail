@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 sector:
   - education
+capability:
+  - events
 ---
 
 The official website of Kamaroi Rudolf Steiner School, an Australian school.

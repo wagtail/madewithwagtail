@@ -10,6 +10,8 @@ sector:
   - science and research
 site_type:
   - events
+capability:
+  - user accounts
 ---
 
 Information and programme for the eleventh World Congress on Childhood and Youth in Porto.

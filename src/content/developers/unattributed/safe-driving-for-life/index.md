@@ -7,6 +7,8 @@ sector:
   - government
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 The public driving and road safety resource from DVSA and TSO.

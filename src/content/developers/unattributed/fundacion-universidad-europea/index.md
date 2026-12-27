@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - education
+capability:
+  - multilingual
 ---
 
 Initiatives and programmes from the Universidad Europea foundation.

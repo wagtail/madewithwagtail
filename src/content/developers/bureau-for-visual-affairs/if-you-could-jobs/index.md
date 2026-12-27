@@ -8,6 +8,8 @@ site_url: https://www.ifyoucouldjobs.com/
 sector:
   - arts and culture
   - professional services
+capability:
+  - user accounts
 ---
 
 If You Could Jobs lists creative-industry vacancies and lets employers post opportunities.

@@ -7,6 +7,10 @@ sector:
   - technology
 site_type:
   - blog
+capability:
+  - donations
+  - collections
+  - open source
 ---
 
 SecureDrop is an open-source whistleblower submission system that media organizations can install to securely accept documents from anonymous sources. It was originally coded by the late Aaron Swartz and is now managed by Freedom of the Press Foundation.

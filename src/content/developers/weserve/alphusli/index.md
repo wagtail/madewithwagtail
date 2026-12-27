@@ -11,6 +11,8 @@ sector:
   - food and agriculture
 site_type:
   - e-commerce
+capability:
+  - multilingual
 ---
 
 A Swiss shop selling regional food from Graubünden.

@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - healthcare
+capability:
+  - multilingual
 ---
 
 The Swiss professional association for chiropractors.

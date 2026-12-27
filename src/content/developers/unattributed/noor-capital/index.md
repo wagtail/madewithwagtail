@@ -8,6 +8,8 @@ sector:
 technologies:
   - Next.js
   - React
+capability:
+  - headless
 ---
 
 The corporate website of Noor Capital in the United Arab Emirates.

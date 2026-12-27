@@ -9,6 +9,8 @@ sector:
   - finance
 site_type:
   - events
+capability:
+  - events
 ---
 
 Events, webinars and resources for financial services professionals.

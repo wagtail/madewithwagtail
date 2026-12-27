@@ -7,6 +7,8 @@ sector:
   - retail
 site_type:
   - e-commerce
+capability:
+  - user accounts
 ---
 
 An international online shop for Japanese hobby products and model kits.

@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 sector:
   - education
+capability:
+  - collections
 ---
 
 The official website of Richard Johnson Anglican College, an Australian school.

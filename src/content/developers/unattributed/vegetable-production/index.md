@@ -10,6 +10,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - events
 ---
 
 Information and resources from the NC State Extension Vegetable Production programme.

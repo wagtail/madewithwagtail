@@ -7,6 +7,8 @@ sector:
   - finance
 site_type:
   - product
+capability:
+  - user accounts
 ---
 
 Informations sur les fonds immobiliers gérés par Allianz Immovalor et leurs publications.

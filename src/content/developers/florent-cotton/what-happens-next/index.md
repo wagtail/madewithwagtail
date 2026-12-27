@@ -8,6 +8,8 @@ sector:
 site_type:
   - portfolio
   - blog
+capability:
+  - user accounts
 ---
 
 A simple good ol' personal website.

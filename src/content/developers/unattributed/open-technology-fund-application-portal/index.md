@@ -9,6 +9,8 @@ technologies:
 - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - user accounts
 ---
 
 Application portal for Open Technology Fund programmes.

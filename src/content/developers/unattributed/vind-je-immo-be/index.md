@@ -9,6 +9,8 @@ technologies:
 - Bootstrap
 sector:
   - professional services
+capability:
+  - user accounts
 ---
 
 A Belgian service for comparing local real estate agencies.

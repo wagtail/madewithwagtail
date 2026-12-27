@@ -7,6 +7,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 The website of Caltech’s Lindhurst Laboratory of Experimental Geophysics, with research and laboratory information.

@@ -11,6 +11,8 @@ technologies:
 - Tailwind CSS
 site_type:
   - news
+capability:
+  - multilingual
 ---
 
 The Cyprus Dialogue Forum initiative uses creative and cultural exchange to bring communities into dialogue.

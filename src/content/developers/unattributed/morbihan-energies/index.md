@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - energy and environment
+capability:
+  - user accounts
 ---
 
 Informations et services du syndicat d’énergie du Morbihan.

@@ -8,6 +8,8 @@ site_url: https://meteosouthsudan.com.ss/
 sector:
   - government
   - energy and environment
+capability:
+  - content workflows
 ---
 
 Weather forecasts, alerts, and climate information for South Sudan.

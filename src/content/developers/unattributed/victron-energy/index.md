@@ -13,6 +13,8 @@ sector:
 site_type:
   - product
   - documentation
+capability:
+  - headless
 ---
 
 Product information and resources for Victron Energy’s battery-based and renewable power systems.

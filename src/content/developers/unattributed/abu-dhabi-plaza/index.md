@@ -10,6 +10,8 @@ sector:
   - professional services
 site_type:
   - resource hub
+capability:
+  - headless
 ---
 
 Visitor information for the mixed-use development in Astana, Kazakhstan.

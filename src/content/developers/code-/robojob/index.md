@@ -10,6 +10,9 @@ sector:
   - technology
 site_type:
   - product
+capability:
+  - multilingual
+  - events
 ---
 
 RoboJob builds robots that load and unload CNC machines. Its European website shows the automation systems in use and helps manufacturers choose a setup.

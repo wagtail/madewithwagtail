@@ -10,6 +10,9 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - collections
+  - multilingual
 ---
 
 The German-Polish Youth Office’s bilingual resource library provides methods and games for youth exchanges.

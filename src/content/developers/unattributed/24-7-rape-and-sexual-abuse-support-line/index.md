@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 sector:
   - non-profit
+capability:
+  - collections
 ---
 
 Information and access to the confidential support service run by Rape Crisis England & Wales.

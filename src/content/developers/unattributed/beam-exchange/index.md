@@ -7,6 +7,8 @@ sector:
   - non-profit
 site_type:
   - resource hub
+capability:
+  - user accounts
 ---
 
 A knowledge platform for practitioners using market systems approaches to reduce poverty.

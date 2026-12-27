@@ -6,6 +6,8 @@ site_url: https://unit.cloud/
 sector:
   - technology
   - professional services
+capability:
+  - user accounts
 ---
 
 unit.cloud provides IT infrastructure, workplace services, and software engineering for businesses.

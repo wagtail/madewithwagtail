@@ -7,6 +7,8 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - multisite
 ---
 
 Caltech’s cryogenic electron microscopy facility and its instruments and services.

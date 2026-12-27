@@ -9,6 +9,8 @@ technologies:
   - Bootstrap
 sector:
   - technology
+capability:
+  - events
 ---
 
 Wagtail Space is an event consisting of a sprint and talks, all related to Wagtail. It takes places on 14-16 March 2018 in Arnhem, The Netherlands.

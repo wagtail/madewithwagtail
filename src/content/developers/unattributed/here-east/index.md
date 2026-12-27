@@ -7,6 +7,8 @@ technologies:
 - Tailwind CSS
 sector:
   - technology
+capability:
+  - events
 ---
 
 The innovation and technology campus in London’s Queen Elizabeth Olympic Park.

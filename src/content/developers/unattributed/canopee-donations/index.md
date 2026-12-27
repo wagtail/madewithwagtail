@@ -8,6 +8,8 @@ technologies:
 - Vue.js
 sector:
   - non-profit
+capability:
+  - donations
 ---
 
 The fundraising site for the forest protection organisation Canopée.

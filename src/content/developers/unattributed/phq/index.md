@@ -10,6 +10,8 @@ technologies:
 - React
 sector:
   - professional services
+capability:
+  - headless
 ---
 
 A creative and digital agency in Auckland.

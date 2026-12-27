@@ -10,6 +10,8 @@ technologies:
   - Vue.js
 sector:
   - professional services
+capability:
+  - multilingual
 ---
 
 A digital agency for web and app development. We help you to create integrated processes and inspire your customers with individual, digital solutions.

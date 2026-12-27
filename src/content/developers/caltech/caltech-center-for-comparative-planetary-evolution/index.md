@@ -7,6 +7,9 @@ sector:
   - science and research
 technologies:
   - Bootstrap
+capability:
+  - events
+  - multisite
 ---
 
 The Caltech research centre’s site covers planetary evolution, research programmes and academic events.

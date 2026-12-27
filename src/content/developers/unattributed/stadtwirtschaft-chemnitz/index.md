@@ -11,6 +11,9 @@ technologies:
   - Tailwind CSS
 sector:
   - arts and culture
+capability:
+  - user accounts
+  - events
 ---
 
 A cultural and community venue in the Sonnenberg district of Chemnitz.

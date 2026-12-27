@@ -10,6 +10,8 @@ sector:
   - arts and culture
 site_type:
   - events
+capability:
+  - multilingual
 ---
 
 A contemporary art festival in Saxony, Germany.

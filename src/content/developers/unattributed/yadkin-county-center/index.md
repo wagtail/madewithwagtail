@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - events
+capability:
+  - multisite
 ---
 
 Local programmes, services and events from NC State Extension in Yadkin County.

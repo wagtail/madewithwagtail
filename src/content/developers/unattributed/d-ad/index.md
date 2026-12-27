@@ -10,6 +10,8 @@ technologies:
   - Tailwind CSS
 sector:
   - arts and culture
+capability:
+  - user accounts
 ---
 
 The website of D&AD, a creative industry organisation that runs awards and education programmes.

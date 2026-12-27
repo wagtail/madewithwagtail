@@ -11,6 +11,9 @@ technologies:
 site_type:
   - events
   - resource hub
+capability:
+  - user accounts
+  - events
 ---
 
 Jugend präsentiert helps students develop presentation skills through school resources, teacher training and a nationwide competition in Germany.

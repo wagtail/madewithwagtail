@@ -7,6 +7,8 @@ technologies:
   - Alpine.js
 sector:
   - sport and leisure
+capability:
+  - events
 ---
 
 The "Turngemeinde in Berlin 1848 e.V." is a modern sports club with a long tradition: the "TiB" was founded on April 16th 1848 and is therefore the oldest sports club in Berlin-Brandenburg – and with over 6.000 members one of the largest as well.

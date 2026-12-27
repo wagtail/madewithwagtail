@@ -7,6 +7,8 @@ sector:
   - professional services
 site_type:
   - portfolio
+capability:
+  - events
 ---
 
 The Indian website of the KIT Global marketing agency.

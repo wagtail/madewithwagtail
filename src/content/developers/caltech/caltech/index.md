@@ -8,6 +8,10 @@ technologies:
 sector:
   - education
   - science and research
+capability:
+  - events
+  - collections
+  - multisite
 ---
 
 Research, education and campus news from the California Institute of Technology.

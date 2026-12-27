@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 sector:
   - healthcare
+capability:
+  - donations
 ---
 
 A UK charity supporting people affected by leukaemia.

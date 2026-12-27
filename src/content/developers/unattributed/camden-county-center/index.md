@@ -9,6 +9,8 @@ sector:
   - education
 site_type:
   - resource hub
+capability:
+  - multisite
 ---
 
 The Camden County Center of North Carolina Cooperative Extension publishes local programmes, events, and advice.
