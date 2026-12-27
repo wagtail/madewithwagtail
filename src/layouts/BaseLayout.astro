@@ -222,7 +222,14 @@ const developersCurrent =
     <main id="main"><slot /></main>
     <footer>
       <nav class="content-width" aria-label="Footer">
-        <strong>Made with Wagtail</strong>
+        <div class="footer-about">
+          <strong>Made with Wagtail</strong>
+          <p>
+            {'Copyright and related rights waived via '}
+            <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0</a>
+            {' for our original showcase content.'}
+          </p>
+        </div>
         <div>
           <h2>Explore the showcase</h2>
           <ul>
@@ -238,7 +245,6 @@ const developersCurrent =
             <li><a href="https://wagtail.org/">Get Wagtail</a></li>
             <li><a href="https://docs.wagtail.org/en/stable/">Developer docs</a></li>
             <li><a href="https://guide.wagtail.org/en/">User guide</a></li>
-            <li><a href="https://wagtail.org/packages/">Packages</a></li>
             <li><a href="https://wagtail.org/showcase/">Wagtail showcase</a></li>
           </ul>
         </div>

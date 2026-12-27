@@ -245,9 +245,14 @@ footer .content-width {
   gap: $l $m;
 }
 
-footer strong {
+.footer-about strong {
   font-size: $large;
   line-height: 1.2;
+}
+
+.footer-about p {
+  margin-top: $xs;
+  font-size: $small;
 }
 
 footer h2 {
@@ -266,6 +271,12 @@ footer ul {
 footer a {
   display: inline-block;
   padding-block: $tight;
+}
+
+.footer-about a {
+  display: inline;
+  padding: $zero;
+  text-decoration: underline;
 }
 
 footer a:focus-visible {
@@ -861,7 +872,7 @@ dd {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  footer strong {
+  .footer-about {
     grid-column: 1 / -1;
   }
 
