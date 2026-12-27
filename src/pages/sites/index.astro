@@ -22,12 +22,12 @@ const sections = (Object.keys(headings) as FacetKey[])
 ---
 
 <BaseLayout
-  title="Browse sites"
+  title="Collections"
   description={`Browse ${allSites.length} Wagtail sites by sector, site type, technology or capability.`}
 >
   <div class="content-width">
     <div class="banner">
-      <h1>Browse sites</h1>
+      <h1>Collections</h1>
       <a href={withBase('/page/1/')}>View all {allSites.length} sites</a>
     </div>
     {sections.map(({ facet, values }) => (

@@ -46,7 +46,19 @@ const effectiveOgImage = ogImage ?? defaultOgImage;
 const ogImageUrl = absoluteUrl(effectiveOgImage.src);
 const canonicalUrl = absoluteUrl(canonical ?? Astro.url.pathname);
 
-const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const currentPath = `${Astro.url.pathname.replace(/\/$/, '')}/`;
+const collectionsPath = withBase('/sites/');
+const developersPath = withBase('/developers/');
+const searchPath = withBase('/search/');
+const submitPath = withBase('/submit-your-site/');
+const collectionsCurrent =
+  currentPath === collectionsPath ? 'page' : Astro.params.archive ? 'location' : undefined;
+const developersCurrent =
+  currentPath === developersPath
+    ? 'page'
+    : currentPath.startsWith(developersPath)
+      ? 'location'
+      : undefined;
 ---
 
 <!DOCTYPE html>
@@ -163,17 +175,17 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
     <a class="skip" href="#main">Skip to content</a>
     <header class="masthead">
       <div class="content-width">
-        <a class="brand" href="/"
+        <a class="brand" href={withBase('/')}
           >Made with<img src="/wagtail-logotype.svg" width="137" height="57" alt="Wagtail"></a
         >
         <nav aria-label="Main">
+          <a href={collectionsPath} aria-current={collectionsCurrent}>Collections</a>
+          <a href={developersPath} aria-current={developersCurrent}>Developers</a>
           <a
-            class="directory"
-            href="/developers/"
-            aria-current={currentPath==='/developers'?'page':undefined}
-            >Developers</a
+            class="search-link"
+            href={searchPath}
+            aria-current={currentPath === searchPath ? 'page' : undefined}
           >
-          <a class="search-link" href="/search/">
             <svg
               width="21"
               height="21"
@@ -188,7 +200,10 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
             </svg>
             <span>Search</span>
           </a>
-          <a class="btn" href="/submit-your-site/"
+          <a
+            class="btn"
+            href={submitPath}
+            aria-current={currentPath === submitPath ? 'page' : undefined}
             >Submit a site
             <svg
               width="17"
@@ -206,14 +221,36 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
     </header>
     <main id="main"><slot /></main>
     <footer>
-      <div class="content-width">
+      <nav class="content-width" aria-label="Footer">
         <strong>Made with Wagtail</strong>
-        <a href="/">Featured</a>
-        <a href="/page/1/">All sites</a>
-        <a href="/sites/">Collections</a>
-        <a href="/developers/">Developers</a>
-        <a href="https://wagtail.org/">Get Wagtail ↗</a>
-      </div>
+        <div>
+          <h2>Explore the showcase</h2>
+          <ul>
+            <li><a href={withBase('/')}>Featured</a></li>
+            <li><a href={withBase('/page/1/')}>All sites</a></li>
+            <li><a href={collectionsPath}>Collections</a></li>
+            <li><a href={developersPath}>Developers</a></li>
+            <li><a href={submitPath}>Submit a site</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Build with Wagtail</h2>
+          <ul>
+            <li><a href="https://wagtail.org/">Get Wagtail</a></li>
+            <li><a href="https://docs.wagtail.org/en/stable/">Developer docs</a></li>
+            <li><a href="https://guide.wagtail.org/en/">User guide</a></li>
+            <li><a href="https://wagtail.org/packages/">Packages</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Community</h2>
+          <ul>
+            <li><a href="https://wagtail.org/get-help/">Get help</a></li>
+            <li><a href="https://wagtail.org/events/">Wagtail events</a></li>
+            <li><a href="https://github.com/wagtail/madewithwagtail">Showcase on GitHub</a></li>
+          </ul>
+        </div>
+      </nav>
     </footer>
   </body>
 </html>
