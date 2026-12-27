@@ -148,7 +148,6 @@ nav,
 .filters,
 summary,
 .options a,
-.pager,
 .breadcrumb,
 .breadcrumb li,
 .pagination,
@@ -162,8 +161,7 @@ summary,
 
 .masthead .content-width,
 .toolbar nav,
-.pagination,
-.pager {
+.pagination {
   flex-wrap: wrap;
 }
 
@@ -663,8 +661,7 @@ dd {
   font-variant-numeric: tabular-nums;
 }
 
-.pagination,
-.pager {
+.pagination {
   justify-content: center;
   margin-block: $xl;
 }

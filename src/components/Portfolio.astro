@@ -1,5 +1,5 @@
 ---
-import { latestFirst, PAGE_SIZE, type Site } from '../showcase';
+import { latestFirst, type Site } from '../showcase';
 import SiteCard from './SiteCard.astro';
 
 interface Props {
@@ -9,34 +9,11 @@ const sites = Astro.props.sites.toSorted(latestFirst);
 ---
 
 <div class="portfolio">
-  {Array.from({length:Math.ceil(sites.length/PAGE_SIZE)},(_,i)=>
+  {sites.length > 0 && (
     <ul class="site-listing">
-      {sites.slice(i*PAGE_SIZE,(i+1)*PAGE_SIZE).map(site=><li><SiteCard site={site}/></li>)}
-    </ul>)}
-  {sites.length>PAGE_SIZE && <div class="pager" hidden><button type="button" class="btn">Previous</button><span aria-live="polite"></span><button type="button" class="btn">Next</button></div>}
+      {sites.map((site) => (
+        <li><SiteCard site={site} /></li>
+      ))}
+    </ul>
+  )}
 </div>
-<script>
-const pager = document.querySelector<HTMLElement>('.pager');
-if (pager) {
-  const pages = document.querySelectorAll<HTMLElement>('.portfolio .site-listing');
-  const [prev, next] = pager.querySelectorAll('button');
-  const label = pager.querySelector('span') as HTMLElement;
-  function show(index: number, moveFocus = false) {
-    pages.forEach((page, i) => {
-      page.hidden = i !== index;
-    });
-    prev.disabled = index === 0;
-    next.disabled = index === pages.length - 1;
-    label.textContent = `Page ${index + 1} of ${pages.length}`;
-    prev.onclick = () => show(index - 1, true);
-    next.onclick = () => show(index + 1, true);
-    if (moveFocus) {
-      const first = pages[index].querySelector('a');
-      first?.focus({ preventScroll: true });
-      first?.scrollIntoView();
-    }
-  }
-  show(0);
-  pager.hidden = false;
-}
-</script>
