@@ -6508,6 +6508,11 @@ sites:
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
+  jisc/jisc:
+    origin: https://www.jisc.ac.uk
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   jisc/jisc-digital-capability:
     origin: https://digitalcapability.jisc.ac.uk
     cruxRank: 10000000
@@ -11846,6 +11851,12 @@ sites:
       checkedAt: 2026-12-23T01:48:41.824Z
       reason: Possible interstitial or error page
   san-francisco-digital-services/san-francisco-digital-services:
+    origin: https://www.sf.gov
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
+    lighthouse: null
+  san-francisco-digital-services/sf-gov:
     origin: https://www.sf.gov
     cruxRank: 500000
     cruxRankSource: current
