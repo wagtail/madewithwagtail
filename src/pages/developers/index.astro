@@ -8,7 +8,6 @@ import { collectionPageNode } from '../../schema.ts';
 
 const developers = await developersBySiteCount();
 const topLimit = 30;
-const cardLimit = 100;
 const topDevelopers = developers
   .flatMap((dev) => {
     const logo = lookupImage(dev.id, '.max-120x120.webp');
@@ -17,9 +16,6 @@ const topDevelopers = developers
   .slice(0, topLimit);
 const topIds = new Set(topDevelopers.map((dev) => dev.id));
 const otherDevelopers = developers.filter((dev) => !topIds.has(dev.id));
-const compactCardLimit = cardLimit - topDevelopers.length;
-const moreDevelopers = otherDevelopers.slice(0, compactCardLimit);
-const remainingDevelopers = otherDevelopers.slice(compactCardLimit);
 const description = 'Browse profiles of agencies and developers listed on Made with Wagtail.';
 
 const jsonLd = [
@@ -58,28 +54,17 @@ const jsonLd = [
       </section>
     )}
 
-    {moreDevelopers.length > 0 && (
+    {otherDevelopers.length > 0 && (
       <section class="developers__section" id="more-developers" aria-label="More developers">
         <!-- biome-ignore lint/a11y/noRedundantRoles: Safari needs the role when list markers are removed. -->
         <ul class="developers__grid" role="list">
-          {moreDevelopers.map((dev) => (
+          {otherDevelopers.map((dev) => (
             <DeveloperCard
               id={dev.id}
               title={dev.data.title}
               url={withBase(`/developers/${dev.id}/`)}
               location={dev.data.location}
             />
-          ))}
-        </ul>
-      </section>
-    )}
-
-    {remainingDevelopers.length > 0 && (
-      <section class="developers__section" id="developer-index" aria-label="Developer index">
-        <!-- biome-ignore lint/a11y/noRedundantRoles: Safari needs the role when list markers are removed. -->
-        <ul class="developers__grid developers__grid--links" role="list">
-          {remainingDevelopers.map((dev) => (
-            <li><a href={withBase(`/developers/${dev.id}/`)}>{dev.data.title}</a></li>
           ))}
         </ul>
       </section>

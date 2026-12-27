@@ -683,17 +683,6 @@ dd {
   gap: $compact;
 }
 
-.developers__grid--links {
-  gap: $zero $xs;
-}
-
-.developers__grid--links a {
-  display: block;
-  padding: $tight $xs;
-  border-radius: $tight;
-  font-size: $small;
-}
-
 .developer-card {
   display: flex;
   align-items: center;
