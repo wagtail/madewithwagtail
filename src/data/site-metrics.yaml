@@ -9617,24 +9617,6 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T01:59:04.089Z
       url: https://www.truehome.com.mx
-  twilio-developer-education-team/twilio-documentation:
-    origin: https://www.twilio.com
-    cruxRank: 50000
-    cruxRankSource: current
-    lighthouse:
-      accessibility: 87
-      performance: 44
-      seo: 100
-      bestPractices: 50
-      lcp: 12007
-      cls: 0.031
-      tbt: 1772
-      transferSize: 2356814
-      strategy: mobile
-      version: 13.9.1
-      chrome: "159"
-      checkedAt: 2026-12-23T01:59:06.480Z
-      url: https://www.twilio.com/docs/
   uc-berkeley/reunion-and-parents-weekend-at-homecoming:
     origin: https://homecoming.berkeley.edu
     cruxRank: 50000000
