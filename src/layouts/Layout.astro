@@ -7,8 +7,9 @@ import { withBase } from '../helpers.ts';
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width">
-    <link rel="icon" href={withBase('/favicon.ico')}>
-    <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')}>
+    <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href={withBase('/favicon.ico')}>
+    <link rel="icon" type="image/svg+xml" sizes="any" href={withBase('/favicon.svg')}>
+    <link rel="apple-touch-icon" sizes="180x180" href={withBase('/apple-touch-icon.png')}>
     <meta name="generator" content={Astro.generator}>
     <title>Astro Basics</title>
   </head>

@@ -102,8 +102,9 @@ const developersCurrent =
       })}
     />
 
-    <link rel="icon" type="image/x-icon" href={withBase('/favicon.ico')}>
-    <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')}>
+    <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href={withBase('/favicon.ico')}>
+    <link rel="icon" type="image/svg+xml" sizes="any" href={withBase('/favicon.svg')}>
+    <link rel="apple-touch-icon" sizes="180x180" href={withBase('/apple-touch-icon.png')}>
     <script>
     document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
     </script>
