@@ -73,3 +73,14 @@ test('dashboard is a persistent fallback for exact origins, even after CrUX chan
   assert.throws(() => dashboardRanks(csv.replace('Total,2', 'Total,3')), /Incomplete/);
   assert.throws(() => dashboardRanks(csv.replace('500000,', 'invalid,')), /Invalid/);
 });
+
+test('GAAD exports use page and rank, ignoring summary rows and Lighthouse scores', () => {
+  const csv = [
+    'page,rank,accessibility_score,performance_score',
+    'MEDIAN,,0.85,0.67',
+    ',,,',
+    'https://example.org/,5000000,1,0.75',
+  ].join('\r\n');
+  assert.deepEqual(dashboardRanks(csv), new Map([['https://example.org', 5000000]]));
+  assert.throws(() => dashboardRanks(csv.replace('5000000', 'invalid')), /Invalid/);
+});

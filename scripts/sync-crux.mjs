@@ -63,12 +63,14 @@ export function ranksFor(csv, origins, expectedRows = 1_000_000) {
 // columns, which include quoted numbers with thousands separators.
 export function dashboardRanks(csv) {
   const [header, ...rows] = csv.replace(/^\uFEFF/, '').split(/\r?\n/);
-  if (!header.startsWith(',origin,rank,')) throw new Error('Unexpected dashboard columns');
+  const gaad = header.startsWith('page,rank,');
+  if (!gaad && !header.startsWith(',origin,rank,')) throw new Error('Unexpected dashboard columns');
   const ranks = new Map();
   let expected;
   for (const row of rows) {
-    const [url, host, value] = row.split(',', 3);
-    if (url === 'Total') expected = Number(host);
+    const [url, second, third] = row.split(',', 3);
+    if (!gaad && url === 'Total') expected = Number(second);
+    const value = gaad ? second : third;
     if (!value) continue;
     const origin = originFor(url);
     const rank = Number(value);

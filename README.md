@@ -35,19 +35,20 @@ match. Different schemes, subdomains and non-default ports count separately.
 
 Both snapshots contain CrUX ranks. The newer top-million list takes precedence.
 When it has no match, `cruxRank` falls back to the older, broader CrUX snapshot
-in the 2025 Wagtail carbon footprint dashboard. `cruxRankSource` identifies
+in the April 2026 Wagtail GAAD Lighthouse export. `cruxRankSource` identifies
 the snapshot used. For overlapping origins, `olderCruxRank` keeps the fallback
 available if a site drops out of the top million on a later sync.
-To refresh them or match newly added sites, supply the original dashboard export
+To refresh them or match newly added sites, supply the GAAD CSV
 alongside the usual CrUX sync, for example:
 
 ```sh
-pnpm run sync:crux local/current.csv.gz --dashboard "/path/to/dashboard.csv"
+pnpm run sync:crux local/current.csv.gz --dashboard "/path/to/gaad.csv"
 ```
 
-Omit the CrUX filename to download the latest list. Only the dashboard's URL
-and rank columns are imported. Sync removes deleted listings and clears stale
-CrUX buckets while preserving other metrics for unchanged origins.
+Omit the CrUX filename to download the latest list. Only the URL and rank
+columns are imported. The older carbon footprint dashboard format also works.
+Sync removes deleted listings and clears stale CrUX buckets while preserving
+other metrics for unchanged origins.
 
 ## Refreshing Lighthouse scores
 
