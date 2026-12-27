@@ -1,5 +1,7 @@
 ---
 title: Institut Laue-Langevin
+site_type:
+  - resource hub
 first_published_at: '2026-10-09T09:20:08.992042+00:00'
 latest_revision_created_at: '2026-10-09T09:20:08.992042+00:00'
 site_url: https://www.ill.eu/

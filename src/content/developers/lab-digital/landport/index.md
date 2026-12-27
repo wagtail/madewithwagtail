@@ -1,5 +1,7 @@
 ---
 title: Landport
+site_type:
+  - product
 first_published_at: '2019-01-25T13:02:48.274220+00:00'
 latest_revision_created_at: '2019-01-25T13:02:48.274220+00:00'
 site_url: https://www.landportbv.com/nl/

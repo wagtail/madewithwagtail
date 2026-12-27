@@ -1,5 +1,7 @@
 ---
 title: Mellott Manufacturing, Inc.
+site_type:
+  - product
 first_published_at: '2022-01-11T04:10:34.136597+13:00'
 latest_revision_created_at: '2022-01-11T04:42:46.011880+13:00'
 site_url: https://mellottmfg.com

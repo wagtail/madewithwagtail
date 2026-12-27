@@ -1,5 +1,7 @@
 ---
 title: Gazelle Nº1
+site_type:
+  - product
 first_published_at: '2017-02-23T04:37:45.647819+13:00'
 latest_revision_created_at: '2017-07-21T12:21:50.397732+12:00'
 site_url: https://www.gazellebikes.com/

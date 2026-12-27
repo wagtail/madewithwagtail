@@ -1,5 +1,7 @@
 ---
 title: M+
+site_type:
+  - resource hub
 first_published_at: '2022-01-05T22:13:54.546504+13:00'
 latest_revision_created_at: '2022-01-05T22:57:45.760739+13:00'
 site_url: https://www.mplus.org.hk/en/

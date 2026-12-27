@@ -1,5 +1,7 @@
 ---
 title: Viktor & Rolf
+site_type:
+  - portfolio
 first_published_at: '2018-01-31T13:20:27.842676+13:00'
 latest_revision_created_at: '2018-01-31T13:20:27.796550+13:00'
 site_url: https://www.viktor-rolf.com/

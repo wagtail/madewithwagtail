@@ -1,5 +1,7 @@
 ---
 title: I.C. Da Vinci Ungaretti Fermo
+site_type:
+  - resource hub
 first_published_at: '2026-12-26T01:57:18.487783+00:00'
 latest_revision_created_at: '2026-12-26T01:57:18.487783+00:00'
 site_url: https://comprensivoleonardo.edu.it/

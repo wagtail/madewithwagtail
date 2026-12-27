@@ -1,5 +1,7 @@
 ---
 title: Digital Guide Kunstmuseum Winterthur
+site_type:
+  - resource hub
 first_published_at: '2025-07-11T12:38:57.134318+00:00'
 latest_revision_created_at: '2025-07-11T12:38:57.134318+00:00'
 site_url: https://digital.kmw.ch/en/

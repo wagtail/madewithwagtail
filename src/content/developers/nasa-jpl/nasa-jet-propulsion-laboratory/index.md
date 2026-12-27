@@ -1,5 +1,7 @@
 ---
 title: NASA Jet Propulsion Laboratory
+site_type:
+  - resource hub
 first_published_at: '2021-12-19T00:00:34.496187+13:00'
 latest_revision_created_at: '2021-12-20T10:04:13.206472+13:00'
 site_url: https://www.jpl.nasa.gov/

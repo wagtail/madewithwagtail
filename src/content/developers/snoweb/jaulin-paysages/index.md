@@ -1,5 +1,7 @@
 ---
 title: Jaulin Paysages
+site_type:
+  - portfolio
 first_published_at: '2022-01-11T22:33:28.355090+13:00'
 latest_revision_created_at: '2022-01-11T23:08:11.882487+13:00'
 site_url: https://www.jaulin-paysages.com/

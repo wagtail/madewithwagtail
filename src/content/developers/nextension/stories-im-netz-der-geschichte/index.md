@@ -1,5 +1,7 @@
 ---
 title: Stories - im Netz der Geschichte
+site_type:
+  - resource hub
 first_published_at: '2025-07-11T12:45:41.551611+00:00'
 latest_revision_created_at: '2025-07-11T12:45:41.551611+00:00'
 site_url: https://stories.nationalmuseum.ch/

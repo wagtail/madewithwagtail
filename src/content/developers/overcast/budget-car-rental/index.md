@@ -1,5 +1,7 @@
 ---
 title: Budget Car Rental
+site_type:
+  - e-commerce
 first_published_at: '2022-01-18T20:16:37.330123+13:00'
 latest_revision_created_at: '2024-08-07T00:22:17.193721+12:00'
 site_url: https://www.budget.is/en/

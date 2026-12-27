@@ -1,5 +1,7 @@
 ---
 title: Vivare
+site_type:
+  - portfolio
 first_published_at: '2018-07-13T23:10:49.165713+12:00'
 latest_revision_created_at: '2018-07-13T23:10:49.093999+12:00'
 site_url: https://www.vivare.nl/

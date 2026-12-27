@@ -1,5 +1,7 @@
 ---
 title: ADEC Engineering
+site_type:
+  - portfolio
 first_published_at: '2026-09-24T12:15:41.056138+00:00'
 latest_revision_created_at: '2026-09-24T12:15:41.056138+00:00'
 site_url: https://www.adecsl.com/en/

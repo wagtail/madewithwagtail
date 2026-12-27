@@ -1,5 +1,7 @@
 ---
 title: BuchBasel
+site_type:
+  - events
 first_published_at: '2026-11-10T11:51:59.800678+00:00'
 latest_revision_created_at: '2026-11-10T11:51:59.800678+00:00'
 site_url: https://www.buchbasel.ch/de/

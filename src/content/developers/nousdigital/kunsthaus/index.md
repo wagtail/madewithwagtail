@@ -1,5 +1,7 @@
 ---
 title: Kunsthaus
+site_type:
+  - events
 first_published_at: '2019-06-12T09:05:12.686261+00:00'
 latest_revision_created_at: '2019-06-12T09:05:12.686261+00:00'
 site_url: https://www.kunsthauswien.com/en/

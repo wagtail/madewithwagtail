@@ -1,5 +1,7 @@
 ---
 title: Rosa Parks Scholarship Foundation
+site_type:
+  - resource hub
 first_published_at: '2025-03-31T22:04:48.654404+00:00'
 latest_revision_created_at: '2025-03-31T22:04:48.654404+00:00'
 site_url: https://rosaparksscholarship.org/

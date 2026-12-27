@@ -1,5 +1,7 @@
 ---
 title: Acumen
+site_type:
+  - portfolio
 first_published_at: '2021-05-10T01:52:23.345975+00:00'
 latest_revision_created_at: '2021-05-10T01:52:23.345975+00:00'
 site_url: https://acumennz.com/

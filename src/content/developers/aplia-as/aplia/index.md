@@ -1,5 +1,7 @@
 ---
 title: Aplia
+site_type:
+  - portfolio
 first_published_at: '2022-07-06T07:47:38.293552+00:00'
 latest_revision_created_at: '2022-07-06T07:47:38.293552+00:00'
 site_url: https://www.aplia.no/

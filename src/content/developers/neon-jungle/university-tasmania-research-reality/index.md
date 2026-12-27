@@ -1,5 +1,7 @@
 ---
 title: University of Tasmania - Research to Reality
+site_type:
+  - portfolio
 first_published_at: '2016-02-17T21:05:09.341229+13:00'
 latest_revision_created_at: '2016-02-17T21:05:57.809804+13:00'
 site_url: https://www.utas.edu.au/news/research

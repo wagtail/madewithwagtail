@@ -1,5 +1,7 @@
 ---
 title: Mercersburg Area Community Chorus
+site_type:
+  - events
 first_published_at: '2022-01-11T04:41:46.776881+13:00'
 latest_revision_created_at: '2025-09-10T05:15:59.224022+12:00'
 site_url: https://mercersburgchorus.org

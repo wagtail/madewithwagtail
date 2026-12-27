@@ -1,5 +1,7 @@
 ---
 title: National Literacy Trust
+site_type:
+  - resource hub
 first_published_at: '2019-09-23T11:24:26.597996+12:00'
 latest_revision_created_at: '2019-09-23T11:24:26.558465+12:00'
 site_url: https://literacytrust.org.uk

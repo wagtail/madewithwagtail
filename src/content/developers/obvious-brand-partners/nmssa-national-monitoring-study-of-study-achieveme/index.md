@@ -1,5 +1,7 @@
 ---
 title: NMSSA - National Monitoring Study of Study Achievement
+site_type:
+  - reports
 first_published_at: '2022-06-28T02:29:34.819672+00:00'
 latest_revision_created_at: '2022-06-28T02:29:34.819672+00:00'
 site_url: https://curriculuminsights.otago.ac.nz/

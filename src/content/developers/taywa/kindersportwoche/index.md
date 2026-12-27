@@ -1,5 +1,7 @@
 ---
 title: KinderSportWoche
+site_type:
+  - events
 first_published_at: '2026-11-10T19:46:05.311299+00:00'
 latest_revision_created_at: '2026-11-10T19:46:05.311299+00:00'
 site_url: https://www.kindersportwoche.ch

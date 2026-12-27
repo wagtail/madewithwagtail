@@ -1,5 +1,7 @@
 ---
 title: Axess Sexual Health
+site_type:
+  - resource hub
 first_published_at: '2026-12-26T04:45:11.581165+00:00'
 latest_revision_created_at: '2026-12-26T04:45:11.581165+00:00'
 site_url: https://www.axess.clinic/

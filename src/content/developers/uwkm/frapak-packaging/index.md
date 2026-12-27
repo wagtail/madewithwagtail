@@ -1,5 +1,7 @@
 ---
 title: Frapak Packaging
+site_type:
+  - product
 first_published_at: '2018-05-28T16:14:59.291285+12:00'
 latest_revision_created_at: '2018-05-28T16:14:59.251542+12:00'
 site_url: https://www.frapak.com/en/

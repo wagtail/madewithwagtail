@@ -1,5 +1,7 @@
 ---
 title: Wellington International Airport
+site_type:
+  - resource hub
 first_published_at: '2017-05-18T03:00:58.299809+12:00'
 latest_revision_created_at: '2018-02-27T10:51:39.605149+13:00'
 site_url: https://www.wellingtonairport.co.nz/

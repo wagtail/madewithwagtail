@@ -1,5 +1,7 @@
 ---
 title: Springload
+site_type:
+  - portfolio
 first_published_at: '2018-07-03T15:50:48.034124+12:00'
 latest_revision_created_at: '2018-07-03T15:59:40.297722+12:00'
 site_url: https://www.springload.co.nz/

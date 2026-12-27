@@ -1,5 +1,7 @@
 ---
 title: In Scop We Work
+site_type:
+  - resource hub
 first_published_at: '2026-09-22T22:35:33.806985+00:00'
 latest_revision_created_at: '2026-09-22T22:35:33.806985+00:00'
 site_url: https://inscopwe.work/

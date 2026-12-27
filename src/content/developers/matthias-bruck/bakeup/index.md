@@ -1,5 +1,7 @@
 ---
 title: Bakeup
+site_type:
+  - product
 first_published_at: '2026-09-14T09:51:18.324122+00:00'
 latest_revision_created_at: '2026-09-14T09:51:18.324122+00:00'
 site_url: https://bakeup.org/

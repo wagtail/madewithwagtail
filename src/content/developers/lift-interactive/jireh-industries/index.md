@@ -1,5 +1,7 @@
 ---
 title: JIREH Industries
+site_type:
+  - product
 first_published_at: '2018-01-16T11:25:42.547546+13:00'
 latest_revision_created_at: '2018-01-16T11:25:42.504620+13:00'
 site_url: https://www.jireh.com/

@@ -1,5 +1,7 @@
 ---
 title: culturalpromotion.ch
+site_type:
+  - resource hub
 first_published_at: '2026-11-10T19:40:22.698079+00:00'
 latest_revision_created_at: '2026-11-10T19:40:22.698079+00:00'
 site_url: https://www.culturalpromotion.ch/en/

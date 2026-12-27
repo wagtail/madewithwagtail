@@ -1,5 +1,7 @@
 ---
 title: Evangelische Kirche Frankfurt und Offenbach
+site_type:
+  - news
 first_published_at: '2021-10-12T09:31:06.492374+00:00'
 latest_revision_created_at: '2021-10-12T09:31:06.492374+00:00'
 site_url: https://www.efo-magazin.de/magazin/

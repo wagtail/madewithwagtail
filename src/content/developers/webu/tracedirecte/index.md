@@ -1,5 +1,7 @@
 ---
 title: Tracedirecte
+site_type:
+  - blog
 first_published_at: '2025-07-03T10:08:24.909531+00:00'
 latest_revision_created_at: '2025-07-03T10:08:24.909531+00:00'
 site_url: https://www.tracedirecte.com

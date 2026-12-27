@@ -1,5 +1,7 @@
 ---
 title: IGAD Climate Prediction and Applications Centre
+site_type:
+  - resource hub
 first_published_at: '2022-05-30T08:17:31.474453+00:00'
 latest_revision_created_at: '2022-05-30T08:17:31.474453+00:00'
 site_url: https://www.icpac.net/

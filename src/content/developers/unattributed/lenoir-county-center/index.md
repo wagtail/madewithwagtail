@@ -1,5 +1,7 @@
 ---
 title: Lenoir County Center
+site_type:
+  - resource hub
 first_published_at: '2026-12-25T01:02:43.383137+00:00'
 latest_revision_created_at: '2026-12-25T01:02:43.383137+00:00'
 site_url: https://lenoir.ces.ncsu.edu/

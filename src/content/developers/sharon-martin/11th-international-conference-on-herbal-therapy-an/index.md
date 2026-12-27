@@ -1,5 +1,7 @@
 ---
 title: 11th International Conference on Herbal therapy and Acupuncture
+site_type:
+  - events
 first_published_at: '2019-07-04T04:26:00.018607+00:00'
 latest_revision_created_at: '2019-07-04T04:26:00.018607+00:00'
 site_url: https://herbaltherapy.naturalproductsconference.com/

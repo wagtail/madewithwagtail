@@ -1,5 +1,7 @@
 ---
 title: Kidney Care UK
+site_type:
+  - resource hub
 first_published_at: '2026-07-14T09:43:42.478832+00:00'
 latest_revision_created_at: '2026-07-14T09:43:42.478832+00:00'
 site_url: https://kidneycareuk.org

@@ -1,5 +1,7 @@
 ---
 title: BATS Theatre
+site_type:
+  - events
 first_published_at: '2022-06-28T02:18:58.668537+00:00'
 latest_revision_created_at: '2022-06-28T02:18:58.668537+00:00'
 site_url: https://bats.co.nz/

@@ -1,5 +1,7 @@
 ---
 title: People's Archive of Rural India
+site_type:
+  - resource hub
 first_published_at: '2017-11-21T19:06:51.707071+13:00'
 latest_revision_created_at: '2017-11-21T19:08:20.170343+13:00'
 site_url: https://ruralindiaonline.org/
