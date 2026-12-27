@@ -8,6 +8,8 @@ technologies:
 site_type:
   - blog
   - news
+sector:
+  - professional services
 ---
 
 Belgian Human Ressource company website built by KERN IT

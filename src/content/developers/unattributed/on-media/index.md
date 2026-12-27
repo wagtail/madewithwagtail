@@ -6,6 +6,8 @@ site_url: https://on-media.ru/
 technologies:
   - Next.js
   - React
+sector:
+  - arts and culture
 ---
 
 A media company’s public website.

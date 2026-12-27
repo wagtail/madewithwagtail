@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 site_type:
   - news
+sector:
+  - arts and culture
 ---
 
 A ballet and contemporary dance magazine.

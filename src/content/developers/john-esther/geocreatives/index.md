@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 capability:
   - maps
+sector:
+  - professional services
 ---
 
 Geocreatives is a consultancy and blogging site dealing with Geospatial Intelligence, Data Science, Data Engineering, Data Analysis, GIS, Remote Sensing, Web Development, Artificial Intelligence, Google Cloud Engineering and Machine Learning.

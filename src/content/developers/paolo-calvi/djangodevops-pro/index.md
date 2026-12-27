@@ -7,6 +7,8 @@ technologies:
   - Alpine.js
   - htmx
   - Tailwind CSS
+sector:
+  - professional services
 ---
 
 Technical Specifications

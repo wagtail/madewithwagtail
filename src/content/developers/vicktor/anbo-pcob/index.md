@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 capability:
   - multisite
+sector:
+  - non-profit
 ---
 
 The most influential senior citizens' association. Older people matter. We have been looking after their interests since 1900. Collectively and personally with advice, member benefits and meetings.

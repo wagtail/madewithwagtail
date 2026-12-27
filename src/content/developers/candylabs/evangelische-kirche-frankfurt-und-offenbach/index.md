@@ -5,6 +5,8 @@ latest_revision_created_at: '2021-10-12T09:31:06.492374+00:00'
 site_url: https://www.efo-magazin.de/magazin/
 technologies:
   - Bootstrap
+sector:
+  - non-profit
 ---
 
 The [Evangelische Kirche Frankfurt & Offenbach website](https://www.efo-magazin.de) is a digital magazine and church website all in one.

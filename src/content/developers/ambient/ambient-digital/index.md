@@ -6,6 +6,8 @@ site_url: https://beyonder.eu/de
 technologies:
   - React
   - Vue.js
+sector:
+  - professional services
 ---
 
 A digital agency for web and app development. We help you to create integrated processes and inspire your customers with individual, digital solutions.

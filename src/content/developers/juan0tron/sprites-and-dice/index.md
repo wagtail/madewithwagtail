@@ -6,6 +6,8 @@ site_url: https://www.spritesanddice.com/
 site_type:
   - news
   - blog
+sector:
+  - sport and leisure
 ---
 
 A gaming blog / news site with an equal love for both video games and tabletop.

@@ -11,6 +11,8 @@ capability:
   - multilingual
 technologies:
   - AWS
+sector:
+  - finance
 ---
 
 Block Venture offers The Crypto Guide, the ultimate Bitcoin guide for beginners. Everything you need to invest in Bitcoin, Ethereum and other Cryptocurrencies.

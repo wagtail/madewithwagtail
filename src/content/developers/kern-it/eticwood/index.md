@@ -8,6 +8,8 @@ technologies:
 site_type:
   - blog
   - news
+sector:
+  - energy and environment
 ---
 
 Eticwood is a company specializing in forest management in a sustainable and ecological manner.

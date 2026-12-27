@@ -8,6 +8,8 @@ site_type:
   - events
 technologies:
   - Bootstrap
+sector:
+  - non-profit
 ---
 
 The website of the Reformed parish in Trubschachen, Switzerland, with services, events and parish news.

@@ -7,6 +7,8 @@ technologies:
   - React
 site_type:
   - news
+sector:
+  - arts and culture
 ---
 
 The online edition of Slovenian magazine Onaplus.

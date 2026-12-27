@@ -8,6 +8,8 @@ site_type:
 technologies:
   - Alpine.js
   - Tailwind CSS
+sector:
+  - professional services
 ---
 
 Creation of a graphic designer **portfolio** working at Snoweb Agency

@@ -6,6 +6,8 @@ site_url: https://panvision.tv
 technologies:
   - Svelte
   - Tailwind CSS
+sector:
+  - arts and culture
 ---
 
 Panvision TV is an online based TV, which represents Bangladesh through TV program.

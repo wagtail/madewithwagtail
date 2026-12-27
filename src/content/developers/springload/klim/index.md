@@ -6,6 +6,8 @@ site_url: https://klim.co.nz/
 site_type:
   - blog
   - e-commerce
+sector:
+  - arts and culture
 ---
 
 Klim Type Foundry was founded in 2005 by Kris Sowersby, an internationally recognised New Zealand typeface designer.

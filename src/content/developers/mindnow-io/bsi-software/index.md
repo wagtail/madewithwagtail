@@ -8,6 +8,8 @@ site_type:
   - events
 capability:
   - headless
+sector:
+  - technology
 ---
 
 Our goal was to take a completely headless approach for our client, we decided on Wagtail, thanks to the possibility to implement a headless content API and still use a familiar admin content panel, which we then further developed with various features. In addition, our developers are experts with Django and love it for its fast and straightforward architecture.

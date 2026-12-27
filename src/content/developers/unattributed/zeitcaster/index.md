@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 site_type:
   - events
+sector:
+  - technology
 ---
 
 A guide to local events and community activities.

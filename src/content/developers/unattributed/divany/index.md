@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 site_type:
   - news
+sector:
+  - arts and culture
 ---
 
 Hungarian lifestyle and culture magazine.

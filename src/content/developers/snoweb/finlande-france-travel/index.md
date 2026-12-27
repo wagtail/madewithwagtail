@@ -6,6 +6,8 @@ site_url: https://www.voyages-finlande.com/fr/
 technologies:
   - Alpine.js
   - Tailwind CSS
+sector:
+  - travel and hospitality
 ---
 
 **Creation of a travel agency website Finlande France Travel**

@@ -6,6 +6,8 @@ site_url: https://www.schielandendekrimpenerwaard.nl
 technologies:
   - htmx
   - React
+sector:
+  - government
 ---
 
 ‘Schieland en de Krimpenerwaard’ is a regional water authority.

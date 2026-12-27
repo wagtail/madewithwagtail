@@ -8,6 +8,8 @@ technologies:
 site_type:
   - portfolio
   - blog
+sector:
+  - arts and culture
 ---
 
 An independent studio and personal site for work, writing and collected projects.

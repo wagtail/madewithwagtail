@@ -5,4 +5,6 @@ latest_revision_created_at: '2015-04-22T12:37:01.287374+12:00'
 site_url: https://burkesoftware.com/
 technologies:
   - Bootstrap
+sector:
+  - technology
 ---

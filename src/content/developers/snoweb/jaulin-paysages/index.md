@@ -6,6 +6,8 @@ site_url: https://www.jaulin-paysages.com/
 technologies:
   - Alpine.js
   - Tailwind CSS
+sector:
+  - professional services
 ---
 
 **Creation of a landscape architect website Jaulin Paysages.**

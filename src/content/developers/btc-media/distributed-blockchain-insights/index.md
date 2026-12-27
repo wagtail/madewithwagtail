@@ -7,6 +7,8 @@ site_type:
   - blog
 technologies:
   - React
+sector:
+  - technology
 ---
 
 Distributed is published by BTC Media, which also publishes Bitcoin Magazine and yBitcoin. The Distributed Ledger is the cornerstone of a family of Distributed branded offerings, including a print magazine, a conference series, regular online webinars and periodic research briefings.

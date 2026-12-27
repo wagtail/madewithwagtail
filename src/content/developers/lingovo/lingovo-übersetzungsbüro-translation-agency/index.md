@@ -10,6 +10,8 @@ site_type:
 capability:
   - multilingual
   - multisite
+sector:
+  - professional services
 ---
 
 Lingovo is a Wagtail and Django-powered agency for professional translations by native speakers - uncomplicated and fast.

@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 capability:
   - multilingual
+sector:
+  - industry
 ---
 
 Presentation website of RM Sanitair, a Dutch producer of high quality bathroom experience stuff

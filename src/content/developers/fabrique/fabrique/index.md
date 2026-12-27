@@ -7,6 +7,8 @@ site_type:
   - portfolio
 capability:
   - multilingual
+sector:
+  - professional services
 ---
 
 Fabrique is a strategic design agency in the Netherlands.

@@ -7,6 +7,8 @@ technologies:
   - Tailwind CSS
 site_type:
   - blog
+sector:
+  - professional services
 ---
 
 Our own agency website funbit.no.

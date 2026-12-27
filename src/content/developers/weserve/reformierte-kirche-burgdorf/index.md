@@ -6,6 +6,8 @@ site_url: https://www.ref-kirche-burgdorf.ch/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - non-profit
 ---
 
 The Reformed church community in Burgdorf, Switzerland.

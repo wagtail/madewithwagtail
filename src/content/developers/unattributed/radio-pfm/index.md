@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 site_type:
   - news
+sector:
+  - arts and culture
 ---
 
 Programmes, podcasts and news from the community radio station in Arras, France.

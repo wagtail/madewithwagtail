@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-25T04:14:52.940537+00:00'
 site_url: https://www.uubloomington.org/
 technologies:
 - htmx
+sector:
+  - non-profit
 ---
 
 A Unitarian Universalist congregation in Bloomington, Indiana.

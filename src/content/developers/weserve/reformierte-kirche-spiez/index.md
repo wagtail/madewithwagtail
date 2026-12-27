@@ -6,6 +6,8 @@ site_url: https://www.refkirche-spiez.ch/de/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - non-profit
 ---
 
 The Reformed church community in Spiez, Switzerland.

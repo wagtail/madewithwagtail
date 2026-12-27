@@ -8,6 +8,8 @@ technologies:
 - React
 site_type:
   - resource hub
+sector:
+  - professional services
 ---
 
 A Finnish question and answer service about housing companies and apartment building upkeep.

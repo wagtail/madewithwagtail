@@ -8,6 +8,8 @@ site_type:
 technologies:
   - Nuxt
   - Vue.js
+sector:
+  - arts and culture
 ---
 
 New York public radio, with live streams, programming, podcasts and news.

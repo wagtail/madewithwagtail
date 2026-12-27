@@ -6,6 +6,8 @@ site_url: https://isaacjordan.me
 site_type:
   - portfolio
   - blog
+sector:
+  - technology
 ---
 
 Personal website containing a profile and blog.

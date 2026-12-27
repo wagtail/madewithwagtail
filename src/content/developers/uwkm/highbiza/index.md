@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 site_type:
   - e-commerce
+sector:
+  - professional services
 ---
 
 Highbiza is a migration specialist that converts Magento sites into Oscar Wagtail sites.

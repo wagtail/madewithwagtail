@@ -7,6 +7,8 @@ site_type:
   - news
 technologies:
   - Bootstrap
+sector:
+  - non-profit
 ---
 
 The website of the Reformed parish in Grosshöchstetten, Switzerland, with news and service information.

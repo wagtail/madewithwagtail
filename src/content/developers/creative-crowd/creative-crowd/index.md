@@ -9,6 +9,8 @@ technologies:
   - Tailwind CSS
 capability:
   - headless
+sector:
+  - professional services
 ---
 
 Web development studio in Bruges, Belgium

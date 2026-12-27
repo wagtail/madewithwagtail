@@ -8,6 +8,8 @@ technologies:
 site_type:
   - news
   - events
+sector:
+  - industry
 ---
 
 Spanish real estate news, magazines, events and market information.

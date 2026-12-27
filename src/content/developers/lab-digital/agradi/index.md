@@ -7,6 +7,8 @@ site_type:
   - e-commerce
 capability:
   - multilingual
+sector:
+  - retail
 ---
 
 With over 150.000 products available online, Agradi is the largest webshop for animal and outdoor living. Based on Python and using the open-source E-commerce framework Django Oscar we were able to build a comprehensive high traffic webshop and website within just a few months.

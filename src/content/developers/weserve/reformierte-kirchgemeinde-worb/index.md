@@ -6,6 +6,8 @@ site_url: https://www.refkircheworb.ch/de/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - non-profit
 ---
 
 The Reformed church community in Worb, Switzerland.

@@ -5,6 +5,8 @@ latest_revision_created_at: '2026-12-26T01:42:33.391493+00:00'
 site_url: https://www.churchinwales.org.uk/en/
 technologies:
 - React
+sector:
+  - non-profit
 ---
 
 The national website of the Anglican Church in Wales.

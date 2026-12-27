@@ -6,6 +6,8 @@ site_url: https://wocat.net/en/
 technologies:
   - Svelte
   - Tailwind CSS
+sector:
+  - energy and environment
 ---
 
 WOCAT is a global network on Sustainable Land Management (SLM) that promotes the documentation, sharing and use of knowledge to support adaptation, innovation and decision-making in SLM.

@@ -7,6 +7,8 @@ technologies:
   - Next.js
   - React
   - Tailwind CSS
+sector:
+  - professional services
 ---
 
 Crafft Kommunikation is an interdisciplinary communication agency based in Zurich, Switzerland.

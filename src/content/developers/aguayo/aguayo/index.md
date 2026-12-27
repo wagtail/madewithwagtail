@@ -5,6 +5,8 @@ latest_revision_created_at: '2021-12-12T04:28:44.379484+13:00'
 site_url: https://www.aguayo.co
 site_type:
   - blog
+sector:
+  - professional services
 ---
 
 AGUAYO | UX Design & Technology

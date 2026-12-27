@@ -6,6 +6,8 @@ site_url: https://www.uniwagon.com/en/
 site_type:
   - news
   - events
+sector:
+  - industry
 ---
 
 Research and Production Corporation “United Wagon Company” (RPC UWC) is one of the leaders in innovative railcar building in the territory of “1520 gauge” in Russia and the CIS.

@@ -7,6 +7,8 @@ technologies:
 - Next.js
 - React
 - Tailwind CSS
+sector:
+  - arts and culture
 ---
 
 A multilingual online library of the Bhaktivedanta Vedabase.

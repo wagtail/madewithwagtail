@@ -7,6 +7,8 @@ technologies:
   - htmx
 site_type:
   - e-commerce
+sector:
+  - retail
 ---
 
 A Norwegian ebook and audiobook store.

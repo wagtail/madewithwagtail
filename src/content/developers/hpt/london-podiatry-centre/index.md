@@ -6,6 +6,8 @@ site_url: https://www.londonpodiatry.com
 technologies:
   - Bootstrap
   - htmx
+sector:
+  - healthcare
 ---
 
 Working for designer Karma Creative, we developed this site with Wagtail for top London Podiatric Surgeon Ron McCulloch

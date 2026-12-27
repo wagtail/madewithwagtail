@@ -7,6 +7,8 @@ technologies:
 - Vue.js
 site_type:
   - news
+sector:
+  - industry
 ---
 
 A Dutch publication covering urban planning, development and the built environment.

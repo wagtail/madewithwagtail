@@ -5,6 +5,8 @@ latest_revision_created_at: '2017-02-23T04:31:04.630394+13:00'
 site_url: https://www.twilio.com/docs/
 site_type:
   - documentation
+sector:
+  - technology
 ---
 
 Twilio is a cloud communications platform that gives developers APIs to put voice, video, and messaging in their applications.

@@ -7,6 +7,8 @@ technologies:
   - Nuxt
   - Tailwind CSS
   - Vue.js
+sector:
+  - technology
 ---
 
 Utraxx is a leading ERP provider for the printing industry, offering comprehensive software solutions tailored to the needs of print businesses.

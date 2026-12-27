@@ -9,6 +9,8 @@ technologies:
 - Tailwind CSS
 site_type:
   - news
+sector:
+  - finance
 ---
 
 Hungarian business and economics news and analysis.

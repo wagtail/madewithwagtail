@@ -7,6 +7,8 @@ technologies:
   - React
 site_type:
   - e-commerce
+sector:
+  - retail
 ---
 
 Subscriptions and publications from Slovenian publisher Delo.

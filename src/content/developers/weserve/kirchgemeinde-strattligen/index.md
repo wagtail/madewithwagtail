@@ -6,6 +6,8 @@ site_url: https://www.kirchgemeindestraettligen.ch/
 technologies:
 - Bootstrap
 - htmx
+sector:
+  - non-profit
 ---
 
 The Reformed parish of Strättligen in Thun.

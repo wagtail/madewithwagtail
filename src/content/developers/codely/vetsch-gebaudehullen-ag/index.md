@@ -8,6 +8,8 @@ technologies:
 site_type:
   - portfolio
   - blog
+sector:
+  - industry
 ---
 
 Vetsch Gebäudehüllen ist one of the leading Swiss players in the field of building shells.

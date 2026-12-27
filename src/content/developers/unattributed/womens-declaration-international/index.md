@@ -6,6 +6,8 @@ site_url: https://womensdeclaration.com/
 site_type:
   - reports
   - events
+sector:
+  - non-profit
 ---
 
 The organization’s website with its declaration, publications, translations and event information.

@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 site_type:
   - reports
+sector:
+  - government
 ---
 
 Annual Report for ATVR, a state-owned company that handles all sale of alcoholic beverages and tobacco. This report is compatible with the GRI (Global Reporting Initiative) standard.

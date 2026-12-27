@@ -8,6 +8,8 @@ technologies:
 - React
 site_type:
   - news
+sector:
+  - non-profit
 ---
 
 News, resources and information from the Methodist Church in Britain.

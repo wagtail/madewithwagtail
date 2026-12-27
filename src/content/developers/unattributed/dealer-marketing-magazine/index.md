@@ -8,6 +8,8 @@ technologies:
   - Tailwind CSS
 site_type:
   - news
+sector:
+  - retail
 ---
 
 An automotive retail and marketing trade publication.

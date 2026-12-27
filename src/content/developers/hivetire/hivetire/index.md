@@ -5,6 +5,8 @@ latest_revision_created_at: '2022-09-14T12:23:22.298653+00:00'
 site_url: https://www.hivetire.com
 technologies:
   - Bootstrap
+sector:
+  - technology
 ---
 
 Driving Fleets Through Data

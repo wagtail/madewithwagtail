@@ -7,6 +7,8 @@ technologies:
 - Bootstrap
 site_type:
   - news
+sector:
+  - non-profit
 ---
 
 The online edition of the Reformed Church’s Hungarian weekly magazine.

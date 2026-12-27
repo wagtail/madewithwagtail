@@ -7,6 +7,8 @@ site_type:
   - events
 capability:
   - booking
+sector:
+  - technology
 ---
 
 A leading international event platform, helping people set up events and sell tickets.

@@ -12,6 +12,8 @@ technologies:
 site_type:
   - news
   - portfolio
+sector:
+  - non-profit
 ---
 
 BEP is a Zurich housing cooperative. Its website introduces its residential developments and provides services, contact details and news for residents and prospective members.

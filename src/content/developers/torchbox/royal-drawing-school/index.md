@@ -5,6 +5,8 @@ latest_revision_created_at: '2015-04-22T21:30:42.709377+12:00'
 site_url: https://royaldrawingschool.org/
 technologies:
   - React
+sector:
+  - education
 ---
 
 The Royal Drawing School provides free or low-cost drawing tuition at the highest level to over 1000 people each week.

@@ -6,6 +6,8 @@ site_url: https://www.transtrend.com/nl/
 technologies:
   - Bootstrap
   - React
+sector:
+  - finance
 ---
 
 Lab Digital developed an entirely new corporate identity, a powerful online strategy, and an inspiring company website for Transtrend. This relationship resulted in a great story and a unique collaboration between two passionate teams. The combination of digital creativity and broader technical digitalisation was a perfect recipe for Transtrend.

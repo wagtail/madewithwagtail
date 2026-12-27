@@ -7,6 +7,8 @@ technologies:
   - Nuxt
   - Tailwind CSS
   - Vue.js
+sector:
+  - professional services
 ---
 
 Custom Software Agency from Switzerland.

@@ -7,6 +7,8 @@ site_type:
   - e-commerce
 capability:
   - multilingual
+sector:
+  - retail
 ---
 
 By combining a Django based CMS Wagtail and E-commerce platform Oscar we were able to build a great multi-site, multi-language website and shop for the beautiful jewelry brand Ti Sento Milano.

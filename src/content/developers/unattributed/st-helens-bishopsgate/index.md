@@ -7,6 +7,8 @@ technologies:
   - React
 site_type:
   - events
+sector:
+  - non-profit
 ---
 
 Services, events and resources from St Helen’s Bishopsgate in London.

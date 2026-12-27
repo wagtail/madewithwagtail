@@ -7,6 +7,8 @@ site_type:
   - news
 technologies:
   - Bootstrap
+sector:
+  - industry
 ---
 
 Property news, developments and listings from the Portuguese newspaper Público.

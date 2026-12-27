@@ -8,6 +8,8 @@ site_type:
 technologies:
   - Bootstrap
   - htmx
+sector:
+  - industry
 ---
 
 Portuguese property stories and videos produced for CNN Portugal by Iberinmo.

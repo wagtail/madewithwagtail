@@ -6,6 +6,8 @@ site_url: https://www.meningitisnow.org/
 technologies:
   - htmx
   - Tailwind CSS
+sector:
+  - healthcare
 ---
 
 **Meningitis Now** funds research, raises awareness and provides support to people facing meningitis,

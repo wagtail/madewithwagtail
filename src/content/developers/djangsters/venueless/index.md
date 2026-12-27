@@ -7,6 +7,8 @@ technologies:
   - Bootstrap
 site_type:
   - events
+sector:
+  - technology
 ---
 
 Tailor-made website using Wagtail CMS. We created everything, from the design of the site to the custom content structure that perfectly fit their needs, allowing them to easily showcase features, prices, about us, and more.

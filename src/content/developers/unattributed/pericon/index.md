@@ -6,6 +6,8 @@ site_url: https://pericon.at/
 technologies:
   - Alpine.js
   - Tailwind CSS
+sector:
+  - finance
 ---
 
 An Austrian real-estate investment and advisory business.

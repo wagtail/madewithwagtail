@@ -6,6 +6,8 @@ site_url: https://wwcf.ph/
 technologies:
 - Next.js
 - React
+sector:
+  - non-profit
 ---
 
 A Christian church based in Makati, Philippines, with information about services and local congregations.

@@ -6,6 +6,8 @@ site_url: https://www.orami.co.id/magazine
 technologies:
   - Next.js
   - React
+sector:
+  - retail
 ---
 
 Orami is the only parenting platform in Indonesia that enables the combination of Commerce, Content, and Community in one consolidated ecosystem.

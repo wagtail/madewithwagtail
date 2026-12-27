@@ -6,6 +6,8 @@ site_url: https://tplfvg.it/it/
 technologies:
   - Alpine.js
   - Bootstrap
+sector:
+  - government
 ---
 
 TPL FVG is the consortium of Local Public Transport of the Friuli Venezia Giulia region by road and by sea.

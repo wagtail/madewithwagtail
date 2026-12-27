@@ -7,6 +7,8 @@ site_type:
   - product
 technologies:
   - Bootstrap
+sector:
+  - industry
 ---
 
 A Nhood Africa property project website in Côte d’Ivoire.

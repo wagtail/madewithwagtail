@@ -7,6 +7,8 @@ technologies:
   - Next.js
   - React
   - Tailwind CSS
+sector:
+  - professional services
 ---
 
 We are a digital agency with solid UX/UI🔥 design and web development skills. We create websites, web applications, brand identity, mobile applications and develop online business services💰.

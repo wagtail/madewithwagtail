@@ -6,6 +6,8 @@ site_url: https://evonove.it/
 site_type:
   - portfolio
   - blog
+sector:
+  - professional services
 ---
 
 Home site for the Evonove team. A place to find out about current and past projects, updates on technical developments, and how to contact us.
