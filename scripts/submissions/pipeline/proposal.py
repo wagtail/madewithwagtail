@@ -60,13 +60,21 @@ SITE_TYPE_VALUES = frozenset(
 )
 CAPABILITY_VALUES = frozenset(
     {
-        "3D",
+        "AI",
         "booking",
-        "chatbot",
+        "collections",
+        "content workflows",
+        "design system",
+        "donations",
+        "events",
         "headless",
         "maps",
         "multilingual",
         "multisite",
+        "open source",
+        "personalization",
+        "single sign-on",
+        "user accounts",
     }
 )
 

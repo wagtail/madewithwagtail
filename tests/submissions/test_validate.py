@@ -114,6 +114,18 @@ class TestBuildProposal:
         assert proposal.capability == ["multilingual"]
         assert proposal.lat == "59.34"
 
+    def test_multiple_capabilities(self):
+        body = FORM_BODY.replace("multilingual", "AI, events, single sign-on, user accounts")
+        proposal = build_proposal(body, 7, CONTENT, resolver=fake_resolver)
+        assert proposal.capability == ["AI", "events", "single sign-on", "user accounts"]
+
+    @pytest.mark.parametrize("capability", ["3D", "chatbot"])
+    def test_rejects_retired_capabilities(self, capability):
+        body = FORM_BODY.replace("multilingual", capability)
+        with pytest.raises(Rejection) as error:
+            build_proposal(body, 7, CONTENT, resolver=fake_resolver)
+        assert f"{capability!r} is not a valid capability option." in error.value.reasons
+
     def test_other_notes_captured(self):
         body = FORM_BODY.replace(
             "### Confirmations",

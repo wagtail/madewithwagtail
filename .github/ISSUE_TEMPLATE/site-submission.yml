@@ -71,13 +71,21 @@ body:
       description: What the build achieved — choose all that apply (optional)
       multiple: true
       options:
-        - 3D
+        - AI
         - booking
-        - chatbot
+        - collections
+        - content workflows
+        - design system
+        - donations
+        - events
         - headless
         - maps
         - multilingual
         - multisite
+        - open source
+        - personalization
+        - single sign-on
+        - user accounts
     validations:
       required: false
   - type: input
