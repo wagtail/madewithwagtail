@@ -383,9 +383,9 @@ details[open] summary,
   border: 1px solid $line;
   border-radius: 1rem;
   padding: $xs;
-  max-height: min(23rem, 55vh);
+  max-height: min(27.6rem, 55dvh);
   overflow: auto;
-  width: 17rem;
+  width: 19rem;
   box-shadow: 0 12px 40px #15191e1a;
 }
 
@@ -393,6 +393,13 @@ details[open] summary,
   padding: $xs $s;
   justify-content: space-between;
   border-radius: 0.5rem;
+}
+
+.options small {
+  flex: none;
+  min-inline-size: 3ch;
+  text-align: end;
+  white-space: nowrap;
 }
 
 .options a:hover,

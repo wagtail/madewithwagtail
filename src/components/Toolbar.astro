@@ -11,6 +11,7 @@ const { featured = false, filters = {} } = Astro.props;
 const sites = await getCollection('sites');
 const labels = { sector: 'Sector', type: 'Site type', tech: 'Technology' };
 const fields = Object.keys(labels) as (keyof typeof labels)[];
+const hiddenTechnologySlugs = new Set(['aws', 'graphql']);
 ---
 
 <div class="toolbar">
@@ -37,9 +38,12 @@ const fields = Object.keys(labels) as (keyof typeof labels)[];
   <div class="filters">
     {fields.map(key=>{
       const rest={...filters,[key]:undefined,capability:undefined};
-      const options=facetValues(key,matching(sites,rest)).sort((a,b)=>a.display.localeCompare(b.display));
-      const active=options.find(o=>o.slug===filters[key]);
-      return options.length>0 && <details name="filters">
+      const values=facetValues(key,matching(sites,rest));
+      const active=values.find(o=>o.slug===filters[key]);
+      const options=values
+        .filter(({slug})=>key!=='tech' || !hiddenTechnologySlugs.has(slug))
+        .sort((a,b)=>a.display.localeCompare(b.display));
+      return (active || options.length>0) && <details name="filters">
         <summary class:list={{selected:active}}>{active?.display??labels[key]}<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg></summary>
         <div class="options">
           {active && <a href={filterPath(rest)?`/sites/${filterPath(rest)}/`:'/page/1/'}>Clear {labels[key].toLowerCase()}</a>}
