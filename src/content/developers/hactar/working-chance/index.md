@@ -3,6 +3,8 @@ title: Working Chance
 first_published_at: '2019-09-23T11:29:07.929145+12:00'
 latest_revision_created_at: '2019-09-23T11:29:07.890427+12:00'
 site_url: https://workingchance.org/
+technologies:
+  - Tailwind CSS
 sector:
   - non-profit
   - healthcare

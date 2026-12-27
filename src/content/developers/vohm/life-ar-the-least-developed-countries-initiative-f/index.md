@@ -5,6 +5,9 @@ title:
 first_published_at: '2025-10-07T13:23:37.437924+00:00'
 latest_revision_created_at: '2025-10-07T13:23:37.437924+00:00'
 site_url: https://www.life-ar.org/en/
+technologies:
+  - Alpine.js
+  - Tailwind CSS
 sector:
   - non-profit
 capability:

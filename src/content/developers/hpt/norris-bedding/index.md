@@ -3,6 +3,8 @@ title: Norris Bedding
 first_published_at: '2022-01-21T01:03:11.416465+13:00'
 latest_revision_created_at: '2022-01-21T01:03:11.361943+13:00'
 site_url: https://norrisbedding.co.uk/
+technologies:
+  - Bootstrap
 ---
 
 We were approached by this historic London bed manufacturer to build them a new website.

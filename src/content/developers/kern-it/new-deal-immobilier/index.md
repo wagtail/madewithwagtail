@@ -3,6 +3,8 @@ title: New Deal Immobilier
 first_published_at: '2026-12-24T17:45:39.385292+00:00'
 latest_revision_created_at: '2026-12-24T17:45:39.385292+00:00'
 site_url: https://newdeal.immo/fr/
+technologies:
+  - Bootstrap
 sector:
   - professional services
 capability:

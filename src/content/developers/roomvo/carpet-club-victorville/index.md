@@ -3,6 +3,8 @@ title: Carpet Club Victorville
 first_published_at: '2026-12-26T15:03:02.546393+00:00'
 latest_revision_created_at: '2026-12-26T15:03:02.546393+00:00'
 site_url: https://www.carpetclubvictorville.com/
+technologies:
+  - Bootstrap
 sector:
   - retail
 site_type:

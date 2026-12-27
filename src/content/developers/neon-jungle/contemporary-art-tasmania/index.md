@@ -3,6 +3,9 @@ title: Contemporary Art Tasmania
 first_published_at: '2026-01-13T12:46:33.653097+13:00'
 latest_revision_created_at: '2026-01-13T12:46:33.441616+13:00'
 site_url: https://contemporaryarttasmania.org/
+technologies:
+  - Alpine.js
+  - htmx
 sector:
   - arts and culture
   - non-profit

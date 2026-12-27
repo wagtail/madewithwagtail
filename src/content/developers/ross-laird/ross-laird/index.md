@@ -3,6 +3,8 @@ title: Ross Laird
 first_published_at: '2024-11-12T00:08:36.247940+00:00'
 latest_revision_created_at: '2024-11-12T00:08:36.247940+00:00'
 site_url: https://www.rosslaird.com/
+technologies:
+  - Bootstrap
 sector:
   - healthcare
 ---

@@ -3,6 +3,8 @@ title: HIVETIRE
 first_published_at: '2022-09-14T12:23:22.298653+00:00'
 latest_revision_created_at: '2022-09-14T12:23:22.298653+00:00'
 site_url: https://www.hivetire.com
+technologies:
+  - Bootstrap
 ---
 
 Driving Fleets Through Data

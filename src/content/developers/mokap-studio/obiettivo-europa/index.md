@@ -3,6 +3,8 @@ title: Obiettivo Europa
 first_published_at: '2022-09-18T12:57:39.971180+00:00'
 latest_revision_created_at: '2022-09-18T12:57:39.971180+00:00'
 site_url: https://www.obiettivoeuropa.com/
+technologies:
+  - Tailwind CSS
 sector:
   - education
 site_type:

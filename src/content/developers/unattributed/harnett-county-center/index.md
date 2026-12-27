@@ -3,6 +3,8 @@ title: Harnett County Center
 first_published_at: '2026-12-25T01:06:37.204165+00:00'
 latest_revision_created_at: '2026-12-25T01:06:37.204165+00:00'
 site_url: https://harnett.ces.ncsu.edu/
+technologies:
+  - Tailwind CSS
 sector:
   - education
 ---

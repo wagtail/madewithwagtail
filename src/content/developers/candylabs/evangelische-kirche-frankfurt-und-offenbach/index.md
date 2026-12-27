@@ -3,6 +3,8 @@ title: Evangelische Kirche Frankfurt und Offenbach
 first_published_at: '2021-10-12T09:31:06.492374+00:00'
 latest_revision_created_at: '2021-10-12T09:31:06.492374+00:00'
 site_url: https://www.efo-magazin.de/magazin/
+technologies:
+  - Bootstrap
 ---
 
 The [Evangelische Kirche Frankfurt & Offenbach website](https://www.efo-magazin.de) is a digital magazine and church website all in one.

@@ -3,6 +3,8 @@ title: Brunswick County Center
 first_published_at: '2026-12-25T00:58:06.329491+00:00'
 latest_revision_created_at: '2026-12-25T00:58:06.329491+00:00'
 site_url: https://brunswick.ces.ncsu.edu/
+technologies:
+  - Tailwind CSS
 sector:
   - education
 ---

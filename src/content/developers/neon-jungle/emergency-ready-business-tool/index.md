@@ -3,6 +3,8 @@ title: Emergency Ready Business Tool
 first_published_at: '2026-12-24T17:26:40.638146+00:00'
 latest_revision_created_at: '2026-12-24T17:26:40.638146+00:00'
 site_url: https://emergencyready.business.tas.gov.au/
+technologies:
+  - Alpine.js
 sector:
   - government
 ---

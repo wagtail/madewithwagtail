@@ -3,6 +3,9 @@ title: NewSouth Books
 first_published_at: '2024-06-12T17:52:41.491357+12:00'
 latest_revision_created_at: '2024-06-12T17:52:41.370106+12:00'
 site_url: https://newsouthbooks.com.au/
+technologies:
+  - Alpine.js
+  - htmx
 sector:
   - technology
   - education

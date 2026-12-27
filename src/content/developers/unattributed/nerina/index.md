@@ -3,6 +3,8 @@ title: Nerina
 first_published_at: '2026-12-26T01:27:29.259162+00:00'
 latest_revision_created_at: '2026-12-26T01:27:29.259162+00:00'
 site_url: https://nerinanyc.com/
+technologies:
+  - Bootstrap
 sector:
   - travel and hospitality
 ---

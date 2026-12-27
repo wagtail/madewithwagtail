@@ -3,6 +3,10 @@ title: Reykjavík Energy
 first_published_at: '2024-08-07T03:37:51.622526+12:00'
 latest_revision_created_at: '2024-08-07T03:37:51.537408+12:00'
 site_url: https://orkuveitan.is/
+technologies:
+  - Bootstrap
+  - Next.js
+  - React
 sector:
   - energy and environment
 ---

@@ -3,6 +3,9 @@ title: Garri Wholesale
 first_published_at: '2018-04-10T13:53:20.175303+12:00'
 latest_revision_created_at: '2022-01-10T21:58:53.188495+13:00'
 site_url: https://www.garri.is
+technologies:
+  - Next.js
+  - React
 sector:
   - retail
   - food and agriculture

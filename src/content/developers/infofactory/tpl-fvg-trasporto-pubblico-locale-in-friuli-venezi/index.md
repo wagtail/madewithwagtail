@@ -3,6 +3,9 @@ title: 'TPL FVG: Trasporto Pubblico Locale in Friuli Venezia Giulia'
 first_published_at: '2021-08-17T14:19:06.311384+00:00'
 latest_revision_created_at: '2021-08-17T14:19:06.311384+00:00'
 site_url: https://tplfvg.it/it/
+technologies:
+  - Alpine.js
+  - Bootstrap
 ---
 
 TPL FVG is the consortium of Local Public Transport of the Friuli Venezia Giulia region by road and by sea.

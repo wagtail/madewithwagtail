@@ -3,6 +3,8 @@ title: Alberta Teachers of English as a Second Language (ATESL)
 first_published_at: '2018-06-29T16:22:54.584085+12:00'
 latest_revision_created_at: '2018-06-29T16:22:54.544019+12:00'
 site_url: https://www.ateal.ca/
+technologies:
+  - Bootstrap
 sector:
   - education
 ---
