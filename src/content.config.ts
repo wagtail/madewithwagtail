@@ -4,7 +4,7 @@ import { z } from 'astro/zod';
 
 const developers = defineCollection({
   // One directory per developer; the profile page is <dev>/index.md, and
-  // sites they built live in <dev>/<site>/index.md (see the sites collection).
+  // their showcased sites live in <dev>/<site>/index.md (see the sites collection).
   loader: glob({ base: './src/content/developers', pattern: '*/index.md' }),
   schema: z.object({
     // The developer slug is the developer directory name, i.e. the first
@@ -58,6 +58,8 @@ const sites = defineCollection({
       .union([z.string(), z.date(), z.null()])
       .transform((v) => (v instanceof Date ? v.toISOString() : (v ?? ''))),
     site_url: z.string().nullable().default(null),
+    // A publisher profile groups its sites without claiming implementation credit.
+    profile_role: z.enum(['creator', 'publisher']).default('creator'),
     // The screenshot is colocated at
     // src/content/developers/<company>/<site>/<site>.fill-1200x996.webp,
     // derived from the entry ID in code — no frontmatter needed.

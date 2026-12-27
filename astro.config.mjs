@@ -62,6 +62,9 @@ export default defineConfig({
   ],
   redirects: {
     ...legacyDeveloperPages,
+    // Former standalone site listings now grouped under ANSSI.
+    '/sites/anssi': '/developers/anssi/anssi/',
+    '/sites/lab-cyber': '/developers/anssi/lab-cyber/',
     // Neat URL to share for new site submissions.
     '/new': 'https://github.com/wagtail/madewithwagtail/issues/new?template=site-submission.yml',
     // Keep links to the former standalone facet pages working.

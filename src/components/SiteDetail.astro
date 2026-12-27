@@ -29,7 +29,9 @@ const coopDev = siteEntry.data.in_cooperation_with_slug
 
 const lastUpdated = formatLastUpdated(siteEntry.data.latest_revision_created_at);
 
-const pageAuthor = parentDev?.data.title ?? coopDev?.data.title;
+const publisher = siteEntry.data.profile_role === 'publisher' ? parentDev : null;
+const creator = publisher ? null : parentDev;
+const pageAuthor = creator?.data.title ?? coopDev?.data.title;
 const pageTags = [
   ...siteEntry.data.sector,
   ...siteEntry.data.site_type,
@@ -51,7 +53,7 @@ const ogImage = screenshot
 // Structured data: the showcased site as a CreativeWork, plus the
 // breadcrumb trail (Home > All sites > <Site>).
 const sitePageUrl = absoluteUrl(sitePath(siteEntry));
-const parentDevUrl = parentDev ? absoluteUrl(`/developers/${parentDev.id}/`) : null;
+const creatorUrl = creator ? absoluteUrl(`/developers/${creator.id}/`) : null;
 // Sites without a write-up get a generated description, rather than the
 // site-wide default shared with every other page.
 const pageDescription =
@@ -67,7 +69,7 @@ const jsonLd = [
     datePublished: siteEntry.data.first_published_at,
     dateModified: siteEntry.data.latest_revision_created_at,
     keywords: pageTags,
-    creatorId: parentDevUrl ? `${parentDevUrl}#organization` : null,
+    creatorId: creatorUrl ? `${creatorUrl}#organization` : null,
   }),
   breadcrumbListNode([
     { name: 'All sites', url: absoluteUrl('/page/1/') },
@@ -102,10 +104,14 @@ const facets = Object.keys(FACETS) as FacetKey[];
               {values.map((value:string)=><a href={`/sites/${key}/${facetSlug(value)}/`}>{facetDisplay(key, value)}</a>)}
             </dd></div>
           })}
+          {publisher && <div>
+            <dt>Publisher</dt>
+            <dd><a href={withBase(`/developers/${publisher.id}/`)}>{publisher.data.title}</a></dd>
+          </div>}
           {pageAuthor && <div data-pagefind-meta={`author:${pageAuthor}`}>
             <dt>Creator</dt>
             <dd>
-              {parentDev && <a href={withBase(`/developers/${parentDev.id}/`)}>{parentDev.data.title}</a>}
+              {creator && <a href={withBase(`/developers/${creator.id}/`)}>{creator.data.title}</a>}
               {coopDev && <a href={withBase(`/developers/${coopDev.id}/`)}>{coopDev.data.title}</a>}
             </dd>
           </div>}

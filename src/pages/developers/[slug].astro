@@ -50,6 +50,11 @@ const lastUpdated = formatLastUpdated(
 // When a profile has no bio, fall back to a generated description so every
 // developer page has self-contained prose (and a meta description).
 const siteCountLabel = `${devSites.length} ${devSites.length === 1 ? 'site' : 'sites'}`;
+const isPublisher =
+  devSites.length > 0 &&
+  devSites.every(
+    (site) => site.id.startsWith(`${developer.id}/`) && site.data.profile_role === 'publisher',
+  );
 const fallbackBio = !developer.body
   ? `${developer.data.title} is a Wagtail developer${developer.data.location ? ` based in ${developer.data.location}` : ''} with ${siteCountLabel} on Made with Wagtail.`
   : undefined;
@@ -82,7 +87,7 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={`${developer.data.title} – Wagtail developer`}
+  title={`${developer.data.title} – ${isPublisher ? 'Publisher profile' : 'Wagtail developer'}`}
   description={pageDescription}
   jsonLd={jsonLd}
 >

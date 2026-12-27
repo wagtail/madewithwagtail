@@ -186,6 +186,11 @@ sites:
       chrome: "159"
       checkedAt: 2026-12-23T00:54:44.884Z
       url: https://wocat.net/en/
+  anssi/anssi:
+    origin: https://cyber.gouv.fr
+    cruxRank: 1000000
+    cruxRankSource: current
+    lighthouse: null
   aplia-as/aplia:
     origin: https://www.aplia.no
     cruxRank: 50000000
