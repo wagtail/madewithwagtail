@@ -836,10 +836,21 @@ sites:
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
+  bureau-for-visual-affairs/shang-xia:
+    origin: https://www.shangxia.com
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   bureau-for-visual-affairs/shillington-education:
     origin: https://www.shillingtoneducation.com
     cruxRank: 5000000
     cruxRankSource: fallback
+    lighthouse: null
+  bureau-for-visual-affairs/showstudio:
+    origin: https://www.showstudio.com
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 1000000
     lighthouse: null
   bureau-for-visual-affairs/somerset-house-channel:
     origin: https://www.somersethouse.org.uk
@@ -856,6 +867,12 @@ sites:
     origin: https://www.uniplan.com
     cruxRank: 10000000
     cruxRankSource: fallback
+    lighthouse: null
+  bureau-for-visual-affairs/wigmore-hall:
+    origin: https://www.wigmore-hall.org.uk
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
     lighthouse: null
   burke-software-and-consulting/burke-software:
     origin: https://burkesoftware.com
@@ -7260,6 +7277,12 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  lincoln-loop/natural-gas-intelligence:
+    origin: https://naturalgasintel.com
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 1000000
+    lighthouse: null
   lingovo/lingovo-übersetzungsbüro-translation-agency:
     origin: https://www.lingovo.com
     cruxRank: null
@@ -11174,6 +11197,16 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  regulus/elite-tools:
+    origin: https://elitekenya.com
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
+  regulus/jaffs-optical-house:
+    origin: https://jaffs-optical-house.com
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   regulus/nairobi-computer-shop:
     origin: https://nairobicomputershop.co.ke
     cruxRank: 1000000
@@ -13191,6 +13224,12 @@ sites:
     cruxRankSource: current
     olderCruxRank: 500000
     lighthouse: null
+  substrakt/minack-theatre:
+    origin: https://minack.com
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 500000
+    lighthouse: null
   substrakt/roy-thomson-hall:
     origin: https://roythomsonhall.mhrth.com
     cruxRank: 1000000
@@ -14645,6 +14684,12 @@ sites:
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/2simple:
+    origin: https://www.2simple.com
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
+    lighthouse: null
   unattributed/3-2-1-qatar-olympic-and-sports-museum:
     origin: https://321qosm.org.qa
     cruxRank: 10000000
@@ -14658,6 +14703,11 @@ sites:
   unattributed/360-solusi-teknologi:
     origin: https://360solusiteknologi.co.id
     cruxRank: null
+    lighthouse: null
+  unattributed/371-stadtmagazin:
+    origin: https://www.371stadtmagazin.de
+    cruxRank: 5000000
+    cruxRankSource: fallback
     lighthouse: null
   unattributed/3r-operacoes-maritimas:
     origin: https://operacoesmaritimas.bravaenergia.com
@@ -14745,6 +14795,11 @@ sites:
   unattributed/academictransfer-research:
     origin: https://research.academictransfer.com
     cruxRank: 50000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/academie-dete-de-wallonie:
+    origin: https://akdt.be
+    cruxRank: 1000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/access-vfx:
@@ -14859,6 +14914,11 @@ sites:
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/agencja-rozwoju-przemyslu:
+    origin: https://arp.pl
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/agreste:
     origin: https://agreste.beta.gouv.fr
     cruxRank: null
@@ -14881,6 +14941,11 @@ sites:
   unattributed/ahz-associates:
     origin: https://www.ahzassociates.com
     cruxRank: 1000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/aida-orga:
+    origin: https://aida-orga.de
+    cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/aip-marketing-alliance:
@@ -15115,6 +15180,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/ancient-society-of-college-youths:
+    origin: https://www.ascy.org.uk
+    cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/ankur-sethi-s-lab-notebook:
     origin: https://ankursethi.com
     cruxRank: 5000000
@@ -15229,6 +15299,12 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/archive-it:
+    origin: https://archive-it.org
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 1000000
+    lighthouse: null
   unattributed/ardc-grants:
     origin: https://grants.ardc.net
     cruxRank: 10000000
@@ -15247,6 +15323,11 @@ sites:
   unattributed/arlington-little-league:
     origin: https://www.arlingtonlittleleague.org
     cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/arn-langtidsparkering:
+    origin: https://arnlangtidsparkering.se
+    cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/arndell-anglican-college:
@@ -15345,6 +15426,11 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/athens-throwdown:
+    origin: https://www.athensthrowdown.com
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/athlos-energy:
     origin: https://athlos.energy
     cruxRank: 50000000
@@ -15405,6 +15491,11 @@ sites:
     lighthouse: null
   unattributed/autokilpailutus-fi:
     origin: https://autokilpailutus.fi
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/autonomes-jugendzentrum-biel:
+    origin: https://ajz.ch
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
@@ -15587,6 +15678,12 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/bebiprogram:
+    origin: https://www.bebiprogram.pl
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 1000000
+    lighthouse: null
   unattributed/beef:
     origin: https://beef.ces.ncsu.edu
     cruxRank: 50000000
@@ -15762,6 +15859,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/bloom-works:
+    origin: https://www.bloomworks.digital
+    cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/blue-zoo-animation-studio:
     origin: https://www.blue-zoo.co.uk
     cruxRank: 5000000
@@ -15789,6 +15891,11 @@ sites:
     lighthouse: null
   unattributed/bnews:
     origin: https://bnews.unimib.it
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/bobri:
+    origin: https://bobri.si
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
@@ -15933,6 +16040,11 @@ sites:
     lighthouse: null
   unattributed/brentwood-classics:
     origin: https://www.brentwoodclassics.com
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/brestskaia-oblastnaia-baza-bakaleia:
+    origin: https://brestbakaleya.com
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
@@ -16222,6 +16334,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/cast:
+    origin: https://www.wearecast.org.uk
+    cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/catalpa-international:
     origin: https://catalpa.io
     cruxRank: 50000000
@@ -16450,6 +16567,12 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/cie-learning:
+    origin: https://cie.world
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
+    lighthouse: null
   unattributed/ciganymisszio:
     origin: https://ciganymisszio.reformatus.hu
     cruxRank: 10000000
@@ -16541,6 +16664,11 @@ sites:
   unattributed/cleantime:
     origin: https://cleantime.fi
     cruxRank: 50000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/clearfield-county-fair:
+    origin: https://clearfieldcountyfair.com
+    cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/clinicas-universitarias-de-la-universidad-europea:
@@ -16952,6 +17080,11 @@ sites:
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/d7-networks:
+    origin: https://d7networks.com
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/da-vinci-decathlon:
     origin: https://www.davincidecathlon.com
     cruxRank: 5000000
@@ -17102,6 +17235,11 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/deighton-pierce-glynn:
+    origin: https://www.dpglaw.co.uk
+    cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/deka-institutionell:
     origin: https://www.deka-institutionell.de
     cruxRank: 10000000
@@ -17141,6 +17279,11 @@ sites:
   unattributed/dementia-uk-donations:
     origin: https://secure.dementiauk.org
     cruxRank: 50000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/democ:
+    origin: https://democ.de
+    cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/demscore:
@@ -17375,6 +17518,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/duracell-energy:
+    origin: https://duracellenergy.com
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/durham-county-center:
     origin: https://durham.ces.ncsu.edu
     cruxRank: 10000000
@@ -17475,6 +17623,12 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/egift-it:
+    origin: https://egiftit.com.au
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 5000000
+    lighthouse: null
   unattributed/egtc-go:
     origin: https://euro-go.eu
     cruxRank: 10000000
@@ -17504,6 +17658,12 @@ sites:
     origin: https://elementz.dev
     cruxRank: 50000000
     cruxRankSource: fallback
+    lighthouse: null
+  unattributed/ellen-g-white-estate:
+    origin: https://whiteestate.org
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
     lighthouse: null
   unattributed/emporia-state-university:
     origin: https://www.emporia.edu
@@ -18118,10 +18278,21 @@ sites:
     cruxRankSource: current
     olderCruxRank: 500000
     lighthouse: null
+  unattributed/freshwell-low-carb-project:
+    origin: https://lowcarbfreshwell.com
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/friedenskirche-memmingen:
     origin: https://www.friedenskirche.org
     cruxRank: 50000000
     cruxRankSource: fallback
+    lighthouse: null
+  unattributed/frimurarareglan-a-islandi:
+    origin: https://www.frimurarareglan.is
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
     lighthouse: null
   unattributed/frock-box:
     origin: https://frockbox.ca
@@ -18260,6 +18431,11 @@ sites:
   unattributed/gemfair:
     origin: https://www.gemfair.com
     cruxRank: 50000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/gemius:
+    origin: https://gemius.com
+    cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/generali-foundation:
@@ -18795,9 +18971,20 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/heart-bones-yoga:
+    origin: https://heartandbonesyoga.com
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/helix-software:
     origin: https://helixsoft.co
     cruxRank: null
+    lighthouse: null
+  unattributed/hellenic-coast-guard:
+    origin: https://www.hcg.gr
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
     lighthouse: null
   unattributed/helsinki-environment-watch:
     origin: https://ymparistovahti.hel.fi
@@ -18970,6 +19157,11 @@ sites:
   unattributed/humanitarian-openstreetmap-team:
     origin: https://www.hotosm.org
     cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/humanitarian-quality-assurance-initiative:
+    origin: https://www.hqai.org
+    cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/hungarian-national-ballet-institute:
@@ -19238,6 +19430,12 @@ sites:
     origin: https://mondon.pasteur.fr
     cruxRank: null
     lighthouse: null
+  unattributed/institut-zur-qualitatsentwicklung-im-bildungswesen:
+    origin: https://www.iqb.hu-berlin.de
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
+    lighthouse: null
   unattributed/institute-for-sexual-health-psychology-australia:
     origin: https://ishpa.com.au
     cruxRank: 50000000
@@ -19315,10 +19513,19 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/international-league-of-dermatological-societies:
+    origin: https://www.ilds.org
+    cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/international-rubber-weekend:
     origin: https://mirubber.com
     cruxRank: 50000000
     cruxRankSource: fallback
+    lighthouse: null
+  unattributed/international-society-for-forensic-genetics:
+    origin: https://isfg.org
+    cruxRank: null
     lighthouse: null
   unattributed/international-submarine-escape-and-rescue-liaison:
     origin: https://ismerlo.org
@@ -19715,6 +19922,12 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/kaminakoda:
+    origin: https://kaminakoda.ee
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 5000000
+    lighthouse: null
   unattributed/kansas-city-art-institute:
     origin: https://www.kcai.edu
     cruxRank: 10000000
@@ -19871,6 +20084,11 @@ sites:
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/kojump-maroc:
+    origin: https://kojump.ma
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/komatsu-mitsui-maquinarias-peru:
     origin: https://www.kmmp.com.pe
     cruxRank: 50000000
@@ -19894,6 +20112,11 @@ sites:
   unattributed/konference-charis:
     origin: https://konferencecharis.cz
     cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/konstnarernas-riksorganisation:
+    origin: https://www.kro.se
+    cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/konzum-corporate:
@@ -20044,6 +20267,12 @@ sites:
     origin: https://www.lameauvert.com
     cruxRank: 10000000
     cruxRankSource: fallback
+    lighthouse: null
+  unattributed/lancet-clinic-lab:
+    origin: https://lancet.clinic
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 1000000
     lighthouse: null
   unattributed/land-forces:
     origin: https://landforces.com.au
@@ -20565,6 +20794,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/maternity-and-newborn-safety-investigations:
+    origin: https://www.mnsi.org.uk
+    cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/mathaf-arab-museum-of-modern-art:
     origin: https://mathaf.org.qa
     cruxRank: 5000000
@@ -20593,6 +20827,12 @@ sites:
     origin: https://mcdowell.ces.ncsu.edu
     cruxRank: 50000000
     cruxRankSource: fallback
+    lighthouse: null
+  unattributed/mcfarlane-aviation:
+    origin: https://www.mcfarlaneaviation.com
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 1000000
     lighthouse: null
   unattributed/mcinroy-wood:
     origin: https://www.mcinroy-wood.co.uk
@@ -20633,6 +20873,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/mednarodni-graficni-likovni-center:
+    origin: https://mglc.si
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/meest-china:
     origin: https://meest.cn
     cruxRank: 500000
@@ -20669,6 +20914,11 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/mental-health-innovations:
+    origin: https://mentalhealthinnovations.org
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/menumaster-commercial:
     origin: https://www.menumaster.com
     cruxRank: 10000000
@@ -20687,6 +20937,11 @@ sites:
   unattributed/meritage-hospitality-group:
     origin: https://meritagehospitality.com
     cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/mermaid-magic:
+    origin: https://mermaidmagic.com
+    cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/messersi-packaging:
@@ -20767,6 +21022,12 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/ministerul-sanatatii:
+    origin: https://www.ms.ro
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 500000
+    lighthouse: null
   unattributed/ministry-of-religious-affairs-and-culture:
     origin: https://www.mora.gov.mm
     cruxRank: 10000000
@@ -20793,6 +21054,12 @@ sites:
     origin: https://www.mitravelas.gr
     cruxRank: 50000000
     cruxRankSource: fallback
+    lighthouse: null
+  unattributed/mitta-chile:
+    origin: https://mitta.cl
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 1000000
     lighthouse: null
   unattributed/mittago:
     origin: https://mittago.cl
@@ -20863,6 +21130,12 @@ sites:
     origin: https://monsuivisocial.incubateur.anct.gouv.fr
     cruxRank: 10000000
     cruxRankSource: fallback
+    lighthouse: null
+  unattributed/monash-fodmap:
+    origin: https://www.monashfodmap.com
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
     lighthouse: null
   unattributed/monstronauts:
     origin: https://www.monstronauts.com
@@ -20937,6 +21210,11 @@ sites:
     lighthouse: null
   unattributed/move123:
     origin: https://www.move123.gr
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/movie-it:
+    origin: https://movie.it
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
@@ -21064,6 +21342,12 @@ sites:
     origin: https://link.mycuma.fr
     cruxRank: 50000000
     cruxRankSource: fallback
+    lighthouse: null
+  unattributed/myid:
+    origin: https://myid.uz
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
     lighthouse: null
   unattributed/myliaison:
     origin: https://myliaison.com
@@ -21434,6 +21718,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/net-spa:
+    origin: https://netaziendapulita.it
+    cruxRank: 1000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/netwerk-veiliginternetten-nl:
     origin: https://netwerk.veiliginternetten.nl
     cruxRank: 50000000
@@ -21483,6 +21772,11 @@ sites:
       checkedAt: 2026-12-23T21:46:42.664Z
       url: https://blog.google/
     olderCruxRank: 50000
+  unattributed/nfdi4biodiversity:
+    origin: https://www.nfdi4biodiversity.org
+    cruxRank: 50000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/nhs-safeguarding-guide:
     origin: https://safeguarding-guide.nhs.uk
     cruxRank: 5000000
@@ -21768,6 +22062,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/open-data-institute:
+    origin: https://theodi.org
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/open-learning-exchange-nepal:
     origin: https://olenepal.org
     cruxRank: 5000000
@@ -21856,6 +22155,11 @@ sites:
   unattributed/oriental-garden:
     origin: https://orientalgarden.no
     cruxRank: 50000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/oso-deutschschweiz:
+    origin: https://congress.optometrie.swiss
+    cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/oss-0412:
@@ -21996,6 +22300,12 @@ sites:
     origin: https://donner.oeuvresocialepompiersparis.fr
     cruxRank: 50000000
     cruxRankSource: fallback
+    lighthouse: null
+  unattributed/parsley-box:
+    origin: https://www.parsleybox.com
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
     lighthouse: null
   unattributed/partageons-l-eau:
     origin: https://partageonsleau.beta.gouv.fr
@@ -22149,6 +22459,11 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/peter-collingridge:
+    origin: https://www.petercollingridge.co.uk
+    cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/petri-heil-online:
     origin: https://petri-heil.online
     cruxRank: null
@@ -22207,6 +22522,11 @@ sites:
     origin: https://mark.pixel-west.com
     cruxRank: null
     lighthouse: null
+  unattributed/place-matters:
+    origin: https://www.placematters.org.uk
+    cruxRank: 50000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/place-real-estate:
     origin: https://placerealestate.it
     cruxRank: 50000000
@@ -22220,6 +22540,11 @@ sites:
   unattributed/places-hotels:
     origin: https://www.places-hotels.com
     cruxRank: 50000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/plaisirs-gourmets:
+    origin: https://fromagesduquebec.qc.ca
+    cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/plan-for-ai:
@@ -22875,6 +23200,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/rifs:
+    origin: https://gimenesrifs.lv
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/rigas-valsts-klasiska-gimnazija:
     origin: https://www.rkg.lv
     cruxRank: 5000000
@@ -22946,6 +23276,11 @@ sites:
   unattributed/robeson-county-center:
     origin: https://robeson.ces.ncsu.edu
     cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/rock-creek-curling:
+    origin: https://rockcreekcurling.com
+    cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/roeland:
@@ -23238,9 +23573,19 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/school-of-molecular-and-theoretical-biology:
+    origin: https://molbioschool.org
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/schule-am-senefelderplatz:
     origin: https://schule-am-senefelderplatz.de
     cruxRank: 50000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/schulz-audio:
+    origin: https://schulz.audio
+    cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/schunke:
@@ -23359,6 +23704,11 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/select-georgia:
+    origin: https://www.selectgeorgia.com
+    cruxRank: 10000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/selexpert:
     origin: https://selexpert.sites.beta.gouv.fr
     cruxRank: null
@@ -23416,6 +23766,11 @@ sites:
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/shackleton-foundation:
+    origin: https://shackletonfoundation.org
+    cruxRank: 50000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/shadow-customs:
     origin: https://www.shadowcustoms.co.uk
     cruxRank: 50000000
@@ -23429,6 +23784,11 @@ sites:
   unattributed/shamba-shape-up:
     origin: https://shambashapeup.com
     cruxRank: 50000000
+    cruxRankSource: fallback
+    lighthouse: null
+  unattributed/shappa:
+    origin: https://www.shappa.si
+    cruxRank: 1000000
     cruxRankSource: fallback
     lighthouse: null
   unattributed/shasha-denims:
@@ -23687,6 +24047,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/soochow-university-department-of-business:
+    origin: https://www.ba.scu.edu.tw
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/sos-chretiens-dorient-donations:
     origin: https://jedonne.soschretiensdorient.fr
     cruxRank: 10000000
@@ -23717,6 +24082,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/sparklers:
+    origin: https://sparklers.org.nz
+    cruxRank: 5000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/spat:
     origin: https://www.spat.nl
     cruxRank: 50000000
@@ -23730,6 +24100,12 @@ sites:
   unattributed/spicy-bites-catering:
     origin: https://spicybites.gr
     cruxRank: null
+    lighthouse: null
+  unattributed/spielerplus:
+    origin: https://www.spielerplus.de
+    cruxRank: 50000
+    cruxRankSource: current
+    olderCruxRank: 50000
     lighthouse: null
   unattributed/spinnaker:
     origin: https://www.restaurantspinnaker.com
@@ -23959,6 +24335,12 @@ sites:
     cruxRank: 5000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/subiekt-123:
+    origin: https://subiekt123.pl
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 1000000
+    lighthouse: null
   unattributed/subsecretaria-de-educacion-superior-de-jalisco:
     origin: https://subses.jalisco.gob.mx
     cruxRank: 10000000
@@ -24115,6 +24497,11 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/taiga:
+    origin: https://taiga.io
+    cruxRank: 1000000
+    cruxRankSource: fallback
+    lighthouse: null
   unattributed/taiho-oncology:
     origin: https://www.taihooncology.com
     cruxRank: 10000000
@@ -24144,6 +24531,12 @@ sites:
     origin: https://www.tantramassage.cz
     cruxRank: 5000000
     cruxRankSource: fallback
+    lighthouse: null
+  unattributed/taproot-foundation:
+    origin: https://taprootfoundation.org
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 1000000
     lighthouse: null
   unattributed/tara-anglican-school-for-girls:
     origin: https://www.tara.nsw.edu.au
@@ -24459,6 +24852,12 @@ sites:
     cruxRank: 50000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/topping-company-booksellers:
+    origin: https://www.toppingbooks.co.uk
+    cruxRank: 1000000
+    cruxRankSource: current
+    olderCruxRank: 1000000
+    lighthouse: null
   unattributed/totalcar:
     origin: https://totalcar.hu
     cruxRank: 50000
@@ -24518,6 +24917,12 @@ sites:
     origin: https://trautweinherleth.de
     cruxRank: 10000000
     cruxRankSource: fallback
+    lighthouse: null
+  unattributed/travera:
+    origin: https://www.travera.nu
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 1000000
     lighthouse: null
   unattributed/trefoil-tutors:
     origin: https://www.trefoiltutors.co.uk
@@ -24852,6 +25257,12 @@ sites:
     cruxRank: 10000000
     cruxRankSource: fallback
     lighthouse: null
+  unattributed/vamonos-vacanze:
+    origin: https://vamonos-vacanze.it
+    cruxRank: 500000
+    cruxRankSource: current
+    olderCruxRank: 500000
+    lighthouse: null
   unattributed/vance-county-center:
     origin: https://vance.ces.ncsu.edu
     cruxRank: 50000000
@@ -24862,6 +25273,11 @@ sites:
     cruxRank: 1000000
     cruxRankSource: current
     olderCruxRank: 500000
+    lighthouse: null
+  unattributed/vaste-boekenprijs:
+    origin: https://devasteboekenprijs.nl
+    cruxRank: 5000000
+    cruxRankSource: fallback
     lighthouse: null
   unattributed/vean-tattoo:
     origin: https://vean-tattoo.com
