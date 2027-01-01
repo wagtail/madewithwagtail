@@ -1,0 +1,4 @@
+interface:
+  display_name: "Made with Wagtail site research"
+  short_description: "Find and verify Wagtail sites against the research ledger"
+  default_prompt: "Use $site-research to recheck a Wagtail showcase candidate against the ledger and current listings, then report the evidence and outstanding questions."
